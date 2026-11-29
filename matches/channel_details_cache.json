@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-28T14:00:04+00:00",
-  "channel_count": 406,
+  "last_updated": "2026-11-29T14:02:19+00:00",
+  "channel_count": 407,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -6917,6 +6917,25 @@
         ]
       },
       "cached_at": "2026-10-31T10:49:46+00:00"
+    },
+    "ss-7 hd": {
+      "name": "SS-7 HD",
+      "details": {
+        "transponders": [
+          {
+            "Name": "EUTELSAT W2",
+            "Position": "16.0E",
+            "Frequency": "10762.00",
+            "Polarisation": "H",
+            "SR": "30000",
+            "FEC": "3/5",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "Conax"
+          }
+        ]
+      },
+      "cached_at": "2026-11-29T14:02:18+00:00"
     },
     "strike tv": {
       "name": "Strike TV",
