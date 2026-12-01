@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T16:43:55+00:00",
-  "channel_count": 407,
+  "last_updated": "2026-12-01T23:38:08+00:00",
+  "channel_count": 408,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -1090,6 +1090,25 @@
         ]
       },
       "cached_at": "2026-10-30T11:16:35+00:00"
+    },
+    "canale5 hd": {
+      "name": "Canale5 HD",
+      "details": {
+        "transponders": [
+          {
+            "Name": "HOTBIRD 6,7A,8",
+            "Position": "13.0E",
+            "Frequency": "11432.00",
+            "Polarisation": "V",
+            "SR": "29900",
+            "FEC": "3/4",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "not available"
+          }
+        ]
+      },
+      "cached_at": "2026-12-01T23:38:08+00:00"
     },
     "canvas belgium hd": {
       "name": "Canvas Belgium HD",
