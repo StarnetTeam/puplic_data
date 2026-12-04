@@ -1,6 +1,6 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2026-12-04T06:55:53.989380+00:00",
+  "generated_at_utc": "2026-12-04T15:34:07.795335+00:00",
   "matches": [
     {
       "id": "241174",
@@ -31,23 +31,12 @@
       "home_logo": "https://jdwel.com/image/teams/2845.png",
       "away_logo": "https://jdwel.com/image/teams/2435.png",
       "match_time": "4 ديسمبر 2026، 22:45",
-      "audio_items": [
-        {
-          "channel": "STARZPLAY",
-          "commentator": "عيسى الحربين"
-        },
-        {
-          "channel": "STC TV",
-          "commentator": "عيسى الحربين"
-        }
-      ],
-      "audio": [
-        "الإيطالية — Italy (عيسى الحربين)",
-        "الإيطالية — Italy (عيسى الحربين)"
-      ],
-      "audio_text": "الإيطالية — Italy (عيسى الحربين) | الإيطالية — Italy (عيسى الحربين)",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
       "id": "255036",
@@ -228,18 +217,12 @@
       "home_logo": "https://jdwel.com/image/teams/5029.png",
       "away_logo": "https://jdwel.com/image/teams/339.png",
       "match_time": "4 ديسمبر 2026، 22:00",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 2",
-          "commentator": "خليل البلوشي"
-        }
-      ],
-      "audio": [
-        "الصوتية الثانية — Audio 2 (خليل البلوشي)"
-      ],
-      "audio_text": "الصوتية الثانية — Audio 2 (خليل البلوشي)",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
       "id": "251598",
