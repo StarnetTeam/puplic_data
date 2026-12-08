@@ -1,6 +1,6 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2026-12-08T00:12:50.390654+00:00",
+  "generated_at_utc": "2026-12-08T11:30:32.638028+00:00",
   "matches": [
     {
       "id": "261511",
@@ -94,18 +94,12 @@
       "home_logo": "https://jdwel.com/image/teams/1300.png",
       "away_logo": "https://jdwel.com/image/teams/1019.png",
       "match_time": "8 ديسمبر 2026، 23:00",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 5",
-          "commentator": "حفيظ دراجي"
-        }
-      ],
-      "audio": [
-        "الصوتية الخامسة — Audio 5 (حفيظ دراجي)"
-      ],
-      "audio_text": "الصوتية الخامسة — Audio 5 (حفيظ دراجي)",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
       "id": "260871",
