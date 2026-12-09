@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T16:28:37+00:00",
-  "channel_count": 409,
+  "last_updated": "2026-12-09T18:47:09+00:00",
+  "channel_count": 411,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -976,6 +976,44 @@
         ]
       },
       "cached_at": "2026-11-04T12:52:34+00:00"
+    },
+    "canal+ extra 1": {
+      "name": "CANAL+ EXTRA 1",
+      "details": {
+        "transponders": [
+          {
+            "Name": "HOTBIRD 6,7A,8",
+            "Position": "13.0E",
+            "Frequency": "10719.00",
+            "Polarisation": "V",
+            "SR": "27500",
+            "FEC": "3/4",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "Nagravision 3"
+          }
+        ]
+      },
+      "cached_at": "2026-12-09T18:47:08+00:00"
+    },
+    "canal+ extra 2": {
+      "name": "CANAL+ EXTRA 2",
+      "details": {
+        "transponders": [
+          {
+            "Name": "HOTBIRD 6,7A,8",
+            "Position": "13.0E",
+            "Frequency": "10719.00",
+            "Polarisation": "V",
+            "SR": "27500",
+            "FEC": "3/4",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "Nagravision 3"
+          }
+        ]
+      },
+      "cached_at": "2026-12-09T18:47:07+00:00"
     },
     "canal+ premium hd": {
       "name": "CANAL+ PREMIUM HD",
