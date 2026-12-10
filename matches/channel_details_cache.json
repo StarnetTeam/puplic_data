@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09T18:47:09+00:00",
-  "channel_count": 411,
+  "last_updated": "2026-12-10T20:43:45+00:00",
+  "channel_count": 412,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -7639,6 +7639,25 @@
         ]
       },
       "cached_at": "2026-08-27T16:19:41+00:00"
+    },
+    "tv6 hd": {
+      "name": "TV6 HD",
+      "details": {
+        "transponders": [
+          {
+            "Name": "HOTBIRD 6,7A,8",
+            "Position": "13.0E",
+            "Frequency": "11158.00",
+            "Polarisation": "V",
+            "SR": "27500",
+            "FEC": "3/4",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "Nagravision 3 ; Irdeto ; Conax ; Viaccess"
+          }
+        ]
+      },
+      "cached_at": "2026-12-10T20:43:44+00:00"
     },
     "tv8 hd": {
       "name": "TV8 HD",
