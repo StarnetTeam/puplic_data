@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-12T02:05:34Z",
-  "generated_at_local": "2026-12-12 04:05",
+  "generated_at_utc": "2026-12-12T17:10:38Z",
+  "generated_at_local": "2026-12-12 19:10",
   "timezone": "Africa/Cairo",
   "date": "2026-12-12",
   "matches": [
@@ -9,8 +9,8 @@
       "competition_ar": "تركيا - الدوري التركي",
       "kickoff_utc": "2026-12-12T10:30:00Z",
       "kickoff_local": "2026-12-12 12:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "BB Erzurumspor",
         "name_ar": "بي بي أرضرومسبور",
@@ -24,9 +24,9 @@
       },
       "away_ar": "قاسم باشا",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -36,8 +36,8 @@
       "competition_ar": "ألمانيا - البوندسليغا للسيدات",
       "kickoff_utc": "2026-12-12T11:00:00Z",
       "kickoff_local": "2026-12-12 13:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Werder Bremen",
         "name_ar": "فيردر بريمن",
@@ -51,9 +51,9 @@
       },
       "away_ar": "اينتراخت فرانكفورت",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -63,8 +63,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T12:30:00Z",
       "kickoff_local": "2026-12-12 14:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Chesterfield",
         "name_ar": "تشيسترفيلد",
@@ -78,9 +78,9 @@
       },
       "away_ar": "غريمسبي تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -90,8 +90,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T12:30:00Z",
       "kickoff_local": "2026-12-12 14:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Tranmere Rovers",
         "name_ar": "ترانمير روفرز",
@@ -105,9 +105,9 @@
       },
       "away_ar": "مدينة يورك",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 1,
+        "display": "3 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -117,8 +117,8 @@
       "competition_ar": "السعودية - دوري المحترفين",
       "kickoff_utc": "2026-12-12T12:40:00Z",
       "kickoff_local": "2026-12-12 14:40",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "NEOM",
         "name_ar": "نيوم",
@@ -132,9 +132,9 @@
       },
       "away_ar": "التعاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -144,8 +144,8 @@
       "competition_ar": "إسبانيا - الدوري الإسباني",
       "kickoff_utc": "2026-12-12T13:00:00Z",
       "kickoff_local": "2026-12-12 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Levante",
         "name_ar": "ليفانتي",
@@ -159,11 +159,11 @@
       },
       "away_ar": "ديبورتيفو ألافيس",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 3,
+        "display": "3 - 3"
       },
-      "channels_count": 12,
+      "channels_count": 13,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -235,6 +235,54 @@
           ]
         },
         {
+          "name": "Idman TV",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/idman-azerbaijan-tv.gif",
+          "page": "https://www.livesoccertv.com/channels/idman-azerbaijan-tv/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-1 (46.0°E) | 11175 H | SR 27500",
+          "tunings": [
+            {
+              "position": "46.0°E",
+              "satellite": "Azerspace-1",
+              "frequency": "11175",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Startimes Sports Life",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-life.jpg",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-life/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ SES 5 (5.0°E) | 12073 H | SR 27500",
+          "tunings": [
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "12073",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Conax, Panaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "ESPN Deportes USA",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-deportes.png",
           "page": "https://www.livesoccertv.com/channels/espn-deportes/",
@@ -264,31 +312,80 @@
           ]
         },
         {
-          "name": "ESPN+",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-plus.png",
-          "page": "https://www.livesoccertv.com/channels/espn-plus/",
+          "name": "Spíler2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/spiler2.png",
+          "page": "https://www.livesoccertv.com/channels/spiler2/",
           "has_frequency": true,
-          "tuning_line": "Star One C4 (70.0°W) | 11050 V | SR 27900 ‖ Telstar 12V (15.0°W) | 11919 H | SR 45000",
+          "tuning_line": "Amos 3 (4.0°W) | 10806 V | SR 30000 ‖ Amos 3 (4.0°W) | 11258 H | SR 30000 ‖ Thor 5 (0.8°W) | 11785 H | SR 28000 ‖ Thor 6 (0.8°W) | 11727 V | SR 28000",
           "tunings": [
             {
-              "position": "70.0°W",
-              "satellite": "Star One C4",
-              "frequency": "11050",
+              "position": "4.0°W",
+              "satellite": "Amos 3",
+              "frequency": "10806",
               "polarization": "V",
-              "symbol_rate": "27900",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision",
-              "package": "Claro Americas Norte"
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
             },
             {
-              "position": "15.0°W",
-              "satellite": "Telstar 12V",
-              "frequency": "11919",
+              "position": "4.0°W",
+              "satellite": "Amos 3",
+              "frequency": "11258",
               "polarization": "H",
-              "symbol_rate": "45000",
+              "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Verimatrix (B)",
-              "package": "Inter Satelital"
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "0.8°W",
+              "satellite": "Thor 5",
+              "frequency": "11785",
+              "polarization": "H",
+              "symbol_rate": "28000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "0.8°W",
+              "satellite": "Thor 6",
+              "frequency": "11727",
+              "polarization": "V",
+              "symbol_rate": "28000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Conax, Cryptoworks, Irdeto, Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "One Sport",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/one-sport.png",
+          "page": "https://www.livesoccertv.com/channels/one-sport/",
+          "has_frequency": true,
+          "tuning_line": "Amos 3 (4.0°W) | 10972 V | SR 30000 ‖ Amos 7 (3.9°W) | 11103 V | SR 30000",
+          "tunings": [
+            {
+              "position": "4.0°W",
+              "satellite": "Amos 3",
+              "frequency": "10972",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "3.9°W",
+              "satellite": "Amos 7",
+              "frequency": "11103",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC, UHD",
+              "encryption": "Videoguard",
+              "package": ""
             }
           ]
         },
@@ -662,113 +759,6 @@
           ]
         },
         {
-          "name": "Startimes Sports Life",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-life.jpg",
-          "page": "https://www.livesoccertv.com/channels/startimes-sports-life/",
-          "has_frequency": true,
-          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ SES 5 (5.0°E) | 12073 H | SR 27500",
-          "tunings": [
-            {
-              "position": "3.1°E",
-              "satellite": "Eutelsat 3B",
-              "frequency": "4063",
-              "polarization": "L",
-              "symbol_rate": "33900",
-              "system": "DVB-S2, QPSK, HEVC",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "5.0°E",
-              "satellite": "SES 5",
-              "frequency": "12073",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, QPSK, MPEG-4, HD",
-              "encryption": "Conax, Panaccess",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "Spíler2",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/spiler2.png",
-          "page": "https://www.livesoccertv.com/channels/spiler2/",
-          "has_frequency": true,
-          "tuning_line": "Amos 3 (4.0°W) | 10806 V | SR 30000 ‖ Amos 3 (4.0°W) | 11258 H | SR 30000 ‖ Thor 5 (0.8°W) | 11785 H | SR 28000 ‖ Thor 6 (0.8°W) | 11727 V | SR 28000",
-          "tunings": [
-            {
-              "position": "4.0°W",
-              "satellite": "Amos 3",
-              "frequency": "10806",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "4.0°W",
-              "satellite": "Amos 3",
-              "frequency": "11258",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "0.8°W",
-              "satellite": "Thor 5",
-              "frequency": "11785",
-              "polarization": "H",
-              "symbol_rate": "28000",
-              "system": "DVB-S, MPEG-2",
-              "encryption": "Nagravision",
-              "package": ""
-            },
-            {
-              "position": "0.8°W",
-              "satellite": "Thor 6",
-              "frequency": "11727",
-              "polarization": "V",
-              "symbol_rate": "28000",
-              "system": "DVB-S, MPEG-2",
-              "encryption": "Conax, Cryptoworks, Irdeto, Nagravision",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "One Sport",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/one-sport.png",
-          "page": "https://www.livesoccertv.com/channels/one-sport/",
-          "has_frequency": true,
-          "tuning_line": "Amos 3 (4.0°W) | 10972 V | SR 30000 ‖ Amos 7 (3.9°W) | 11103 V | SR 30000",
-          "tunings": [
-            {
-              "position": "4.0°W",
-              "satellite": "Amos 3",
-              "frequency": "10972",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Videoguard",
-              "package": ""
-            },
-            {
-              "position": "3.9°W",
-              "satellite": "Amos 7",
-              "frequency": "11103",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, HEVC, UHD",
-              "encryption": "Videoguard",
-              "package": ""
-            }
-          ]
-        },
-        {
           "name": "DAZN2 Portugal",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-2-portugal.png",
           "page": "https://www.livesoccertv.com/channels/eleven-sports-2-portugal/",
@@ -903,6 +893,35 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "ESPN+",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-plus.png",
+          "page": "https://www.livesoccertv.com/channels/espn-plus/",
+          "has_frequency": true,
+          "tuning_line": "Star One C4 (70.0°W) | 11050 V | SR 27900 ‖ Telstar 12V (15.0°W) | 11919 H | SR 45000",
+          "tunings": [
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C4",
+              "frequency": "11050",
+              "polarization": "V",
+              "symbol_rate": "27900",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": "Claro Americas Norte"
+            },
+            {
+              "position": "15.0°W",
+              "satellite": "Telstar 12V",
+              "frequency": "11919",
+              "polarization": "H",
+              "symbol_rate": "45000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Verimatrix (B)",
+              "package": "Inter Satelital"
+            }
+          ]
         }
       ]
     },
@@ -911,24 +930,24 @@
       "competition_ar": "ألمانيا - البوندسليغا للسيدات",
       "kickoff_utc": "2026-12-12T13:00:00Z",
       "kickoff_local": "2026-12-12 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Hoffenheim",
         "name_ar": "هوفنهايم",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/hoffenheim.png"
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/hoffenheim-frauen.png"
       },
       "home_ar": "هوفنهايم",
       "away": {
         "name": "Hamburger SV",
         "name_ar": "همبرغر إس في",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/hamburger-sv.png"
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/hamburger-sv-women.png"
       },
       "away_ar": "همبرغر إس في",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 5,
+        "away": 0,
+        "display": "5 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -938,8 +957,8 @@
       "competition_ar": "تركيا - الدوري التركي",
       "kickoff_utc": "2026-12-12T13:00:00Z",
       "kickoff_local": "2026-12-12 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Alanyaspor",
         "name_ar": "ألانياسبور",
@@ -953,9 +972,9 @@
       },
       "away_ar": "سامسون سبور",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -965,8 +984,8 @@
       "competition_ar": "إيطاليا - الدوري الإيطالي",
       "kickoff_utc": "2026-12-12T14:00:00Z",
       "kickoff_local": "2026-12-12 16:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Cagliari",
         "name_ar": "كالياري",
@@ -980,9 +999,9 @@
       },
       "away_ar": "فينيسيا",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 3,
       "channels": [
@@ -1060,8 +1079,8 @@
       "competition_ar": "السعودية - دوري المحترفين",
       "kickoff_utc": "2026-12-12T14:25:00Z",
       "kickoff_local": "2026-12-12 16:25",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Al Ittifaq",
         "name_ar": "الاتفاق",
@@ -1075,9 +1094,9 @@
       },
       "away_ar": "الحزم",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -1087,8 +1106,8 @@
       "competition_ar": "ألمانيا - الدوري الألماني",
       "kickoff_utc": "2026-12-12T14:30:00Z",
       "kickoff_local": "2026-12-12 16:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Borussia Dortmund",
         "name_ar": "بوروسيا دورتموند",
@@ -1102,9 +1121,9 @@
       },
       "away_ar": "اوغسبورغ",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 4,
+        "away": 2,
+        "display": "4 - 2"
       },
       "channels_count": 3,
       "channels": [
@@ -1182,8 +1201,8 @@
       "competition_ar": "ألمانيا - الدوري الألماني",
       "kickoff_utc": "2026-12-12T14:30:00Z",
       "kickoff_local": "2026-12-12 16:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Köln",
         "name_ar": "كولن",
@@ -1197,9 +1216,9 @@
       },
       "away_ar": "آر بي لايبزيج",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 4,
+        "away": 1,
+        "display": "4 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -1209,8 +1228,8 @@
       "competition_ar": "ألمانيا - الدوري الألماني",
       "kickoff_utc": "2026-12-12T14:30:00Z",
       "kickoff_local": "2026-12-12 16:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Paderborn",
         "name_ar": "بادربورن",
@@ -1224,9 +1243,9 @@
       },
       "away_ar": "إلفرسبيرج",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 4,
+        "display": "1 - 4"
       },
       "channels_count": 0,
       "channels": []
@@ -1236,8 +1255,8 @@
       "competition_ar": "ألمانيا - الدوري الألماني",
       "kickoff_utc": "2026-12-12T14:30:00Z",
       "kickoff_local": "2026-12-12 16:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Stuttgart",
         "name_ar": "شتوتغارت",
@@ -1251,9 +1270,9 @@
       },
       "away_ar": "يونيون برلين",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -1263,8 +1282,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Fulham",
         "name_ar": "فولهام",
@@ -1278,9 +1297,9 @@
       },
       "away_ar": "برنتفورد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
       },
       "channels_count": 11,
       "channels": [
@@ -1345,41 +1364,21 @@
           "original_name": "beIN SPORTS MAX 1"
         },
         {
-          "name": "NBCSN",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/nbc-sports.png",
-          "page": "https://www.livesoccertv.com/channels/nbc-sports/",
+          "name": "Setanta Sports 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/setanta-sports-eurasia-plus.png",
+          "page": "https://www.livesoccertv.com/channels/setanta-sports-eurasia-plus/",
           "has_frequency": true,
-          "tuning_line": "Galaxy 14 (125.0°W) | 3780 V | SR 30000 ‖ Galaxy 17 (91.0°W) | 3840 H | SR 29270 ‖ SES 11 (105.0°W) | 3980 H | SR 30000",
+          "tuning_line": "Astra 5B (31.5°E) | 12070 H | SR 30000",
           "tunings": [
             {
-              "position": "125.0°W",
-              "satellite": "Galaxy 14",
-              "frequency": "3780",
-              "polarization": "V",
+              "position": "31.5°E",
+              "satellite": "Astra 5B",
+              "frequency": "12070",
+              "polarization": "H",
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "PowerVu",
+              "encryption": "Viaccess",
               "package": ""
-            },
-            {
-              "position": "91.0°W",
-              "satellite": "Galaxy 17",
-              "frequency": "3840",
-              "polarization": "H",
-              "symbol_rate": "29270",
-              "system": "DVB-S, MPEG-2",
-              "encryption": "PowerVu",
-              "package": ""
-            },
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "3980",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-2",
-              "encryption": "Digicipher",
-              "package": "HITS Quantum"
             }
           ]
         },
@@ -1418,25 +1417,6 @@
               "symbol_rate": "30000",
               "system": "DVB-S, MPEG-2, HD",
               "encryption": "Videoguard",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "Setanta Sports 2",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/setanta-sports-eurasia-plus.png",
-          "page": "https://www.livesoccertv.com/channels/setanta-sports-eurasia-plus/",
-          "has_frequency": true,
-          "tuning_line": "Astra 5B (31.5°E) | 12070 H | SR 30000",
-          "tunings": [
-            {
-              "position": "31.5°E",
-              "satellite": "Astra 5B",
-              "frequency": "12070",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Viaccess",
               "package": ""
             }
           ]
@@ -1594,64 +1574,6 @@
               "package": ""
             }
           ]
-        }
-      ]
-    },
-    {
-      "competition": "England - Premier League",
-      "competition_ar": "إنجلترا - الدوري الممتاز",
-      "kickoff_utc": "2026-12-12T15:00:00Z",
-      "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Ipswich Town",
-        "name_ar": "إبسويتش تاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/ipswich-town.png"
-      },
-      "home_ar": "إبسويتش تاون",
-      "away": {
-        "name": "Newcastle United",
-        "name_ar": "نيوكاسل يونايتد",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/newcastle-united.png"
-      },
-      "away_ar": "نيوكاسل يونايتد",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 4,
-      "channels": [
-        {
-          "name": "Gosat/Zoom IPAudio 5",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-5-hd.png",
-          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-5-hd/",
-          "has_frequency": true,
-          "tuning_line": "Es'hail 1 (25.5°E) | 11585 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11054 H | SR 27500",
-          "tunings": [
-            {
-              "position": "25.5°E",
-              "satellite": "Es'hail 1",
-              "frequency": "11585",
-              "polarization": "V",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            },
-            {
-              "position": "8.0°W",
-              "satellite": "Eutelsat 8 West B",
-              "frequency": "11054",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            }
-          ],
-          "original_name": "beIN Sports HD 5"
         },
         {
           "name": "NBCSN",
@@ -1691,6 +1613,94 @@
               "package": "HITS Quantum"
             }
           ]
+        }
+      ]
+    },
+    {
+      "competition": "England - Premier League",
+      "competition_ar": "إنجلترا - الدوري الممتاز",
+      "kickoff_utc": "2026-12-12T15:00:00Z",
+      "kickoff_local": "2026-12-12 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Ipswich Town",
+        "name_ar": "إبسويتش تاون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/ipswich-town.png"
+      },
+      "home_ar": "إبسويتش تاون",
+      "away": {
+        "name": "Newcastle United",
+        "name_ar": "نيوكاسل يونايتد",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/newcastle-united.png"
+      },
+      "away_ar": "نيوكاسل يونايتد",
+      "score": {
+        "home": 0,
+        "away": 3,
+        "display": "0 - 3"
+      },
+      "channels_count": 10,
+      "channels": [
+        {
+          "name": "Gosat/Zoom IPAudio 5",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-5-hd.png",
+          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-5-hd/",
+          "has_frequency": true,
+          "tuning_line": "Es'hail 1 (25.5°E) | 11585 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11054 H | SR 27500",
+          "tunings": [
+            {
+              "position": "25.5°E",
+              "satellite": "Es'hail 1",
+              "frequency": "11585",
+              "polarization": "V",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto, Videoguard",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11054",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto, Videoguard",
+              "package": ""
+            }
+          ],
+          "original_name": "beIN Sports HD 5"
+        },
+        {
+          "name": "Gosat/Zoom IPAudio 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-max2-turkey.png",
+          "page": "https://www.livesoccertv.com/channels/bein-sports-max2-turkey/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 7C (7.0°E) | 10928 V | SR 30000 ‖ Türksat 3A (42.0°E) | 11180 H | SR 30000",
+          "tunings": [
+            {
+              "position": "7.0°E",
+              "satellite": "Eutelsat 7C",
+              "frequency": "10928",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, QPSK, MPEG-4, HD 1080",
+              "encryption": "Irdeto",
+              "package": ""
+            },
+            {
+              "position": "42.0°E",
+              "satellite": "Türksat 3A",
+              "frequency": "11180",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Irdeto",
+              "package": ""
+            }
+          ],
+          "original_name": "beIN SPORTS MAX 2"
         },
         {
           "name": "Arena Sport 1",
@@ -1722,6 +1732,84 @@
           ]
         },
         {
+          "name": "Nova Sport Bulgaria",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/nova-sport-bulgaria.jpg",
+          "page": "https://www.livesoccertv.com/channels/nova-sport-bulgaria/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-2 (45.0°E) | 12560 V | SR 30000 ‖ Azerspace-2 (45.0°E) | 12600 V | SR 30000 ‖ HellasSat 3 (39.0°E) | 12117 H | SR 30000 ‖ HellasSat 3 (39.0°E) | 12483 V | SR 30000",
+          "tunings": [
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "12560",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "12600",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12117",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12483",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Bulcrypt",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Sky Sport 3 NZ",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sky-sport-3-new-zealand.png",
+          "page": "https://www.livesoccertv.com/channels/sky-sport-3-new-zealand/",
+          "has_frequency": true,
+          "tuning_line": "Optus D1 (160.0°E) | 12267 H | SR 22500 ‖ Optus D1 (160.0°E) | 12608 H | SR 22500",
+          "tunings": [
+            {
+              "position": "160.0°E",
+              "satellite": "Optus D1",
+              "frequency": "12267",
+              "polarization": "H",
+              "symbol_rate": "22500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "160.0°E",
+              "satellite": "Optus D1",
+              "frequency": "12608",
+              "polarization": "H",
+              "symbol_rate": "22500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "Arena Sport 6 Croatia",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-sport-6-croatia.png",
           "page": "https://www.livesoccertv.com/channels/arena-sport-6-croatia/",
@@ -1739,6 +1827,142 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "Sport 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sport-2-israel.png",
+          "page": "https://www.livesoccertv.com/channels/sport-2-israel/",
+          "has_frequency": true,
+          "tuning_line": "Amos 3 (4.0°W) | 10972 V | SR 30000 ‖ Amos 7 (3.9°W) | 11030 V | SR 27500",
+          "tunings": [
+            {
+              "position": "4.0°W",
+              "satellite": "Amos 3",
+              "frequency": "10972",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "3.9°W",
+              "satellite": "Amos 7",
+              "frequency": "11030",
+              "polarization": "V",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Arena Sport 1 Serbia",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-sport-1-serbia.gif",
+          "page": "https://www.livesoccertv.com/channels/arena-sport-1-serbia/",
+          "has_frequency": true,
+          "tuning_line": "Astra 3B (23.5°E) | 11798 H | SR 30000 ‖ BulgariaSat-1 (1.9°E) | 12380 H | SR 30000 ‖ Eutelsat 16A (16.0°E) | 11554 H | SR 30000",
+          "tunings": [
+            {
+              "position": "23.5°E",
+              "satellite": "Astra 3B",
+              "frequency": "11798",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC, HD",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "1.9°E",
+              "satellite": "BulgariaSat-1",
+              "frequency": "12380",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Bulcrypt, Director",
+              "package": ""
+            },
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11554",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "V Sport 1",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/viasat-sport.png",
+          "page": "https://www.livesoccertv.com/channels/viasat-sport/",
+          "has_frequency": true,
+          "tuning_line": "SES 5 (5.0°E) | 11305 H | SR 30000 ‖ Thor 6 (0.8°W) | 10809 V | SR 25000",
+          "tunings": [
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11305",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "0.8°W",
+              "satellite": "Thor 6",
+              "frequency": "10809",
+              "polarization": "V",
+              "symbol_rate": "25000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Conax, Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "NBCSN",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/nbc-sports.png",
+          "page": "https://www.livesoccertv.com/channels/nbc-sports/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 14 (125.0°W) | 3780 V | SR 30000 ‖ Galaxy 17 (91.0°W) | 3840 H | SR 29270 ‖ SES 11 (105.0°W) | 3980 H | SR 30000",
+          "tunings": [
+            {
+              "position": "125.0°W",
+              "satellite": "Galaxy 14",
+              "frequency": "3780",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "PowerVu",
+              "package": ""
+            },
+            {
+              "position": "91.0°W",
+              "satellite": "Galaxy 17",
+              "frequency": "3840",
+              "polarization": "H",
+              "symbol_rate": "29270",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "PowerVu",
+              "package": ""
+            },
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "3980",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-2",
+              "encryption": "Digicipher",
+              "package": "HITS Quantum"
+            }
+          ]
         }
       ]
     },
@@ -1747,8 +1971,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Liverpool",
         "name_ar": "ليفربول",
@@ -1762,11 +1986,11 @@
       },
       "away_ar": "ليدز يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
-      "channels_count": 2,
+      "channels_count": 12,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 1",
@@ -1799,6 +2023,326 @@
           "original_name": "beIN Sports HD 1"
         },
         {
+          "name": "CRTV Sports",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/rtv.png",
+          "page": "https://www.livesoccertv.com/channels/rtv/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 10804 H | SR 30000 ‖ Eutelsat 8 West B (8.0°W) | 3901 L | SR 4250 ‖ SES 5 (5.0°E) | 12380 H | SR 27500",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10804",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "3901",
+              "polarization": "L",
+              "symbol_rate": "4250",
+              "system": "DVB-S2, QPSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "12380",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Canal+ France",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canal-plus.png",
+          "page": "https://www.livesoccertv.com/channels/canal-plus/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1M (19.2°E) | 12012 V | SR 29700 ‖ Astra 1N (19.2°E) | 12324 V | SR 29700",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1M",
+              "frequency": "12012",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            },
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1N",
+              "frequency": "12324",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, HEVC, UHD 4K",
+              "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "TPA",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/televisao-publica-angola.png",
+          "page": "https://www.livesoccertv.com/channels/televisao-publica-angola/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 7B (7.0°E) | 11221 H | SR 27500 ‖ Eutelsat 7B (7.0°E) | 12604 H | SR 29981 ‖ Eutelsat 7B (7.0°E) | 21571 H | SR 2441",
+          "tunings": [
+            {
+              "position": "7.0°E",
+              "satellite": "Eutelsat 7B",
+              "frequency": "11221",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "7.0°E",
+              "satellite": "Eutelsat 7B",
+              "frequency": "12604",
+              "polarization": "H",
+              "symbol_rate": "29981",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "7.0°E",
+              "satellite": "Eutelsat 7B",
+              "frequency": "21571",
+              "polarization": "H",
+              "symbol_rate": "2441",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Setanta Sports 1",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/setanta-sports-euro-asia.png",
+          "page": "https://www.livesoccertv.com/channels/setanta-sports-euro-asia/",
+          "has_frequency": true,
+          "tuning_line": "Astra 4A (4.8°E) | 11958 H | SR 27500 ‖ Astra 5B (31.5°E) | 12070 H | SR 30000",
+          "tunings": [
+            {
+              "position": "4.8°E",
+              "satellite": "Astra 4A",
+              "frequency": "11958",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "31.5°E",
+              "satellite": "Astra 5B",
+              "frequency": "12070",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Viaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Idman TV",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/idman-azerbaijan-tv.gif",
+          "page": "https://www.livesoccertv.com/channels/idman-azerbaijan-tv/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-1 (46.0°E) | 11175 H | SR 27500",
+          "tunings": [
+            {
+              "position": "46.0°E",
+              "satellite": "Azerspace-1",
+              "frequency": "11175",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Star Sports 3 Asia",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/star-sports-3-asia.png",
+          "page": "https://www.livesoccertv.com/channels/star-sports-3-asia/",
+          "has_frequency": true,
+          "tuning_line": "Asiasat 7 (105.5°E) | 3980 V | SR 28100",
+          "tunings": [
+            {
+              "position": "105.5°E",
+              "satellite": "Asiasat 7",
+              "frequency": "3980",
+              "polarization": "V",
+              "symbol_rate": "28100",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "ESPN Brazil",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-brasil.png",
+          "page": "https://www.livesoccertv.com/channels/espn-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 28 (89.0°W) | 11960 H | SR 28800 ‖ Star One C2 (70.0°W) | 11780 H | SR 29890 ‖ Star One C2 (70.0°W) | 11960 V | SR 29900",
+          "tunings": [
+            {
+              "position": "89.0°W",
+              "satellite": "Galaxy 28",
+              "frequency": "11960",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11780",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11960",
+              "polarization": "V",
+              "symbol_rate": "29900",
+              "system": "DVB-S2, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Diema Sport 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/diema-sport-2-bulgaria.png",
+          "page": "https://www.livesoccertv.com/channels/diema-sport-2-bulgaria/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-2 (45.0°E) | 12600 V | SR 30000 ‖ HellasSat 3 (39.0°E) | 12137 V | SR 30000 ‖ HellasSat 3 (39.0°E) | 12483 V | SR 30000",
+          "tunings": [
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "12600",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12137",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC, HD",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12483",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Bulcrypt",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "RTB",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/rtb.png",
+          "page": "https://www.livesoccertv.com/channels/rtb/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 10804 H | SR 30000 ‖ Eutelsat 3B (3.1°E) | 3729 L | SR 16833 ‖ Eutelsat 9B (9.0°E) | 11900 H | SR 27500 ‖ SES 5 (5.0°E) | 11766 H | SR 27500",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10804",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "3729",
+              "polarization": "L",
+              "symbol_rate": "16833",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "9.0°E",
+              "satellite": "Eutelsat 9B",
+              "frequency": "11900",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11766",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Tele Centrafrique",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/tele-centrafrique.gif",
+          "page": "https://www.livesoccertv.com/channels/tele-centrafrique/",
+          "has_frequency": true,
+          "tuning_line": "SES 5 (5.0°E) | 11766 H | SR 27500",
+          "tunings": [
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11766",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "DAZN1 Portugal",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-portugal.png",
           "page": "https://www.livesoccertv.com/channels/eleven-sports-portugal/",
@@ -1824,24 +2368,24 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Barnet",
         "name_ar": "بارنت",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/barnet.png"
+        "logo": null
       },
       "home_ar": "بارنت",
       "away": {
         "name": "Northampton Town",
         "name_ar": "نورثهامبتون تاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/northampton-town.png"
+        "logo": null
       },
       "away_ar": "نورثهامبتون تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -1851,24 +2395,24 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Bristol Rovers",
         "name_ar": "بريستول روفرز",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/bristol-rovers.png"
+        "logo": null
       },
       "home_ar": "بريستول روفرز",
       "away": {
         "name": "Accrington Stanley",
         "name_ar": "أكرينجتون ستانلي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/accrington-stanley.png"
+        "logo": null
       },
       "away_ar": "أكرينجتون ستانلي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -1878,8 +2422,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Cheltenham Town",
         "name_ar": "شلتنهام تاون",
@@ -1893,9 +2437,9 @@
       },
       "away_ar": "كرو الكسندرا",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 4,
+        "away": 2,
+        "display": "4 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -1905,8 +2449,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Crawley Town",
         "name_ar": "كراولي تاون",
@@ -1920,9 +2464,9 @@
       },
       "away_ar": "مقاطعة نيوبورت",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 2,
+        "display": "2 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -1932,24 +2476,24 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Exeter City",
         "name_ar": "اكستر سيتي",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/exeter-city.png"
       },
       "home_ar": "اكستر سيتي",
       "away": {
         "name": "Rochdale",
         "name_ar": "روتشديل",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/rochdale.png"
       },
       "away_ar": "روتشديل",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 2,
+        "display": "3 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -1959,8 +2503,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Fleetwood Town",
         "name_ar": "فليتوود تاون",
@@ -1974,9 +2518,9 @@
       },
       "away_ar": "سويندون تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -1986,8 +2530,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Oldham Athletic",
         "name_ar": "أولدهام أثليتيك",
@@ -2001,9 +2545,9 @@
       },
       "away_ar": "جيلينجهام",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 1,
+        "display": "3 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -2013,24 +2557,24 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Rotherham United",
         "name_ar": "روثرهام يونايتد",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/rotherham-united.png"
       },
       "home_ar": "روثرهام يونايتد",
       "away": {
         "name": "Walsall",
         "name_ar": "والسال",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/walsall.png"
       },
       "away_ar": "والسال",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -2040,8 +2584,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Salford City",
         "name_ar": "مدينة سالفورد",
@@ -2055,9 +2599,9 @@
       },
       "away_ar": "كولشيستر يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -2067,8 +2611,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-12T15:00:00Z",
       "kickoff_local": "2026-12-12 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Shrewsbury Town",
         "name_ar": "شروزبري تاون",
@@ -2082,9 +2626,9 @@
       },
       "away_ar": "بورت فايل",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 3,
+        "display": "2 - 3"
       },
       "channels_count": 0,
       "channels": []
@@ -2095,7 +2639,7 @@
       "kickoff_utc": "2026-12-12T15:15:00Z",
       "kickoff_local": "2026-12-12 17:15",
       "status": "live",
-      "minute": "",
+      "minute": "85'",
       "home": {
         "name": "Villarreal",
         "name_ar": "فياريال",
@@ -2109,9 +2653,9 @@
       },
       "away_ar": "رايو فاليكانو",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 10,
       "channels": [
@@ -2803,7 +3347,7 @@
       "kickoff_utc": "2026-12-12T15:30:00Z",
       "kickoff_local": "2026-12-12 17:30",
       "status": "live",
-      "minute": "",
+      "minute": "69'",
       "home": {
         "name": "Estoril",
         "name_ar": "استوريل",
@@ -2817,9 +3361,9 @@
       },
       "away_ar": "سانتا كلارا",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -2830,7 +3374,7 @@
       "kickoff_utc": "2026-12-12T16:00:00Z",
       "kickoff_local": "2026-12-12 18:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Eyüpspor",
         "name_ar": "ايوبسبور",
@@ -2844,9 +3388,9 @@
       },
       "away_ar": "غلطة سراي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 3,
+        "display": "0 - 3"
       },
       "channels_count": 0,
       "channels": []
@@ -2857,7 +3401,7 @@
       "kickoff_utc": "2026-12-12T16:15:00Z",
       "kickoff_local": "2026-12-12 18:15",
       "status": "live",
-      "minute": "",
+      "minute": "43'",
       "home": {
         "name": "PSG",
         "name_ar": "باريس سان جيرمان",
@@ -2871,9 +3415,9 @@
       },
       "away_ar": "باريس",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 2,
       "channels": [
@@ -3144,7 +3688,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 4,
+      "channels_count": 10,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 1",
@@ -3177,6 +3721,102 @@
           "original_name": "beIN Sports HD 1"
         },
         {
+          "name": "Canal+ France",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canal-plus.png",
+          "page": "https://www.livesoccertv.com/channels/canal-plus/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1M (19.2°E) | 12012 V | SR 29700 ‖ Astra 1N (19.2°E) | 12324 V | SR 29700",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1M",
+              "frequency": "12012",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            },
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1N",
+              "frequency": "12324",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, HEVC, UHD 4K",
+              "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Setanta Sports 1",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/setanta-sports-euro-asia.png",
+          "page": "https://www.livesoccertv.com/channels/setanta-sports-euro-asia/",
+          "has_frequency": true,
+          "tuning_line": "Astra 4A (4.8°E) | 11958 H | SR 27500 ‖ Astra 5B (31.5°E) | 12070 H | SR 30000",
+          "tunings": [
+            {
+              "position": "4.8°E",
+              "satellite": "Astra 4A",
+              "frequency": "11958",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "31.5°E",
+              "satellite": "Astra 5B",
+              "frequency": "12070",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Viaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Idman TV",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/idman-azerbaijan-tv.gif",
+          "page": "https://www.livesoccertv.com/channels/idman-azerbaijan-tv/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-1 (46.0°E) | 11175 H | SR 27500",
+          "tunings": [
+            {
+              "position": "46.0°E",
+              "satellite": "Azerspace-1",
+              "frequency": "11175",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Star Sports 3 Asia",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/star-sports-3-asia.png",
+          "page": "https://www.livesoccertv.com/channels/star-sports-3-asia/",
+          "has_frequency": true,
+          "tuning_line": "Asiasat 7 (105.5°E) | 3980 V | SR 28100",
+          "tunings": [
+            {
+              "position": "105.5°E",
+              "satellite": "Asiasat 7",
+              "frequency": "3980",
+              "polarization": "V",
+              "symbol_rate": "28100",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "Arena Sport 1",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-tv-bosnia-herzegovina.png",
           "page": "https://www.livesoccertv.com/channels/arena-tv-bosnia-herzegovina/",
@@ -3201,6 +3841,84 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4",
               "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "ESPN Brazil",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-brasil.png",
+          "page": "https://www.livesoccertv.com/channels/espn-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 28 (89.0°W) | 11960 H | SR 28800 ‖ Star One C2 (70.0°W) | 11780 H | SR 29890 ‖ Star One C2 (70.0°W) | 11960 V | SR 29900",
+          "tunings": [
+            {
+              "position": "89.0°W",
+              "satellite": "Galaxy 28",
+              "frequency": "11960",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11780",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11960",
+              "polarization": "V",
+              "symbol_rate": "29900",
+              "system": "DVB-S2, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Diema Sport 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/diema-sport-2-bulgaria.png",
+          "page": "https://www.livesoccertv.com/channels/diema-sport-2-bulgaria/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-2 (45.0°E) | 12600 V | SR 30000 ‖ HellasSat 3 (39.0°E) | 12137 V | SR 30000 ‖ HellasSat 3 (39.0°E) | 12483 V | SR 30000",
+          "tunings": [
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "12600",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12137",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC, HD",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12483",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Bulcrypt",
               "package": ""
             }
           ]
@@ -4038,7 +4756,7 @@
       "away": {
         "name": "Eintracht Frankfurt",
         "name_ar": "اينتراخت فرانكفورت",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/eintracht-frankfurt.png"
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/eintracht-frankfurt-frauen.png"
       },
       "away_ar": "اينتراخت فرانكفورت",
       "score": {
@@ -4046,8 +4764,47 @@
         "away": null,
         "display": null
       },
-      "channels_count": 3,
+      "channels_count": 4,
       "channels": [
+        {
+          "name": "CRTV Sports",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/rtv.png",
+          "page": "https://www.livesoccertv.com/channels/rtv/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 10804 H | SR 30000 ‖ Eutelsat 8 West B (8.0°W) | 3901 L | SR 4250 ‖ SES 5 (5.0°E) | 12380 H | SR 27500",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10804",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "3901",
+              "polarization": "L",
+              "symbol_rate": "4250",
+              "system": "DVB-S2, QPSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "12380",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
         {
           "name": "FOX",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fox-sports-cono-norte.png",
@@ -4143,7 +4900,7 @@
       "kickoff_utc": "2026-12-12T17:30:00Z",
       "kickoff_local": "2026-12-12 19:30",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Al Nassr",
         "name_ar": "النصر",
@@ -4157,9 +4914,9 @@
       },
       "away_ar": "الشباب",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 2,
       "channels": [
@@ -4284,8 +5041,47 @@
         "away": null,
         "display": null
       },
-      "channels_count": 3,
+      "channels_count": 4,
       "channels": [
+        {
+          "name": "ESPN Brazil",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-brasil.png",
+          "page": "https://www.livesoccertv.com/channels/espn-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 28 (89.0°W) | 11960 H | SR 28800 ‖ Star One C2 (70.0°W) | 11780 H | SR 29890 ‖ Star One C2 (70.0°W) | 11960 V | SR 29900",
+          "tunings": [
+            {
+              "position": "89.0°W",
+              "satellite": "Galaxy 28",
+              "frequency": "11960",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11780",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11960",
+              "polarization": "V",
+              "symbol_rate": "29900",
+              "system": "DVB-S2, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
         {
           "name": "Ziggo Sport 2",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ziggo-sport-voetbal.png",
@@ -4409,7 +5205,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 2,
+      "channels_count": 3,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 1",
@@ -4440,6 +5236,45 @@
             }
           ],
           "original_name": "beIN SPORTS MAX 1"
+        },
+        {
+          "name": "Arena Sport 1 Serbia",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-sport-1-serbia.gif",
+          "page": "https://www.livesoccertv.com/channels/arena-sport-1-serbia/",
+          "has_frequency": true,
+          "tuning_line": "Astra 3B (23.5°E) | 11798 H | SR 30000 ‖ BulgariaSat-1 (1.9°E) | 12380 H | SR 30000 ‖ Eutelsat 16A (16.0°E) | 11554 H | SR 30000",
+          "tunings": [
+            {
+              "position": "23.5°E",
+              "satellite": "Astra 3B",
+              "frequency": "11798",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC, HD",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "1.9°E",
+              "satellite": "BulgariaSat-1",
+              "frequency": "12380",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Bulcrypt, Director",
+              "package": ""
+            },
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11554",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
         },
         {
           "name": "V Sport Football",
@@ -4581,7 +5416,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 3,
+      "channels_count": 5,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -4614,6 +5449,35 @@
           "original_name": "beIN Sports HD 3"
         },
         {
+          "name": "Setanta Sports 1",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/setanta-sports-euro-asia.png",
+          "page": "https://www.livesoccertv.com/channels/setanta-sports-euro-asia/",
+          "has_frequency": true,
+          "tuning_line": "Astra 4A (4.8°E) | 11958 H | SR 27500 ‖ Astra 5B (31.5°E) | 12070 H | SR 30000",
+          "tunings": [
+            {
+              "position": "4.8°E",
+              "satellite": "Astra 4A",
+              "frequency": "11958",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "31.5°E",
+              "satellite": "Astra 5B",
+              "frequency": "12070",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Viaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "Arena Sport 1",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-tv-bosnia-herzegovina.png",
           "page": "https://www.livesoccertv.com/channels/arena-tv-bosnia-herzegovina/",
@@ -4638,6 +5502,45 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4",
               "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Diema Sport 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/diema-sport-2-bulgaria.png",
+          "page": "https://www.livesoccertv.com/channels/diema-sport-2-bulgaria/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-2 (45.0°E) | 12600 V | SR 30000 ‖ HellasSat 3 (39.0°E) | 12137 V | SR 30000 ‖ HellasSat 3 (39.0°E) | 12483 V | SR 30000",
+          "tunings": [
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "12600",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12137",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC, HD",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "39.0°E",
+              "satellite": "HellasSat 3",
+              "frequency": "12483",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Bulcrypt",
               "package": ""
             }
           ]
@@ -4687,7 +5590,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 13,
+      "channels_count": 14,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 4",
@@ -5200,6 +6103,25 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "Viaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Idman TV",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/idman-azerbaijan-tv.gif",
+          "page": "https://www.livesoccertv.com/channels/idman-azerbaijan-tv/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-1 (46.0°E) | 11175 H | SR 27500",
+          "tunings": [
+            {
+              "position": "46.0°E",
+              "satellite": "Azerspace-1",
+              "frequency": "11175",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
               "package": ""
             }
           ]
