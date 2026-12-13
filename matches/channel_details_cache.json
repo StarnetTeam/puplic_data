@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T20:32:43+00:00",
-  "channel_count": 412,
+  "last_updated": "2026-12-13T19:49:24+00:00",
+  "channel_count": 413,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -919,6 +919,25 @@
         ]
       },
       "cached_at": "2026-08-29T11:33:37+00:00"
+    },
+    "canal+ 1 hd": {
+      "name": "CANAL+ 1 HD",
+      "details": {
+        "transponders": [
+          {
+            "Name": "HOTBIRD 6,7A,8",
+            "Position": "13.0E",
+            "Frequency": "10796.00",
+            "Polarisation": "V",
+            "SR": "27500",
+            "FEC": "3/4",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "Nagravision 3 ; Viaccess"
+          }
+        ]
+      },
+      "cached_at": "2026-12-13T19:49:23+00:00"
     },
     "canal+ 360": {
       "name": "CANAL+ 360",
