@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T00:59:09+00:00",
-  "channel_count": 413,
+  "last_updated": "2026-12-16T15:53:39+00:00",
+  "channel_count": 414,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -2814,6 +2814,25 @@
         ]
       },
       "cached_at": "2026-10-27T10:18:48+00:00"
+    },
+    "m6 hd": {
+      "name": "M6 HD",
+      "details": {
+        "transponders": [
+          {
+            "Name": "ASTRA 1F,1G,1H,1KR,1L",
+            "Position": "19.2E",
+            "Frequency": "12168.00",
+            "Polarisation": "V",
+            "SR": "29700",
+            "FEC": "2/3",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "Nagravision 3 ; Viaccess"
+          }
+        ]
+      },
+      "cached_at": "2026-12-16T15:53:37+00:00"
     },
     "match 4": {
       "name": "Match 4",
