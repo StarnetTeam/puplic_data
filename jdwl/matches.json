@@ -1,15 +1,15 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2026-12-15T05:55:19.496402+00:00",
+  "generated_at_utc": "2026-12-16T01:45:26.945442+00:00",
   "matches": [
     {
-      "id": "255049",
+      "id": "255047",
       "competition": "دوري روشن السعودي",
-      "home_team": "الحزم",
-      "away_team": "القادسية",
-      "home_logo": "https://jdwel.com/image/teams/sau_al_hazm_v2.png",
-      "away_logo": "https://jdwel.com/image/teams/2216.png",
-      "match_time": "15 ديسمبر 2026، 17:50",
+      "home_team": "الفتح",
+      "away_team": "الخلود",
+      "home_logo": "https://jdwel.com/image/teams/1105.png",
+      "away_logo": "https://jdwel.com/image/teams/6436.png",
+      "match_time": "16 ديسمبر 2026، 17:30",
       "audio_items": [
         {
           "channel": "ثمانية",
@@ -24,17 +24,38 @@
       "details_status": "ok"
     },
     {
-      "id": "255046",
+      "id": "255053",
       "competition": "دوري روشن السعودي",
-      "home_team": "الأهلي",
-      "away_team": "الاتفاق",
-      "home_logo": "https://jdwel.com/image/teams/3404.png",
-      "away_logo": "https://jdwel.com/image/teams/2215.png",
-      "match_time": "15 ديسمبر 2026، 20:00",
+      "home_team": "الشباب",
+      "away_team": "نيوم",
+      "home_logo": "https://jdwel.com/image/teams/2213.png",
+      "away_logo": "https://jdwel.com/image/teams/298.png",
+      "match_time": "16 ديسمبر 2026، 17:45",
+      "audio_items": [
+        {
+          "channel": "ثمانية",
+          "commentator": "غير محدد"
+        }
+      ],
+      "audio": [
+        "Thamanya — ثمانية (غير محدد)"
+      ],
+      "audio_text": "Thamanya — ثمانية (غير محدد)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "255048",
+      "competition": "دوري روشن السعودي",
+      "home_team": "الفيحاء",
+      "away_team": "النصر",
+      "home_logo": "https://jdwel.com/image/teams/3067.png",
+      "away_logo": "https://jdwel.com/image/teams/3169.png",
+      "match_time": "16 ديسمبر 2026، 19:00",
       "audio_items": [
         {
           "channel": "ثمانية 1",
-          "commentator": "جعفر الصليح"
+          "commentator": "غير محدد"
         },
         {
           "channel": "ثمانية (اشتراك)",
@@ -42,63 +63,84 @@
         }
       ],
       "audio": [
-        "Thamanya 1 — ثمانية 1 (جعفر الصليح)",
+        "Thamanya 1 — ثمانية 1 (غير محدد)",
         "Thamanya — ثمانية (اشتراك) (غير محدد)"
       ],
-      "audio_text": "Thamanya 1 — ثمانية 1 (جعفر الصليح) | Thamanya — ثمانية (اشتراك) (غير محدد)",
+      "audio_text": "Thamanya 1 — ثمانية 1 (غير محدد) | Thamanya — ثمانية (اشتراك) (غير محدد)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "265586",
+      "id": "265585",
       "competition": "كأس الرابطة الإنجليزية",
-      "home_team": "مانشستر سيتي",
-      "away_team": "برادفورد سيتي",
-      "home_logo": "https://jdwel.com/image/teams/2185.png",
-      "away_logo": "https://jdwel.com/image/teams/4844.png",
-      "match_time": "15 ديسمبر 2026، 23:00",
+      "home_team": "كريستال بالاس",
+      "away_team": "سندرلاند",
+      "home_logo": "https://jdwel.com/image/teams/1279.png",
+      "away_logo": "https://jdwel.com/image/teams/3206.png",
+      "match_time": "16 ديسمبر 2026، 22:30",
       "audio_items": [
         {
-          "channel": "beIN SPORTS 1",
-          "commentator": "حسن العيدروس"
+          "channel": "beIN SPORTS 3",
+          "commentator": "محمد مبروكي"
         }
       ],
       "audio": [
-        "الصوتية الأولى — Audio 1 (حسن العيدروس)"
+        "الصوتية الثالثة — Audio 3 (محمد مبروكي)"
       ],
-      "audio_text": "الصوتية الأولى — Audio 1 (حسن العيدروس)",
+      "audio_text": "الصوتية الثالثة — Audio 3 (محمد مبروكي)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "267809",
+      "id": "265584",
+      "competition": "كأس الرابطة الإنجليزية",
+      "home_team": "ليفربول",
+      "away_team": "بورنموث",
+      "home_logo": "https://jdwel.com/image/teams/1512.png",
+      "away_logo": "https://jdwel.com/image/teams/7393.png",
+      "match_time": "16 ديسمبر 2026، 23:00",
+      "audio_items": [
+        {
+          "channel": "beIN SPORTS 2",
+          "commentator": "عبدالله الغامدي"
+        }
+      ],
+      "audio": [
+        "الصوتية الثانية — Audio 2 (عبدالله الغامدي)"
+      ],
+      "audio_text": "الصوتية الثانية — Audio 2 (عبدالله الغامدي)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "267815",
       "competition": "كأس ملك إسبانيا",
-      "home_team": "زامورا",
-      "away_team": "ريال بيتيس",
-      "home_logo": "https://jdwel.com/image/teams/spa_zamora.png",
-      "away_logo": "https://jdwel.com/image/teams/2776.png",
-      "match_time": "15 ديسمبر 2026، 21:00",
+      "home_team": "ريوس ريديس",
+      "away_team": "ريال سوسيداد",
+      "home_logo": "https://jdwel.com/image/teams/4625.png",
+      "away_logo": "https://jdwel.com/image/teams/2777.png",
+      "match_time": "16 ديسمبر 2026، 21:00",
       "audio_items": [
         {
           "channel": "MBC شاهد",
-          "commentator": "فهد الدريبي"
+          "commentator": "عبدالعزيز الزيد"
         }
       ],
       "audio": [
-        "MBC شاهد (فهد الدريبي)"
+        "MBC شاهد (عبدالعزيز الزيد)"
       ],
-      "audio_text": "MBC شاهد (فهد الدريبي)",
+      "audio_text": "MBC شاهد (عبدالعزيز الزيد)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "267810",
+      "id": "267816",
       "competition": "كأس ملك إسبانيا",
-      "home_team": "يوروبا",
-      "away_team": "مالقا",
-      "home_logo": "https://jdwel.com/image/teams/838.png",
-      "away_logo": "https://jdwel.com/image/teams/1084.png",
-      "match_time": "15 ديسمبر 2026، 21:00",
+      "home_team": "جيرونا",
+      "away_team": "ديبورتيفو ألافيس",
+      "home_logo": "https://jdwel.com/image/teams/2434.png",
+      "away_logo": "https://jdwel.com/image/teams/4507.png",
+      "match_time": "16 ديسمبر 2026، 21:00",
       "audio_items": [
         {
           "channel": "MBC شاهد",
@@ -113,76 +155,186 @@
       "details_status": "ok"
     },
     {
-      "id": "267811",
+      "id": "267817",
       "competition": "كأس ملك إسبانيا",
-      "home_team": "ريال سرقسطة",
-      "away_team": "برشلونة",
-      "home_logo": "https://jdwel.com/image/teams/1024.png",
-      "away_logo": "https://jdwel.com/image/teams/3337.png",
-      "match_time": "15 ديسمبر 2026، 23:00",
+      "home_team": "كاستيلون",
+      "away_team": "ألباسيتي",
+      "home_logo": "https://jdwel.com/image/teams/2157.png",
+      "away_logo": "https://jdwel.com/image/teams/2160.png",
+      "match_time": "16 ديسمبر 2026، 21:00",
       "audio_items": [
         {
           "channel": "MBC شاهد",
-          "commentator": "أحمد النفيسة"
+          "commentator": "أحمد إبراهيم"
         }
       ],
       "audio": [
-        "MBC شاهد (أحمد النفيسة)"
+        "MBC شاهد (أحمد إبراهيم)"
       ],
-      "audio_text": "MBC شاهد (أحمد النفيسة)",
+      "audio_text": "MBC شاهد (أحمد إبراهيم)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "267812",
+      "id": "267818",
       "competition": "كأس ملك إسبانيا",
-      "home_team": "كارتاخينا",
-      "away_team": "إشبيلية",
-      "home_logo": "https://jdwel.com/image/teams/spa_fc_cartagena.png",
-      "away_logo": "https://jdwel.com/image/teams/1679.png",
-      "match_time": "15 ديسمبر 2026، 23:00",
+      "home_team": "أروسا",
+      "away_team": "أتلتيكو مدريد",
+      "home_logo": "https://jdwel.com/image/teams/82.png",
+      "away_logo": "https://jdwel.com/image/teams/6403.png",
+      "match_time": "16 ديسمبر 2026، 23:00",
       "audio_items": [
         {
           "channel": "MBC شاهد",
-          "commentator": "عبدالله الشهري"
+          "commentator": "محمد حسين"
         }
       ],
       "audio": [
-        "MBC شاهد (عبدالله الشهري)"
+        "MBC شاهد (محمد حسين)"
       ],
-      "audio_text": "MBC شاهد (عبدالله الشهري)",
+      "audio_text": "MBC شاهد (محمد حسين)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "267813",
+      "id": "267819",
       "competition": "كأس ملك إسبانيا",
-      "home_team": "أنتقيرة",
-      "away_team": "فياريال",
-      "home_logo": "https://jdwel.com/image/teams/3423.png",
-      "away_logo": "https://jdwel.com/image/teams/1680.png",
-      "match_time": "15 ديسمبر 2026، 23:00",
+      "home_team": "رايو ماخاداوندا",
+      "away_team": "أوساسونا",
+      "home_logo": "https://jdwel.com/image/teams/4772.png",
+      "away_logo": "https://jdwel.com/image/teams/1556.png",
+      "match_time": "16 ديسمبر 2026، 23:00",
       "audio_items": [
         {
           "channel": "MBC شاهد",
-          "commentator": "نور الدين علي"
+          "commentator": "عبدالله المحيسن"
         }
       ],
       "audio": [
-        "MBC شاهد (نور الدين علي)"
+        "MBC شاهد (عبدالله المحيسن)"
       ],
-      "audio_text": "MBC شاهد (نور الدين علي)",
+      "audio_text": "MBC شاهد (عبدالله المحيسن)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "256879",
+      "id": "267820",
+      "competition": "كأس ملك إسبانيا",
+      "home_team": "سانت اندرو",
+      "away_team": "فالنسيا",
+      "home_logo": "https://jdwel.com/image/teams/spa_sant_andreu.png",
+      "away_logo": "https://jdwel.com/image/teams/7600.png",
+      "match_time": "16 ديسمبر 2026، 23:00",
+      "audio_items": [
+        {
+          "channel": "MBC شاهد",
+          "commentator": "عائد العصيمي"
+        }
+      ],
+      "audio": [
+        "MBC شاهد (عائد العصيمي)"
+      ],
+      "audio_text": "MBC شاهد (عائد العصيمي)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "267821",
+      "competition": "كأس ملك إسبانيا",
+      "home_team": "ميرانديس",
+      "away_team": "ديبورتيفو أكورونيا",
+      "home_logo": "https://jdwel.com/image/teams/2159.png",
+      "away_logo": "https://jdwel.com/image/teams/7004.png",
+      "match_time": "16 ديسمبر 2026، 23:00",
+      "audio_items": [
+        {
+          "channel": "MBC شاهد",
+          "commentator": "محمد الخامسي"
+        }
+      ],
+      "audio": [
+        "MBC شاهد (محمد الخامسي)"
+      ],
+      "audio_text": "MBC شاهد (محمد الخامسي)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "265308",
+      "competition": "كأس القارات للأندية",
+      "home_team": "باريس سان جيرمان",
+      "away_team": "ماميلودي صن داونز",
+      "home_logo": "https://jdwel.com/image/teams/2347.png",
+      "away_logo": "https://jdwel.com/image/teams/1411.png",
+      "match_time": "16 ديسمبر 2026، 19:00",
+      "audio_items": [
+        {
+          "channel": "beIN SPORTS 1",
+          "commentator": "حسن العيدروس"
+        },
+        {
+          "channel": "الكاس 5",
+          "commentator": "غير محدد"
+        }
+      ],
+      "audio": [
+        "الصوتية الأولى — Audio 1 (حسن العيدروس)",
+        "الكاس 5 (غير محدد)"
+      ],
+      "audio_text": "الصوتية الأولى — Audio 1 (حسن العيدروس) | الكاس 5 (غير محدد)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "256883",
       "competition": "الدوري المصري",
-      "home_team": "الجونة",
-      "away_team": "أبو قير للأسمدة",
-      "home_logo": "https://jdwel.com/image/teams/egy_el_gounah_v2.png",
-      "away_logo": "https://jdwel.com/image/teams/2459.png",
-      "match_time": "15 ديسمبر 2026، 18:00",
+      "home_team": "المقاولون العرب",
+      "away_team": "مودرن سبورت",
+      "home_logo": "https://jdwel.com/image/teams/2455.png",
+      "away_logo": "https://jdwel.com/image/teams/2456.png",
+      "match_time": "16 ديسمبر 2026، 18:00",
+      "audio_items": [
+        {
+          "channel": "أون سبورت 1",
+          "commentator": "طارق الأدور"
+        }
+      ],
+      "audio": [
+        "أون سبورت 1 (طارق الأدور)"
+      ],
+      "audio_text": "أون سبورت 1 (طارق الأدور)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "256884",
+      "competition": "الدوري المصري",
+      "home_team": "الشرقية إنبي",
+      "away_team": "طلائع الجيش",
+      "home_logo": "https://jdwel.com/image/teams/7612.png",
+      "away_logo": "https://jdwel.com/image/teams/357.png",
+      "match_time": "16 ديسمبر 2026، 21:00",
+      "audio_items": [
+        {
+          "channel": "أون سبورت ماكس",
+          "commentator": "محمد الغياتي"
+        }
+      ],
+      "audio": [
+        "أون سبورت ماكس (محمد الغياتي)"
+      ],
+      "audio_text": "أون سبورت ماكس (محمد الغياتي)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "256885",
+      "competition": "الدوري المصري",
+      "home_team": "المصري",
+      "away_team": "غزل المحلة",
+      "home_logo": "https://jdwel.com/image/teams/301.png",
+      "away_logo": "https://jdwel.com/image/teams/1284.png",
+      "match_time": "16 ديسمبر 2026، 21:00",
       "audio_items": [
         {
           "channel": "أون سبورت 1",
@@ -195,63 +347,6 @@
       "audio_text": "أون سبورت 1 (محمد عفيفي)",
       "channel_names_mode": "custom",
       "details_status": "ok"
-    },
-    {
-      "id": "256881",
-      "competition": "الدوري المصري",
-      "home_team": "القناة",
-      "away_team": "الاتحاد السكندري",
-      "home_logo": "https://jdwel.com/image/teams/4706.png",
-      "away_logo": "https://jdwel.com/image/teams/egy_al_ittihad_v2.png",
-      "match_time": "15 ديسمبر 2026، 21:00",
-      "audio_items": [
-        {
-          "channel": "أون سبورت 1",
-          "commentator": "بلال علام"
-        }
-      ],
-      "audio": [
-        "أون سبورت 1 (بلال علام)"
-      ],
-      "audio_text": "أون سبورت 1 (بلال علام)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "256882",
-      "competition": "الدوري المصري",
-      "home_team": "وادي دجلة",
-      "away_team": "سيراميكا كليوباترا",
-      "home_logo": "https://jdwel.com/image/teams/2741.png",
-      "away_logo": "https://jdwel.com/image/teams/389.png",
-      "match_time": "15 ديسمبر 2026، 21:00",
-      "audio_items": [
-        {
-          "channel": "أون سبورت ماكس",
-          "commentator": "هشام معمر"
-        }
-      ],
-      "audio": [
-        "أون سبورت ماكس (هشام معمر)"
-      ],
-      "audio_text": "أون سبورت ماكس (هشام معمر)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "245069",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "كولتشستر يونايتد",
-      "away_team": "بورت فايل",
-      "home_logo": "https://jdwel.com/image/teams/1090.png",
-      "away_logo": "https://jdwel.com/image/teams/1108.png",
-      "match_time": "15 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     }
   ]
 }
