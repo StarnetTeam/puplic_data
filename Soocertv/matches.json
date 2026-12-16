@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-16T03:25:09Z",
-  "generated_at_local": "2026-12-16 05:25",
+  "generated_at_utc": "2026-12-16T14:43:49Z",
+  "generated_at_local": "2026-12-16 16:43",
   "timezone": "Africa/Cairo",
   "date": "2026-12-16",
   "matches": [
@@ -37,7 +37,7 @@
       "kickoff_utc": "2026-12-16T14:00:00Z",
       "kickoff_local": "2026-12-16 16:00",
       "status": "live",
-      "minute": "",
+      "minute": "38'",
       "home": {
         "name": "Vianense",
         "name_ar": "فيانينسي",
@@ -51,9 +51,9 @@
       },
       "away_ar": "مافرا",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -94,7 +94,7 @@
       "kickoff_utc": "2026-12-16T14:30:00Z",
       "kickoff_local": "2026-12-16 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "12'",
       "home": {
         "name": "Al Fateh",
         "name_ar": "الفاتح",
@@ -108,9 +108,9 @@
       },
       "away_ar": "الخلود",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -213,14 +213,14 @@
         "away": null,
         "display": null
       },
-      "channels_count": 2,
+      "channels_count": 7,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 1",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-1-hd.png",
           "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-1-hd/",
           "has_frequency": true,
-          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500 ‖ Astra 1N (19.2°E) | 12168 V | SR 29700 ‖ Eutelsat 16A (16.0°E) | 10928 H | SR 30000",
+          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500 ‖ Astra 1N (19.2°E) | 12168 V | SR 29700 ‖ Eutelsat 16A (16.0°E) | 10928 H | SR 30000 ‖ Optus 10 (156.0°E) | 12518 H | SR 27800 ‖ Optus D3 (156.0°E) | 11845 H | SR 29450",
           "tunings": [
             {
               "position": "25.5°E",
@@ -261,10 +261,30 @@
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "Viaccess",
               "package": ""
+            },
+            {
+              "position": "156.0°E",
+              "satellite": "Optus 10",
+              "frequency": "12518",
+              "polarization": "H",
+              "symbol_rate": "27800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Irdeto, Videoguard",
+              "package": ""
+            },
+            {
+              "position": "156.0°E",
+              "satellite": "Optus D3",
+              "frequency": "11845",
+              "polarization": "H",
+              "symbol_rate": "29450",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto, Videoguard",
+              "package": ""
             }
           ],
           "original_name": "beIN Sports HD 1",
-          "merged_from": 2
+          "merged_from": 3
         },
         {
           "name": "beIN SPORTS en Español",
@@ -291,6 +311,181 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "PowerVu",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "M6",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/m6.png",
+          "page": "https://www.livesoccertv.com/channels/m6/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1N (19.2°E) | 12168 V | SR 29700 ‖ Eutelsat 16A (16.0°E) | 10845 H | SR 30000 ‖ Eutelsat 16A (16.0°E) | 11678 H | SR 30000 ‖ Hot Bird 13B (13.0°E) | 11681 H | SR 27500",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1N",
+              "frequency": "12168",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            },
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10845",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Mediaguard",
+              "package": ""
+            },
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11678",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Viaccess",
+              "package": ""
+            },
+            {
+              "position": "13.0°E",
+              "satellite": "Hot Bird 13B",
+              "frequency": "11681",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Viaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "SporTV",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sportv-brasil.gif",
+          "page": "https://www.livesoccertv.com/channels/sportv-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Star One C2 (70.0°W) | 11014 H | SR 29890 ‖ Star One C2 (70.0°W) | 11820 H | SR 29890 ‖ Star One C3 (75.0°W) | 4100 V | SR 30000",
+          "tunings": [
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11014",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11820",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "75.0°W",
+              "satellite": "Star One C3",
+              "frequency": "4100",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "PowerVu",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Globo",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/tv-globo-brazil.png",
+          "page": "https://www.livesoccertv.com/channels/tv-globo-brazil/",
+          "has_frequency": true,
+          "tuning_line": "Star One C2 (70.0°W) | 12120 V | SR 29890",
+          "tunings": [
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "12120",
+              "polarization": "V",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "TUDN",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/tdn-mexico.jpg",
+          "page": "https://www.livesoccertv.com/channels/tdn-mexico/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 117 West B (117.0°W) | 11520 H | SR 30000 ‖ Sky Mexico 1 (78.8°W) | 11820 V | SR 30000 ‖ Sky Mexico 1 (78.8°W) | 11980 V | SR 30000",
+          "tunings": [
+            {
+              "position": "117.0°W",
+              "satellite": "Eutelsat 117 West B",
+              "frequency": "11520",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Irdeto",
+              "package": ""
+            },
+            {
+              "position": "78.8°W",
+              "satellite": "Sky Mexico 1",
+              "frequency": "11820",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S, MPEG-2, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "78.8°W",
+              "satellite": "Sky Mexico 1",
+              "frequency": "11980",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "SABC 3",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/south-africa-broadcasting-corporation-3.jpg",
+          "page": "https://www.livesoccertv.com/channels/south-africa-broadcasting-corporation-3/",
+          "has_frequency": true,
+          "tuning_line": "Intelsat 39 (62.0°E) | 3977 L | SR 28750 ‖ SES 5 (5.0°E) | 11862 V | SR 27500",
+          "tunings": [
+            {
+              "position": "62.0°E",
+              "satellite": "Intelsat 39",
+              "frequency": "3977",
+              "polarization": "L",
+              "symbol_rate": "28750",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11862",
+              "polarization": "V",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
               "package": ""
             }
           ]
@@ -321,7 +516,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 12,
+      "channels_count": 14,
       "channels": [
         {
           "name": "Fox Sports 2 USA",
@@ -454,6 +649,45 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "Conax, Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "SporTV 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sportv-2-brasil.gif",
+          "page": "https://www.livesoccertv.com/channels/sportv-2-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Star One C2 (70.0°W) | 11740 H | SR 29890 ‖ Star One C2 (70.0°W) | 12120 V | SR 29890 ‖ Star One C3 (75.0°W) | 4100 V | SR 30000",
+          "tunings": [
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11740",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "12120",
+              "polarization": "V",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "75.0°W",
+              "satellite": "Star One C3",
+              "frequency": "4100",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "PowerVu",
               "package": ""
             }
           ]
@@ -663,6 +897,25 @@
           ]
         },
         {
+          "name": "Sportklub 2 Slovenia",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sportklub-2-slovenia.png",
+          "page": "https://www.livesoccertv.com/channels/sportklub-2-slovenia/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 11387 H | SR 30000",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11387",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "Movistar Liga de Campeones",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/movistar-liga-de-campeones.png",
           "page": "https://www.livesoccertv.com/channels/movistar-liga-de-campeones/",
@@ -717,7 +970,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 4,
+      "channels_count": 5,
       "channels": [
         {
           "name": "ESPN+",
@@ -763,6 +1016,25 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
               "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "SuperSport 5 Digitalb",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/supersport-5-digitalb.png",
+          "page": "https://www.livesoccertv.com/channels/supersport-5-digitalb/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 10804 H | SR 29950",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10804",
+              "polarization": "H",
+              "symbol_rate": "29950",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+              "encryption": "Conax",
               "package": ""
             }
           ]
@@ -871,8 +1143,37 @@
         "away": null,
         "display": null
       },
-      "channels_count": 1,
+      "channels_count": 2,
       "channels": [
+        {
+          "name": "Startimes Sports Life",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-life.jpg",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-life/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ SES 5 (5.0°E) | 12073 H | SR 27500",
+          "tunings": [
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "12073",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Conax, Panaccess",
+              "package": ""
+            }
+          ]
+        },
         {
           "name": "Canal 11 (Portugal)",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/canal-11-portugal.png",
@@ -1549,7 +1850,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 12,
+      "channels_count": 13,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -1704,6 +2005,35 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "Viaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Startimes Sports Arena",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-arena.png",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-arena/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ SES 5 (5.0°E) | 11996 H | SR 27500",
+          "tunings": [
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11996",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Conax, Panaccess",
               "package": ""
             }
           ]
@@ -1878,7 +2208,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 27,
+      "channels_count": 28,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 2",
@@ -1969,6 +2299,65 @@
             }
           ],
           "original_name": "beIN SPORTS 3"
+        },
+        {
+          "name": "Shabake 3",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/channel-3-iran.png",
+          "page": "https://www.livesoccertv.com/channels/channel-3-iran/",
+          "has_frequency": true,
+          "tuning_line": "Badr 5 (26.0°E) | 11881 H | SR 27500 ‖ Badr 5 (26.0°E) | 11900 V | SR 27500 ‖ Badr 5 (26.0°E) | 12265 H | SR 30000 ‖ Badr 5 (26.0°E) | 12303 H | SR 32000 ‖ Intelsat 39 (62.0°E) | 11555 V | SR 30000",
+          "tunings": [
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "11881",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "BISS",
+              "package": ""
+            },
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "11900",
+              "polarization": "V",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "12265",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "12303",
+              "polarization": "H",
+              "symbol_rate": "32000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "62.0°E",
+              "satellite": "Intelsat 39",
+              "frequency": "11555",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "BISS",
+              "package": ""
+            }
+          ]
         },
         {
           "name": "ESPN2 Mexico",
@@ -4064,7 +4453,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 1,
+      "channels_count": 2,
       "channels": [
         {
           "name": "ESPN+",
@@ -4094,6 +4483,35 @@
               "package": "Inter Satelital"
             }
           ]
+        },
+        {
+          "name": "M+ LALIGA TV 3",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/movistar-laliga-3.png",
+          "page": "https://www.livesoccertv.com/channels/movistar-laliga-3/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1KR (19.2°E) | 10729 V | SR 22000 ‖ Astra 1M (19.2°E) | 10788 V | SR 22000",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1KR",
+              "frequency": "10729",
+              "polarization": "V",
+              "symbol_rate": "22000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1M",
+              "frequency": "10788",
+              "polarization": "V",
+              "symbol_rate": "22000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Mediaguard, Nagravision",
+              "package": ""
+            }
+          ]
         }
       ]
     },
@@ -4121,7 +4539,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 12,
+      "channels_count": 13,
       "channels": [
         {
           "name": "ESPN+",
@@ -4522,6 +4940,25 @@
           ]
         },
         {
+          "name": "SuperSport 1 Digitalb",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/supersport-digitalb.gif",
+          "page": "https://www.livesoccertv.com/channels/supersport-digitalb/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 10845 H | SR 30000",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10845",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "ESPN4 Brazil",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fox-sports-brasil.png",
           "page": "https://www.livesoccertv.com/channels/fox-sports-brasil/",
@@ -4897,7 +5334,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 6,
+      "channels_count": 8,
       "channels": [
         {
           "name": "ESPN+",
@@ -4948,6 +5385,25 @@
           ]
         },
         {
+          "name": "SuperSport 4 Digitalb",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/supersport-4-digitalb.gif",
+          "page": "https://www.livesoccertv.com/channels/supersport-4-digitalb/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 10845 H | SR 30000",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10845",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "DIRECTV Sports Argentina",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/directv-argentina.png",
           "page": "https://www.livesoccertv.com/channels/directv-argentina/",
@@ -4991,6 +5447,55 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "Conax, Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Sportklub 3 Croatia",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sportklub-3-croatia.png",
+          "page": "https://www.livesoccertv.com/channels/sportklub-3-croatia/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 11221 H | SR 30000 ‖ Eutelsat 16A (16.0°E) | 11231 V | SR 42000 ‖ Eutelsat 16A (16.0°E) | 11512 H | SR 30000 ‖ Eutelsat 16A (16.0°E) | 11554 V | SR 30000",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11221",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11231",
+              "polarization": "V",
+              "symbol_rate": "42000",
+              "system": "DVB-S2, QPSK, MPEG-4",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11512",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "11554",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
               "package": ""
             }
           ]
@@ -5099,8 +5604,47 @@
         "away": null,
         "display": null
       },
-      "channels_count": 5,
+      "channels_count": 6,
       "channels": [
+        {
+          "name": "Startimes Sports Premium",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-premium-hd.jpg",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-premium-hd/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ Eutelsat 8 West B (8.0°W) | 3725 R | SR 30000 ‖ SES 5 (5.0°E) | 11996 H | SR 27500",
+          "tunings": [
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "3725",
+              "polarization": "R",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11996",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
         {
           "name": "beIN SPORTS en Español",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sport-en-espanol.png",
