@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T09:06:41Z",
-  "generated_at_local": "2026-12-17 11:06",
+  "generated_at_utc": "2026-12-17T15:57:19Z",
+  "generated_at_local": "2026-12-17 17:57",
   "timezone": "Africa/Cairo",
   "date": "2026-12-17",
   "matches": [
@@ -10,7 +10,7 @@
       "kickoff_utc": "2026-12-17T14:45:00Z",
       "kickoff_local": "2026-12-17 16:45",
       "status": "live",
-      "minute": "",
+      "minute": "49'",
       "home": {
         "name": "Al Riyadh",
         "name_ar": "الرياض",
@@ -24,9 +24,9 @@
       },
       "away_ar": "الاتحاد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
       },
       "channels_count": 2,
       "channels": [
@@ -3330,7 +3330,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 10,
+      "channels_count": 11,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 5",
@@ -3361,25 +3361,6 @@
             }
           ],
           "original_name": "beIN Sports HD 5"
-        },
-        {
-          "name": "DAZN3 Portugal",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-3-portugal.png",
-          "page": "https://www.livesoccertv.com/channels/eleven-sports-3-portugal/",
-          "has_frequency": true,
-          "tuning_line": "Hispasat 30W-5 (30.0°W) | 12207 H | SR 27500",
-          "tunings": [
-            {
-              "position": "30.0°W",
-              "satellite": "Hispasat 30W-5",
-              "frequency": "12207",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4",
-              "encryption": "Nagravision",
-              "package": ""
-            }
-          ]
         },
         {
           "name": "Sky Sport Austria 1",
@@ -3435,6 +3416,35 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "SONY TEN 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ten-2-india.png",
+          "page": "https://www.livesoccertv.com/channels/ten-2-india/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-2 (45.0°E) | 11475 V | SR 32000 ‖ Azerspace-2 (45.0°E) | 11515 V | SR 23700",
+          "tunings": [
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "11475",
+              "polarization": "V",
+              "symbol_rate": "32000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto",
+              "package": ""
+            },
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "11515",
+              "polarization": "V",
+              "symbol_rate": "23700",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Irdeto",
               "package": ""
             }
           ]
@@ -3566,6 +3576,25 @@
           ]
         },
         {
+          "name": "DAZN3 Portugal",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-sports-3-portugal.png",
+          "page": "https://www.livesoccertv.com/channels/eleven-sports-3-portugal/",
+          "has_frequency": true,
+          "tuning_line": "Hispasat 30W-5 (30.0°W) | 12207 H | SR 27500",
+          "tunings": [
+            {
+              "position": "30.0°W",
+              "satellite": "Hispasat 30W-5",
+              "frequency": "12207",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "Movistar Liga de Campeones 3",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/multifutbol-3-spain.png",
           "page": "https://www.livesoccertv.com/channels/multifutbol-3-spain/",
@@ -3629,7 +3658,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 15,
+      "channels_count": 17,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 4",
@@ -3783,6 +3812,25 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, QPSK, MPEG-4, HD",
               "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "SONY TEN 1",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ten-1-india.png",
+          "page": "https://www.livesoccertv.com/channels/ten-1-india/",
+          "has_frequency": true,
+          "tuning_line": "Azerspace-2 (45.0°E) | 11515 V | SR 23700",
+          "tunings": [
+            {
+              "position": "45.0°E",
+              "satellite": "Azerspace-2",
+              "frequency": "11515",
+              "polarization": "V",
+              "symbol_rate": "23700",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Irdeto",
               "package": ""
             }
           ]
@@ -4036,6 +4084,35 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "Varzish Sport",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/varzish-sport-tj.png",
+          "page": "https://www.livesoccertv.com/channels/varzish-sport-tj/",
+          "has_frequency": true,
+          "tuning_line": "Al Yah 1 (52.5°E) | 11785 H | SR 27500 ‖ NSS 12 (57.0°E) | 11566 H | SR 10750",
+          "tunings": [
+            {
+              "position": "52.5°E",
+              "satellite": "Al Yah 1",
+              "frequency": "11785",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+              "encryption": "BISS",
+              "package": ""
+            },
+            {
+              "position": "57.0°E",
+              "satellite": "NSS 12",
+              "frequency": "11566",
+              "polarization": "H",
+              "symbol_rate": "10750",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "BISS",
+              "package": ""
+            }
+          ]
         }
       ]
     },
@@ -4187,7 +4264,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 16,
+      "channels_count": 17,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -4633,6 +4710,35 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "ON Football",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bdtv-bongda-tv-vietnam.png",
+          "page": "https://www.livesoccertv.com/channels/bdtv-bongda-tv-vietnam/",
+          "has_frequency": true,
+          "tuning_line": "Vinasat 1 (132.0°E) | 10968 H | SR 28800 ‖ Vinasat 1 (132.0°E) | 11589 H | SR 28800",
+          "tunings": [
+            {
+              "position": "132.0°E",
+              "satellite": "Vinasat 1",
+              "frequency": "10968",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto",
+              "package": ""
+            },
+            {
+              "position": "132.0°E",
+              "satellite": "Vinasat 1",
+              "frequency": "11589",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            }
+          ]
         }
       ]
     },
@@ -5036,7 +5142,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 20,
+      "channels_count": 21,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -5067,6 +5173,45 @@
             }
           ],
           "original_name": "beIN SPORTS 3"
+        },
+        {
+          "name": "Startimes Sports Premium",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-premium-hd.jpg",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-premium-hd/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ Eutelsat 8 West B (8.0°W) | 3725 R | SR 30000 ‖ SES 5 (5.0°E) | 11996 H | SR 27500",
+          "tunings": [
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "3725",
+              "polarization": "R",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11996",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
         },
         {
           "name": "Gosat/Zoom IPAudio 2",
@@ -5706,7 +5851,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 17,
+      "channels_count": 18,
       "channels": [
         {
           "name": "IRIB Varzesh",
@@ -6198,6 +6343,45 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
               "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "ESPN Brazil",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-brasil.png",
+          "page": "https://www.livesoccertv.com/channels/espn-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 28 (89.0°W) | 11960 H | SR 28800 ‖ Star One C2 (70.0°W) | 11780 H | SR 29890 ‖ Star One C2 (70.0°W) | 11960 V | SR 29900",
+          "tunings": [
+            {
+              "position": "89.0°W",
+              "satellite": "Galaxy 28",
+              "frequency": "11960",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11780",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11960",
+              "polarization": "V",
+              "symbol_rate": "29900",
+              "system": "DVB-S2, HD",
+              "encryption": "Nagravision",
               "package": ""
             }
           ]
