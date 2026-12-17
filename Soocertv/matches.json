@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T02:40:48Z",
-  "generated_at_local": "2026-12-17 04:40",
+  "generated_at_utc": "2026-12-17T09:06:41Z",
+  "generated_at_local": "2026-12-17 11:06",
   "timezone": "Africa/Cairo",
   "date": "2026-12-17",
   "matches": [
@@ -2732,38 +2732,8 @@
         "away": null,
         "display": null
       },
-      "channels_count": 15,
+      "channels_count": 14,
       "channels": [
-        {
-          "name": "Gosat/Zoom IPAudio 1",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-1-hd.png",
-          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-1-hd/",
-          "has_frequency": true,
-          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500",
-          "tunings": [
-            {
-              "position": "25.5°E",
-              "satellite": "Es'hail 1",
-              "frequency": "11547",
-              "polarization": "V",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            },
-            {
-              "position": "8.0°W",
-              "satellite": "Eutelsat 8 West B",
-              "frequency": "11013",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            }
-          ],
-          "original_name": "beIN Sports HD 1"
-        },
         {
           "name": "Claro Sports",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/claro-sports.png",
