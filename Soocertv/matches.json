@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T23:46:51Z",
-  "generated_at_local": "2026-12-18 01:46",
+  "generated_at_utc": "2026-12-18T03:26:48Z",
+  "generated_at_local": "2026-12-18 05:26",
   "timezone": "Africa/Cairo",
   "date": "2026-12-18",
   "matches": [
@@ -138,6 +138,54 @@
       "status": "live",
       "minute": "",
       "home": {
+        "name": "Nîmes",
+        "name_ar": "نيم",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/nimes.png"
+      },
+      "home_ar": "نيم",
+      "away": {
+        "name": "Cannes",
+        "name_ar": "كان",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/cannes.png"
+      },
+      "away_ar": "كان",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 1,
+      "channels": [
+        {
+          "name": "Gosat/Zoom IPAudio 7",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-7.png",
+          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-7/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1M (19.2°E) | 11895 V | SR 29700",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1M",
+              "frequency": "11895",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            }
+          ],
+          "original_name": "beIN Sports MAX 7"
+        }
+      ]
+    },
+    {
+      "competition": "France - Coupe de France",
+      "competition_ar": "فرنسا - كأس فرنسا",
+      "kickoff_utc": "2026-12-18T17:00:00Z",
+      "kickoff_local": "2026-12-18 19:00",
+      "status": "live",
+      "minute": "",
+      "home": {
         "name": "Nice",
         "name_ar": "لطيف - جيد",
         "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/nice.png"
@@ -154,7 +202,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 3,
+      "channels_count": 4,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 2",
@@ -274,56 +322,64 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "Win Sports",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/win-sports-colombia.png",
+          "page": "https://www.livesoccertv.com/channels/win-sports-colombia/",
+          "has_frequency": true,
+          "tuning_line": "Intelsat 11 (43.1°W) | 3830 H | SR 9600 ‖ Telstar 12V (15.0°W) | 11795 H | SR 45000",
+          "tunings": [
+            {
+              "position": "43.1°W",
+              "satellite": "Intelsat 11",
+              "frequency": "3830",
+              "polarization": "H",
+              "symbol_rate": "9600",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Irdeto",
+              "package": ""
+            },
+            {
+              "position": "15.0°W",
+              "satellite": "Telstar 12V",
+              "frequency": "11795",
+              "polarization": "H",
+              "symbol_rate": "45000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            }
+          ]
         }
       ]
     },
     {
-      "competition": "France - Coupe de France",
-      "competition_ar": "فرنسا - كأس فرنسا",
+      "competition": "Turkey - Super Lig",
+      "competition_ar": "تركيا - الدوري التركي",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "kickoff_local": "2026-12-18 19:00",
       "status": "live",
       "minute": "",
       "home": {
-        "name": "Nîmes",
-        "name_ar": "نيم",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/nimes.png"
+        "name": "Amed SK",
+        "name_ar": "أميد إس كيه",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/turkey/logos/diskispor.png"
       },
-      "home_ar": "نيم",
+      "home_ar": "أميد إس كيه",
       "away": {
-        "name": "Cannes",
-        "name_ar": "كان",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/cannes.png"
+        "name": "Göztepe",
+        "name_ar": "جوزتيبي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/turkey/logos/goztepe.png"
       },
-      "away_ar": "كان",
+      "away_ar": "جوزتيبي",
       "score": {
         "home": null,
         "away": null,
         "display": null
       },
-      "channels_count": 1,
-      "channels": [
-        {
-          "name": "Gosat/Zoom IPAudio 7",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-7.png",
-          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-7/",
-          "has_frequency": true,
-          "tuning_line": "Astra 1M (19.2°E) | 11895 V | SR 29700",
-          "tunings": [
-            {
-              "position": "19.2°E",
-              "satellite": "Astra 1M",
-              "frequency": "11895",
-              "polarization": "V",
-              "symbol_rate": "29700",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision, Viaccess",
-              "package": ""
-            }
-          ],
-          "original_name": "beIN Sports MAX 7"
-        }
-      ]
+      "channels_count": 0,
+      "channels": []
     },
     {
       "competition": "Turkey - Super Lig",
@@ -735,33 +791,6 @@
       ]
     },
     {
-      "competition": "Turkey - Super Lig",
-      "competition_ar": "تركيا - الدوري التركي",
-      "kickoff_utc": "2026-12-18T17:00:00Z",
-      "kickoff_local": "2026-12-18 19:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Amed SK",
-        "name_ar": "أميد إس كيه",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/turkey/logos/diskispor.png"
-      },
-      "home_ar": "أميد إس كيه",
-      "away": {
-        "name": "Göztepe",
-        "name_ar": "جوزتيبي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/turkey/logos/goztepe.png"
-      },
-      "away_ar": "جوزتيبي",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
       "competition": "Italy - Serie A",
       "competition_ar": "إيطاليا - الدوري الإيطالي",
       "kickoff_utc": "2026-12-18T17:30:00Z",
@@ -785,7 +814,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 17,
+      "channels_count": 18,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -832,6 +861,45 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
               "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "ESPN Brazil",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-brasil.png",
+          "page": "https://www.livesoccertv.com/channels/espn-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 28 (89.0°W) | 11960 H | SR 28800 ‖ Star One C2 (70.0°W) | 11780 H | SR 29890 ‖ Star One C2 (70.0°W) | 11960 V | SR 29900",
+          "tunings": [
+            {
+              "position": "89.0°W",
+              "satellite": "Galaxy 28",
+              "frequency": "11960",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11780",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11960",
+              "polarization": "V",
+              "symbol_rate": "29900",
+              "system": "DVB-S2, HD",
+              "encryption": "Nagravision",
               "package": ""
             }
           ]
@@ -1589,7 +1657,7 @@
       "away": {
         "name": "Freiburg",
         "name_ar": "فرايبورغ",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/sc-freiburg.png"
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/germany/logos/freiburg-frauen.png"
       },
       "away_ar": "فرايبورغ",
       "score": {
@@ -1608,17 +1676,71 @@
       "status": "live",
       "minute": "",
       "home": {
-        "name": "Burnley U21",
-        "name_ar": "بيرنلي تحت 21",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/burnley-u21.png"
+        "name": "Arsenal U21",
+        "name_ar": "ارسنال تحت 21",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/arsenal-u21.png"
       },
-      "home_ar": "بيرنلي تحت 21",
+      "home_ar": "ارسنال تحت 21",
       "away": {
-        "name": "Middlesbrough U21",
-        "name_ar": "ميدلسبره تحت 21 سنة",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/middlesbrough-u21.png"
+        "name": "Manchester City U21",
+        "name_ar": "مانشستر سيتي تحت 21 سنة",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/manchester-city-u21.png"
       },
-      "away_ar": "ميدلسبره تحت 21 سنة",
+      "away_ar": "مانشستر سيتي تحت 21 سنة",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - Premier League 2",
+      "competition_ar": "إنجلترا - الدوري الممتاز 2",
+      "kickoff_utc": "2026-12-18T19:00:00Z",
+      "kickoff_local": "2026-12-18 21:00",
+      "status": "live",
+      "minute": "",
+      "home": {
+        "name": "West Ham U21",
+        "name_ar": "وست هام تحت 21",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/west-ham-u21.png"
+      },
+      "home_ar": "وست هام تحت 21",
+      "away": {
+        "name": "Leeds United U21",
+        "name_ar": "ليدز يونايتد تحت 21 سنة",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/leeds-united-u21.png"
+      },
+      "away_ar": "ليدز يونايتد تحت 21 سنة",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - Premier League 2",
+      "competition_ar": "إنجلترا - الدوري الممتاز 2",
+      "kickoff_utc": "2026-12-18T19:00:00Z",
+      "kickoff_local": "2026-12-18 21:00",
+      "status": "live",
+      "minute": "",
+      "home": {
+        "name": "Stoke City U21",
+        "name_ar": "ستوك سيتي تحت 21",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/stoke-city-u21.png"
+      },
+      "home_ar": "ستوك سيتي تحت 21",
+      "away": {
+        "name": "Blackburn U21",
+        "name_ar": "بلاكبيرن تحت 21",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/blackburn-u21.png"
+      },
+      "away_ar": "بلاكبيرن تحت 21",
       "score": {
         "home": null,
         "away": null,
@@ -1712,71 +1834,17 @@
       "status": "live",
       "minute": "",
       "home": {
-        "name": "Stoke City U21",
-        "name_ar": "ستوك سيتي تحت 21",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/stoke-city-u21.png"
+        "name": "Burnley U21",
+        "name_ar": "بيرنلي تحت 21",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/burnley-u21.png"
       },
-      "home_ar": "ستوك سيتي تحت 21",
+      "home_ar": "بيرنلي تحت 21",
       "away": {
-        "name": "Blackburn U21",
-        "name_ar": "بلاكبيرن تحت 21",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/blackburn-u21.png"
+        "name": "Middlesbrough U21",
+        "name_ar": "ميدلسبره تحت 21 سنة",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/middlesbrough-u21.png"
       },
-      "away_ar": "بلاكبيرن تحت 21",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - Premier League 2",
-      "competition_ar": "إنجلترا - الدوري الممتاز 2",
-      "kickoff_utc": "2026-12-18T19:00:00Z",
-      "kickoff_local": "2026-12-18 21:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "West Ham U21",
-        "name_ar": "وست هام تحت 21",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/west-ham-u21.png"
-      },
-      "home_ar": "وست هام تحت 21",
-      "away": {
-        "name": "Leeds United U21",
-        "name_ar": "ليدز يونايتد تحت 21 سنة",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/leeds-united-u21.png"
-      },
-      "away_ar": "ليدز يونايتد تحت 21 سنة",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - Premier League 2",
-      "competition_ar": "إنجلترا - الدوري الممتاز 2",
-      "kickoff_utc": "2026-12-18T19:00:00Z",
-      "kickoff_local": "2026-12-18 21:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Arsenal U21",
-        "name_ar": "ارسنال تحت 21",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/arsenal-u21.png"
-      },
-      "home_ar": "ارسنال تحت 21",
-      "away": {
-        "name": "Manchester City U21",
-        "name_ar": "مانشستر سيتي تحت 21 سنة",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/manchester-city-u21.png"
-      },
-      "away_ar": "مانشستر سيتي تحت 21 سنة",
+      "away_ar": "ميدلسبره تحت 21 سنة",
       "score": {
         "home": null,
         "away": null,
@@ -2003,7 +2071,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 27,
+      "channels_count": 29,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 1",
@@ -2080,6 +2148,25 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4",
               "encryption": "BISS",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "ESPN3 Argentina",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-3-latin-america.gif",
+          "page": "https://www.livesoccertv.com/channels/espn-3-latin-america/",
+          "has_frequency": true,
+          "tuning_line": "Telstar 12V (15.0°W) | 11795 H | SR 45000",
+          "tunings": [
+            {
+              "position": "15.0°W",
+              "satellite": "Telstar 12V",
+              "frequency": "11795",
+              "polarization": "H",
+              "symbol_rate": "45000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Verimatrix (B)",
               "package": ""
             }
           ]
@@ -2205,6 +2292,45 @@
               "symbol_rate": "27500",
               "system": "DVB-S, MPEG-2",
               "encryption": "",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "SporTV",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sportv-brasil.gif",
+          "page": "https://www.livesoccertv.com/channels/sportv-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Star One C2 (70.0°W) | 11014 H | SR 29890 ‖ Star One C2 (70.0°W) | 11820 H | SR 29890 ‖ Star One C3 (75.0°W) | 4100 V | SR 30000",
+          "tunings": [
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11014",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11820",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "75.0°W",
+              "satellite": "Star One C3",
+              "frequency": "4100",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "PowerVu",
               "package": ""
             }
           ]
@@ -2736,7 +2862,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 20,
+      "channels_count": 21,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -2802,6 +2928,45 @@
               "symbol_rate": "22000",
               "system": "DVB-S, MPEG-4",
               "encryption": "Mediaguard, Viaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "ESPN Brazil",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-brasil.png",
+          "page": "https://www.livesoccertv.com/channels/espn-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 28 (89.0°W) | 11960 H | SR 28800 ‖ Star One C2 (70.0°W) | 11780 H | SR 29890 ‖ Star One C2 (70.0°W) | 11960 V | SR 29900",
+          "tunings": [
+            {
+              "position": "89.0°W",
+              "satellite": "Galaxy 28",
+              "frequency": "11960",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11780",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11960",
+              "polarization": "V",
+              "symbol_rate": "29900",
+              "system": "DVB-S2, HD",
+              "encryption": "Nagravision",
               "package": ""
             }
           ]
@@ -3616,124 +3781,97 @@
       "status": "live",
       "minute": "",
       "home": {
-        "name": "Versailles",
-        "name_ar": "فرساي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/versailles.jpg"
+        "name": "Stade Bordelais",
+        "name_ar": "ستاد بورديليه",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/stade-bordelais.png"
       },
-      "home_ar": "فرساي",
+      "home_ar": "ستاد بورديليه",
       "away": {
-        "name": "Nantes",
-        "name_ar": "نانت",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/nantes.png"
+        "name": "Lorient",
+        "name_ar": "لوريان",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/lorient.png"
       },
-      "away_ar": "نانت",
+      "away_ar": "لوريان",
       "score": {
         "home": null,
         "away": null,
         "display": null
       },
-      "channels_count": 1,
+      "channels_count": 3,
       "channels": [
         {
-          "name": "Gosat/Zoom IPAudio 5",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-5.png",
-          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-5/",
+          "name": "Gosat/Zoom IPAudio 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-2-hd.png",
+          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-2-hd/",
           "has_frequency": true,
-          "tuning_line": "Astra 1M (19.2°E) | 11856 V | SR 29700",
+          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500",
           "tunings": [
             {
-              "position": "19.2°E",
-              "satellite": "Astra 1M",
-              "frequency": "11856",
+              "position": "25.5°E",
+              "satellite": "Es'hail 1",
+              "frequency": "11547",
               "polarization": "V",
-              "symbol_rate": "29700",
+              "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision, Viaccess",
+              "encryption": "Irdeto, Videoguard",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11013",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto, Videoguard",
               "package": ""
             }
           ],
-          "original_name": "beIN Sports MAX 5"
-        }
-      ]
-    },
-    {
-      "competition": "France - Coupe de France",
-      "competition_ar": "فرنسا - كأس فرنسا",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_local": "2026-12-18 21:45",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Bayonne",
-        "name_ar": "بايون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/bayonne.png"
-      },
-      "home_ar": "بايون",
-      "away": {
-        "name": "Angers SCO",
-        "name_ar": "أنجيه منظمة شنغهاي للتعاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/angers.png"
-      },
-      "away_ar": "أنجيه منظمة شنغهاي للتعاون",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 1,
-      "channels": [
+          "original_name": "beIN Sports HD 2"
+        },
         {
-          "name": "Gosat/Zoom IPAudio 6",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-6.png",
-          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-6/",
+          "name": "Startimes Sports Focus",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-focus.jpg",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-focus/",
           "has_frequency": true,
-          "tuning_line": "Astra 1M (19.2°E) | 11856 V | SR 29700",
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ Eutelsat 8 West B (8.0°W) | 3725 R | SR 30000 ‖ SES 5 (5.0°E) | 11996 H | SR 27500",
           "tunings": [
             {
-              "position": "19.2°E",
-              "satellite": "Astra 1M",
-              "frequency": "11856",
-              "polarization": "V",
-              "symbol_rate": "29700",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision, Viaccess",
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "3725",
+              "polarization": "R",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11996",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4",
+              "encryption": "Conax",
               "package": ""
             }
-          ],
-          "original_name": "beIN Sports MAX 6"
-        }
-      ]
-    },
-    {
-      "competition": "France - Coupe de France",
-      "competition_ar": "فرنسا - كأس فرنسا",
-      "kickoff_utc": "2026-12-18T19:45:00Z",
-      "kickoff_local": "2026-12-18 21:45",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Clermont",
-        "name_ar": "كليرمونت",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/clermont.png"
-      },
-      "home_ar": "كليرمونت",
-      "away": {
-        "name": "Red Star",
-        "name_ar": "النجم الاحمر",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/red-star.png"
-      },
-      "away_ar": "النجم الاحمر",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 1,
-      "channels": [
+          ]
+        },
         {
-          "name": "Gosat/Zoom IPAudio 8",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-8.png",
-          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-8/",
+          "name": "Gosat/Zoom IPAudio 7",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-7.png",
+          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-7/",
           "has_frequency": true,
           "tuning_line": "Astra 1M (19.2°E) | 11895 V | SR 29700",
           "tunings": [
@@ -3748,7 +3886,7 @@
               "package": ""
             }
           ],
-          "original_name": "beIN Sports MAX 8"
+          "original_name": "beIN Sports MAX 7"
         }
       ]
     },
@@ -3896,97 +4034,28 @@
       "status": "live",
       "minute": "",
       "home": {
-        "name": "Stade Bordelais",
-        "name_ar": "ستاد بورديليه",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/stade-bordelais.png"
+        "name": "Clermont",
+        "name_ar": "كليرمونت",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/clermont.png"
       },
-      "home_ar": "ستاد بورديليه",
+      "home_ar": "كليرمونت",
       "away": {
-        "name": "Lorient",
-        "name_ar": "لوريان",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/lorient.png"
+        "name": "Red Star",
+        "name_ar": "النجم الاحمر",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/red-star.png"
       },
-      "away_ar": "لوريان",
+      "away_ar": "النجم الاحمر",
       "score": {
         "home": null,
         "away": null,
         "display": null
       },
-      "channels_count": 3,
+      "channels_count": 1,
       "channels": [
         {
-          "name": "Gosat/Zoom IPAudio 2",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-2-hd.png",
-          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-2-hd/",
-          "has_frequency": true,
-          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500",
-          "tunings": [
-            {
-              "position": "25.5°E",
-              "satellite": "Es'hail 1",
-              "frequency": "11547",
-              "polarization": "V",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            },
-            {
-              "position": "8.0°W",
-              "satellite": "Eutelsat 8 West B",
-              "frequency": "11013",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            }
-          ],
-          "original_name": "beIN Sports HD 2"
-        },
-        {
-          "name": "Startimes Sports Focus",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-focus.jpg",
-          "page": "https://www.livesoccertv.com/channels/startimes-sports-focus/",
-          "has_frequency": true,
-          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ Eutelsat 8 West B (8.0°W) | 3725 R | SR 30000 ‖ SES 5 (5.0°E) | 11996 H | SR 27500",
-          "tunings": [
-            {
-              "position": "3.1°E",
-              "satellite": "Eutelsat 3B",
-              "frequency": "4063",
-              "polarization": "L",
-              "symbol_rate": "33900",
-              "system": "DVB-S2, QPSK, HEVC",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "8.0°W",
-              "satellite": "Eutelsat 8 West B",
-              "frequency": "3725",
-              "polarization": "R",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "5.0°E",
-              "satellite": "SES 5",
-              "frequency": "11996",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, QPSK, MPEG-4",
-              "encryption": "Conax",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "Gosat/Zoom IPAudio 7",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-7.png",
-          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-7/",
+          "name": "Gosat/Zoom IPAudio 8",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-8.png",
+          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-8/",
           "has_frequency": true,
           "tuning_line": "Astra 1M (19.2°E) | 11895 V | SR 29700",
           "tunings": [
@@ -4001,7 +4070,103 @@
               "package": ""
             }
           ],
-          "original_name": "beIN Sports MAX 7"
+          "original_name": "beIN Sports MAX 8"
+        }
+      ]
+    },
+    {
+      "competition": "France - Coupe de France",
+      "competition_ar": "فرنسا - كأس فرنسا",
+      "kickoff_utc": "2026-12-18T19:45:00Z",
+      "kickoff_local": "2026-12-18 21:45",
+      "status": "live",
+      "minute": "",
+      "home": {
+        "name": "Bayonne",
+        "name_ar": "بايون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/bayonne.png"
+      },
+      "home_ar": "بايون",
+      "away": {
+        "name": "Angers SCO",
+        "name_ar": "أنجيه منظمة شنغهاي للتعاون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/angers.png"
+      },
+      "away_ar": "أنجيه منظمة شنغهاي للتعاون",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 1,
+      "channels": [
+        {
+          "name": "Gosat/Zoom IPAudio 6",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-6.png",
+          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-6/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1M (19.2°E) | 11856 V | SR 29700",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1M",
+              "frequency": "11856",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            }
+          ],
+          "original_name": "beIN Sports MAX 6"
+        }
+      ]
+    },
+    {
+      "competition": "France - Coupe de France",
+      "competition_ar": "فرنسا - كأس فرنسا",
+      "kickoff_utc": "2026-12-18T19:45:00Z",
+      "kickoff_local": "2026-12-18 21:45",
+      "status": "live",
+      "minute": "",
+      "home": {
+        "name": "Versailles",
+        "name_ar": "فرساي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/versailles.jpg"
+      },
+      "home_ar": "فرساي",
+      "away": {
+        "name": "Nantes",
+        "name_ar": "نانت",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/nantes.png"
+      },
+      "away_ar": "نانت",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 1,
+      "channels": [
+        {
+          "name": "Gosat/Zoom IPAudio 5",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-5.png",
+          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-5/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1M (19.2°E) | 11856 V | SR 29700",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1M",
+              "frequency": "11856",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            }
+          ],
+          "original_name": "beIN Sports MAX 5"
         }
       ]
     },
