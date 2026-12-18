@@ -1,6 +1,6 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2026-12-18T06:02:57.211130+00:00",
+  "generated_at_utc": "2026-12-18T13:30:44.502844+00:00",
   "matches": [
     {
       "id": "240063",
@@ -64,14 +64,14 @@
       "match_time": "18 ديسمبر 2026، 16:00",
       "audio_items": [
         {
-          "channel": "ثمانية",
-          "commentator": "غير محدد"
+          "channel": "ثمانية 2",
+          "commentator": "راشد الدوسري"
         }
       ],
       "audio": [
-        "Thamanya — ثمانية (غير محدد)"
+        "Thamanya 2 — ثمانية 2 (راشد الدوسري)"
       ],
-      "audio_text": "Thamanya — ثمانية (غير محدد)",
+      "audio_text": "Thamanya 2 — ثمانية 2 (راشد الدوسري)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
@@ -85,14 +85,14 @@
       "match_time": "18 ديسمبر 2026، 17:45",
       "audio_items": [
         {
-          "channel": "ثمانية",
-          "commentator": "غير محدد"
+          "channel": "ثمانية 1",
+          "commentator": "مشعل الشمري"
         }
       ],
       "audio": [
-        "Thamanya — ثمانية (غير محدد)"
+        "Thamanya 1 — ثمانية 1 (مشعل الشمري)"
       ],
-      "audio_text": "Thamanya — ثمانية (غير محدد)",
+      "audio_text": "Thamanya 1 — ثمانية 1 (مشعل الشمري)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
@@ -167,18 +167,12 @@
       "home_logo": "https://jdwel.com/image/teams/6917.png",
       "away_logo": "https://jdwel.com/image/teams/tur_goztepe.png",
       "match_time": "18 ديسمبر 2026، 20:00",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 2 TR",
-          "commentator": "غير محدد"
-        }
-      ],
-      "audio": [
-        "الصوتية الثانية — Audio 2 (غير محدد)"
-      ],
-      "audio_text": "الصوتية الثانية — Audio 2 (غير محدد)",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
       "id": "251585",
