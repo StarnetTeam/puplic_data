@@ -1,184 +1,141 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2026-12-17T20:10:33.385303+00:00",
+  "generated_at_utc": "2026-12-18T00:02:51.469334+00:00",
   "matches": [
     {
-      "id": "255052",
+      "id": "240063",
+      "competition": "الدوري الإيطالي",
+      "home_team": "فروسينوني",
+      "away_team": "لاتسيو",
+      "home_logo": "https://jdwel.com/image/teams/1124.png",
+      "away_logo": "https://jdwel.com/image/teams/ita_lazio.png",
+      "match_time": "18 ديسمبر 2026، 20:30",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
+      "channel_names_mode": "custom",
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+    },
+    {
+      "id": "240061",
+      "competition": "الدوري الإيطالي",
+      "home_team": "ليتشي",
+      "away_team": "إنتر ميلان",
+      "home_logo": "https://jdwel.com/image/teams/896.png",
+      "away_logo": "https://jdwel.com/image/teams/2034.png",
+      "match_time": "18 ديسمبر 2026، 22:45",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
+      "channel_names_mode": "custom",
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+    },
+    {
+      "id": "255051",
       "competition": "دوري روشن السعودي",
-      "home_team": "الرياض",
-      "away_team": "الاتحاد",
-      "home_logo": "https://jdwel.com/image/teams/1810.png",
-      "away_logo": "https://jdwel.com/image/teams/2839.png",
-      "match_time": "17 ديسمبر 2026، 17:45",
-      "audio_items": [
-        {
-          "channel": "ثمانية 2",
-          "commentator": "سعد يحيى"
-        },
-        {
-          "channel": "ثمانية (اشتراك)",
-          "commentator": "مشعل الشمري"
-        }
-      ],
-      "audio": [
-        "Thamanya 2 — ثمانية 2 (سعد يحيى)",
-        "Thamanya — ثمانية (اشتراك) (مشعل الشمري)"
-      ],
-      "audio_text": "Thamanya 2 — ثمانية 2 (سعد يحيى) | Thamanya — ثمانية (اشتراك) (مشعل الشمري)",
+      "home_team": "الخليج",
+      "away_team": "الدرعية",
+      "home_logo": "https://jdwel.com/image/teams/2840.png",
+      "away_logo": "https://jdwel.com/image/teams/4203.png",
+      "match_time": "18 ديسمبر 2026، 16:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
-      "id": "255050",
+      "id": "255054",
       "competition": "دوري روشن السعودي",
-      "home_team": "الهلال",
-      "away_team": "أبها",
-      "home_logo": "https://jdwel.com/image/teams/2761.png",
-      "away_logo": "https://jdwel.com/image/teams/2451.png",
-      "match_time": "17 ديسمبر 2026، 19:00",
-      "audio_items": [
-        {
-          "channel": "ثمانية 1",
-          "commentator": "خالد المديفر و محمد الزيدان"
-        },
-        {
-          "channel": "ثمانية (اشتراك)",
-          "commentator": "فهد العتيبي"
-        }
-      ],
-      "audio": [
-        "Thamanya 1 — ثمانية 1 (خالد المديفر و محمد الزيدان)",
-        "Thamanya — ثمانية (اشتراك) (فهد العتيبي)"
-      ],
-      "audio_text": "Thamanya 1 — ثمانية 1 (خالد المديفر و محمد الزيدان) | Thamanya — ثمانية (اشتراك) (فهد العتيبي)",
+      "home_team": "التعاون",
+      "away_team": "الفيصلي",
+      "home_logo": "https://jdwel.com/image/teams/5338.png",
+      "away_logo": "https://jdwel.com/image/teams/3215.png",
+      "match_time": "18 ديسمبر 2026، 17:45",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
-      "id": "265587",
-      "competition": "كأس الرابطة الإنجليزية",
-      "home_team": "فليتوود تاون",
-      "away_team": "إيفرتون",
-      "home_logo": "https://jdwel.com/image/teams/eng_fleetwood_town.png",
-      "away_logo": "https://jdwel.com/image/teams/1684.png",
-      "match_time": "17 ديسمبر 2026، 23:00",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 9",
-          "commentator": "محمد بركات"
-        }
-      ],
-      "audio": [
-        "الصوتية التاسعة — Audio 9 (محمد بركات)"
-      ],
-      "audio_text": "الصوتية التاسعة — Audio 9 (محمد بركات)",
+      "id": "242634",
+      "competition": "الدوري الألماني",
+      "home_team": "بايرن ميونخ",
+      "away_team": "فيردر بريمن",
+      "home_logo": "https://jdwel.com/image/teams/1300.png",
+      "away_logo": "https://jdwel.com/image/teams/7447.png",
+      "match_time": "18 ديسمبر 2026، 22:30",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
-      "id": "267814",
-      "competition": "كأس ملك إسبانيا",
-      "home_team": "أندورا",
-      "away_team": "تينيريفي",
-      "home_logo": "https://jdwel.com/image/teams/3457.png",
-      "away_logo": "https://jdwel.com/image/teams/1558.png",
-      "match_time": "17 ديسمبر 2026، 21:00",
-      "audio_items": [
-        {
-          "channel": "MBC شاهد",
-          "commentator": "عبدالعزيز الزيد"
-        }
-      ],
-      "audio": [
-        "MBC شاهد (عبدالعزيز الزيد)"
-      ],
-      "audio_text": "MBC شاهد (عبدالعزيز الزيد)",
+      "id": "265544",
+      "competition": "دوري أبطال أفريقيا",
+      "home_team": "بيراميدز",
+      "away_team": "الهلال",
+      "home_logo": "https://jdwel.com/image/teams/2524.png",
+      "away_logo": "https://jdwel.com/image/teams/2939.png",
+      "match_time": "18 ديسمبر 2026، 19:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
-      "id": "267822",
-      "competition": "كأس ملك إسبانيا",
-      "home_team": "قادش",
-      "away_team": "سبورتينغ خيخون",
-      "home_logo": "https://jdwel.com/image/teams/spa_cadiz.png",
-      "away_logo": "https://jdwel.com/image/teams/spa_sporting_gijon.png",
-      "match_time": "17 ديسمبر 2026، 21:00",
-      "audio_items": [
-        {
-          "channel": "MBC شاهد",
-          "commentator": "عبدالله المحيسن"
-        }
-      ],
-      "audio": [
-        "MBC شاهد (عبدالله المحيسن)"
-      ],
-      "audio_text": "MBC شاهد (عبدالله المحيسن)",
+      "id": "265575",
+      "competition": "دوري أبطال أفريقيا",
+      "home_team": "الترجي التونسي",
+      "away_team": "بيترو أتلتيكو",
+      "home_logo": "https://jdwel.com/image/teams/1182.png",
+      "away_logo": "https://jdwel.com/image/teams/ang_petro_de_luanda.png",
+      "match_time": "18 ديسمبر 2026، 22:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
-      "id": "267823",
-      "competition": "كأس ملك إسبانيا",
-      "home_team": "ريال أفيلا",
-      "away_team": "ريال مدريد",
-      "home_logo": "https://jdwel.com/image/teams/spa_real_avila.png",
-      "away_logo": "https://jdwel.com/image/teams/2605.png",
-      "match_time": "17 ديسمبر 2026، 23:00",
-      "audio_items": [
-        {
-          "channel": "MBC شاهد",
-          "commentator": "عصام عبده"
-        }
-      ],
-      "audio": [
-        "MBC شاهد (عصام عبده)"
-      ],
-      "audio_text": "MBC شاهد (عصام عبده)",
+      "id": "251583",
+      "competition": "الدوري التركي",
+      "home_team": "آميد سبورتيف",
+      "away_team": "جوزتيبي",
+      "home_logo": "https://jdwel.com/image/teams/6917.png",
+      "away_logo": "https://jdwel.com/image/teams/tur_goztepe.png",
+      "match_time": "18 ديسمبر 2026، 20:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     },
     {
-      "id": "267824",
-      "competition": "كأس ملك إسبانيا",
-      "home_team": "غرناطة",
-      "away_team": "أتلتيك بيلباو",
-      "home_logo": "https://jdwel.com/image/teams/spa_granada.png",
-      "away_logo": "https://jdwel.com/image/teams/2033.png",
-      "match_time": "17 ديسمبر 2026، 23:00",
-      "audio_items": [
-        {
-          "channel": "MBC شاهد",
-          "commentator": "فهد عريشي"
-        }
-      ],
-      "audio": [
-        "MBC شاهد (فهد عريشي)"
-      ],
-      "audio_text": "MBC شاهد (فهد عريشي)",
+      "id": "251585",
+      "competition": "الدوري التركي",
+      "home_team": "قاسم باشا",
+      "away_team": "فنربخشة",
+      "home_logo": "https://jdwel.com/image/teams/tur_kasimpasa.png",
+      "away_logo": "https://jdwel.com/image/teams/7452.png",
+      "match_time": "18 ديسمبر 2026، 20:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "244938",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "كرو ألكساندرا",
-      "away_team": "سالفورد سيتي",
-      "home_logo": "https://jdwel.com/image/teams/7577.png",
-      "away_logo": "https://jdwel.com/image/teams/7012.png",
-      "match_time": "17 ديسمبر 2026، 23:00",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS EN2",
-          "commentator": "تعليق إنجليزي"
-        }
-      ],
-      "audio": [
-        "beIN SPORTS EN2 (تعليق إنجليزي)"
-      ],
-      "audio_text": "beIN SPORTS EN2 (تعليق إنجليزي)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     }
   ]
 }
