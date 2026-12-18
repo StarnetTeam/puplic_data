@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T11:32:01+00:00",
-  "channel_count": 414,
+  "last_updated": "2026-12-18T11:04:20+00:00",
+  "channel_count": 415,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -4871,6 +4871,25 @@
         ]
       },
       "cached_at": "2026-08-28T17:16:22+00:00"
+    },
+    "sat.1 hd": {
+      "name": "SAT.1 HD",
+      "details": {
+        "transponders": [
+          {
+            "Name": "ASTRA 1F,1G,1H,1KR,1L",
+            "Position": "19.2E",
+            "Frequency": "11464.00",
+            "Polarisation": "H",
+            "SR": "22000",
+            "FEC": "2/3",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "Nagravision 3"
+          }
+        ]
+      },
+      "cached_at": "2026-12-18T11:04:20+00:00"
     },
     "servus tv austria hd": {
       "name": "Servus TV Austria HD",
