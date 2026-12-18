@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-18T09:56:50Z",
-  "generated_at_local": "2026-12-18 11:56",
+  "generated_at_utc": "2026-12-18T16:02:32Z",
+  "generated_at_local": "2026-12-18 18:02",
   "timezone": "Africa/Cairo",
   "date": "2026-12-18",
   "matches": [
@@ -9,8 +9,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز 2",
       "kickoff_utc": "2026-12-18T13:00:00Z",
       "kickoff_local": "2026-12-18 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "scheduled",
+      "minute": "FT",
       "home": {
         "name": "Norwich U21",
         "name_ar": "نورويتش تحت 21",
@@ -37,7 +37,7 @@
       "kickoff_utc": "2026-12-18T16:00:00Z",
       "kickoff_local": "2026-12-18 18:00",
       "status": "live",
-      "minute": "",
+      "minute": "2'",
       "home": {
         "name": "Pyramids FC",
         "name_ar": "نادي بيراميدز",
@@ -51,9 +51,9 @@
       },
       "away_ar": "الهلال امدرمان",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 2,
       "channels": [
@@ -441,7 +441,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 13,
+      "channels_count": 14,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -607,6 +607,45 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
               "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "ESPN4 Brazil",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fox-sports-brasil.png",
+          "page": "https://www.livesoccertv.com/channels/fox-sports-brasil/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 28 (89.0°W) | 11960 H | SR 28800 ‖ Star One C2 (70.0°W) | 11014 H | SR 29890 ‖ Star One C2 (70.0°W) | 11170 V | SR 29890",
+          "tunings": [
+            {
+              "position": "89.0°W",
+              "satellite": "Galaxy 28",
+              "frequency": "11960",
+              "polarization": "H",
+              "symbol_rate": "28800",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Verimatrix (B)",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11014",
+              "polarization": "H",
+              "symbol_rate": "29890",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C2",
+              "frequency": "11170",
+              "polarization": "V",
+              "symbol_rate": "29890",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
               "package": ""
             }
           ]
@@ -2938,7 +2977,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 21,
+      "channels_count": 22,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 3",
@@ -2969,6 +3008,65 @@
             }
           ],
           "original_name": "beIN SPORTS 3"
+        },
+        {
+          "name": "Shabake 3",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/channel-3-iran.png",
+          "page": "https://www.livesoccertv.com/channels/channel-3-iran/",
+          "has_frequency": true,
+          "tuning_line": "Badr 5 (26.0°E) | 11881 H | SR 27500 ‖ Badr 5 (26.0°E) | 11900 V | SR 27500 ‖ Badr 5 (26.0°E) | 12265 H | SR 30000 ‖ Badr 5 (26.0°E) | 12303 H | SR 32000 ‖ Intelsat 39 (62.0°E) | 11555 V | SR 30000",
+          "tunings": [
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "11881",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "BISS",
+              "package": ""
+            },
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "11900",
+              "polarization": "V",
+              "symbol_rate": "27500",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "12265",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "12303",
+              "polarization": "H",
+              "symbol_rate": "32000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "62.0°E",
+              "satellite": "Intelsat 39",
+              "frequency": "11555",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "BISS",
+              "package": ""
+            }
+          ]
         },
         {
           "name": "Tring Sport 1",
