@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-18T16:02:32Z",
-  "generated_at_local": "2026-12-18 18:02",
+  "generated_at_utc": "2026-12-18T20:41:15Z",
+  "generated_at_local": "2026-12-18 22:41",
   "timezone": "Africa/Cairo",
   "date": "2026-12-18",
   "matches": [
@@ -36,8 +36,8 @@
       "competition_ar": "أفريقيا - دوري أبطال أفريقيا",
       "kickoff_utc": "2026-12-18T16:00:00Z",
       "kickoff_local": "2026-12-18 18:00",
-      "status": "live",
-      "minute": "2'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Pyramids FC",
         "name_ar": "نادي بيراميدز",
@@ -51,9 +51,9 @@
       },
       "away_ar": "الهلال امدرمان",
       "score": {
-        "home": 0,
-        "away": 0,
-        "display": "0 - 0"
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 2,
       "channels": [
@@ -104,8 +104,8 @@
       "competition_ar": "فرنسا - كأس فرنسا",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "kickoff_local": "2026-12-18 19:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Reims",
         "name_ar": "ريمس",
@@ -119,9 +119,9 @@
       },
       "away_ar": "روان",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 2,
+        "display": "2 - 2"
       },
       "channels_count": 2,
       "channels": [
@@ -172,8 +172,8 @@
       "competition_ar": "فرنسا - كأس فرنسا",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "kickoff_local": "2026-12-18 19:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Nîmes",
         "name_ar": "نيم",
@@ -187,9 +187,9 @@
       },
       "away_ar": "كان",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 1,
       "channels": [
@@ -220,8 +220,8 @@
       "competition_ar": "فرنسا - كأس فرنسا",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "kickoff_local": "2026-12-18 19:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Nice",
         "name_ar": "لطيف - جيد",
@@ -235,9 +235,9 @@
       },
       "away_ar": "تولوز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 1,
+        "display": "3 - 1"
       },
       "channels_count": 5,
       "channels": [
@@ -395,8 +395,8 @@
       "competition_ar": "تركيا - الدوري التركي",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "kickoff_local": "2026-12-18 19:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Amed SK",
         "name_ar": "أميد إس كيه",
@@ -410,9 +410,9 @@
       },
       "away_ar": "جوزتيبي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 0,
+        "display": "3 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -422,8 +422,8 @@
       "competition_ar": "تركيا - الدوري التركي",
       "kickoff_utc": "2026-12-18T17:00:00Z",
       "kickoff_local": "2026-12-18 19:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Kasımpaşa",
         "name_ar": "قاسم باشا",
@@ -437,9 +437,9 @@
       },
       "away_ar": "فنربخشة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 14,
       "channels": [
@@ -562,35 +562,6 @@
             }
           ],
           "original_name": "beIN Sports MAX 4"
-        },
-        {
-          "name": "beIN SPORTS en Español",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sport-en-espanol.png",
-          "page": "https://www.livesoccertv.com/channels/bein-sport-en-espanol/",
-          "has_frequency": true,
-          "tuning_line": "Echostar 14 (119.0°W) | 12268 L | SR 21500 ‖ Galaxy 23 (121.0°W) | 4140 V | SR 30000",
-          "tunings": [
-            {
-              "position": "119.0°W",
-              "satellite": "Echostar 14",
-              "frequency": "12268",
-              "polarization": "L",
-              "symbol_rate": "21500",
-              "system": "DVB-S, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision",
-              "package": "Dish USA"
-            },
-            {
-              "position": "121.0°W",
-              "satellite": "Galaxy 23",
-              "frequency": "4140",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "PowerVu",
-              "package": ""
-            }
-          ]
         },
         {
           "name": "SuperSport 2 Digitalb",
@@ -902,6 +873,35 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "beIN SPORTS en Español",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sport-en-espanol.png",
+          "page": "https://www.livesoccertv.com/channels/bein-sport-en-espanol/",
+          "has_frequency": true,
+          "tuning_line": "Echostar 14 (119.0°W) | 12268 L | SR 21500 ‖ Galaxy 23 (121.0°W) | 4140 V | SR 30000",
+          "tunings": [
+            {
+              "position": "119.0°W",
+              "satellite": "Echostar 14",
+              "frequency": "12268",
+              "polarization": "L",
+              "symbol_rate": "21500",
+              "system": "DVB-S, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": "Dish USA"
+            },
+            {
+              "position": "121.0°W",
+              "satellite": "Galaxy 23",
+              "frequency": "4140",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "PowerVu",
+              "package": ""
+            }
+          ]
         }
       ]
     },
@@ -910,8 +910,8 @@
       "competition_ar": "إيطاليا - الدوري الإيطالي",
       "kickoff_utc": "2026-12-18T17:30:00Z",
       "kickoff_local": "2026-12-18 19:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Frosinone",
         "name_ar": "فروزينوني",
@@ -925,9 +925,9 @@
       },
       "away_ar": "لاتسيو",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 6,
+        "display": "2 - 6"
       },
       "channels_count": 18,
       "channels": [
@@ -1761,8 +1761,8 @@
       "competition_ar": "ألمانيا - البوندسليغا للسيدات",
       "kickoff_utc": "2026-12-18T17:30:00Z",
       "kickoff_local": "2026-12-18 19:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Eintracht Frankfurt",
         "name_ar": "اينتراخت فرانكفورت",
@@ -1776,9 +1776,9 @@
       },
       "away_ar": "فرايبورغ",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 0,
+        "display": "3 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -1974,7 +1974,7 @@
       "kickoff_utc": "2026-12-18T19:00:00Z",
       "kickoff_local": "2026-12-18 21:00",
       "status": "live",
-      "minute": "",
+      "minute": "75'",
       "home": {
         "name": "ES Tunis",
         "name_ar": "وفاق تونس",
@@ -1988,9 +1988,9 @@
       },
       "away_ar": "بترو دي لواندا",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 3,
+        "display": "3 - 3"
       },
       "channels_count": 3,
       "channels": [
@@ -2110,7 +2110,7 @@
       "kickoff_utc": "2026-12-18T19:00:00Z",
       "kickoff_local": "2026-12-18 21:00",
       "status": "live",
-      "minute": "",
+      "minute": "78'",
       "home": {
         "name": "CR Belouizdad",
         "name_ar": "سي آر بلوزداد",
@@ -2124,9 +2124,9 @@
       },
       "away_ar": "اتحاد مانيما",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -2168,7 +2168,7 @@
       "kickoff_utc": "2026-12-18T19:30:00Z",
       "kickoff_local": "2026-12-18 21:30",
       "status": "live",
-      "minute": "",
+      "minute": "51'",
       "home": {
         "name": "Bayern München",
         "name_ar": "بايرن ميونخ",
@@ -2182,9 +2182,9 @@
       },
       "away_ar": "فيردر بريمن",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 29,
       "channels": [
@@ -2959,7 +2959,7 @@
       "kickoff_utc": "2026-12-18T19:45:00Z",
       "kickoff_local": "2026-12-18 21:45",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Lecce",
         "name_ar": "ليتشي",
@@ -2973,9 +2973,9 @@
       },
       "away_ar": "الدولية",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 3,
+        "display": "0 - 3"
       },
       "channels_count": 22,
       "channels": [
@@ -3926,7 +3926,7 @@
       "kickoff_utc": "2026-12-18T19:45:00Z",
       "kickoff_local": "2026-12-18 21:45",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Cambridge United",
         "name_ar": "كامبريدج يونايتد",
@@ -3940,9 +3940,9 @@
       },
       "away_ar": "ستيفنيج",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -3953,7 +3953,7 @@
       "kickoff_utc": "2026-12-18T19:45:00Z",
       "kickoff_local": "2026-12-18 21:45",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Versailles",
         "name_ar": "فرساي",
@@ -3967,9 +3967,9 @@
       },
       "away_ar": "نانت",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -4001,7 +4001,7 @@
       "kickoff_utc": "2026-12-18T19:45:00Z",
       "kickoff_local": "2026-12-18 21:45",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Stade Bordelais",
         "name_ar": "ستاد بورديليه",
@@ -4015,9 +4015,9 @@
       },
       "away_ar": "لوريان",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 3,
+        "display": "0 - 3"
       },
       "channels_count": 3,
       "channels": [
@@ -4118,7 +4118,7 @@
       "kickoff_utc": "2026-12-18T19:45:00Z",
       "kickoff_local": "2026-12-18 21:45",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Oberlauterbach",
         "name_ar": "اوبرلوترباخ",
@@ -4132,9 +4132,9 @@
       },
       "away_ar": "ستراسبورغ",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 4,
+        "display": "0 - 4"
       },
       "channels_count": 4,
       "channels": [
@@ -4254,7 +4254,7 @@
       "kickoff_utc": "2026-12-18T19:45:00Z",
       "kickoff_local": "2026-12-18 21:45",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Clermont",
         "name_ar": "كليرمونت",
@@ -4268,9 +4268,9 @@
       },
       "away_ar": "النجم الاحمر",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -4302,7 +4302,7 @@
       "kickoff_utc": "2026-12-18T19:45:00Z",
       "kickoff_local": "2026-12-18 21:45",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Bayonne",
         "name_ar": "بايون",
@@ -4316,9 +4316,9 @@
       },
       "away_ar": "أنجيه منظمة شنغهاي للتعاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -4350,7 +4350,7 @@
       "kickoff_utc": "2026-12-18T20:00:00Z",
       "kickoff_local": "2026-12-18 22:00",
       "status": "live",
-      "minute": "",
+      "minute": "41'",
       "home": {
         "name": "Pontarlier",
         "name_ar": "بونتارليير",
@@ -4364,9 +4364,9 @@
       },
       "away_ar": "سانت إتيان",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 1,
       "channels": [
