@@ -1,16 +1,43 @@
 {
-  "generated_at_utc": "2026-12-19T11:20:52Z",
-  "generated_at_local": "2026-12-19 13:20",
+  "generated_at_utc": "2026-12-19T16:01:50Z",
+  "generated_at_local": "2026-12-19 18:01",
   "timezone": "Africa/Cairo",
   "date": "2026-12-19",
   "matches": [
+    {
+      "competition": "England - National League N / S",
+      "competition_ar": "إنجلترا - الدوري الوطني N/S",
+      "kickoff_utc": "2026-12-19T08:00:00Z",
+      "kickoff_local": "2026-12-19 10:00",
+      "status": "live",
+      "minute": "",
+      "home": {
+        "name": "Farnham Town",
+        "name_ar": "مدينة فارنهام",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/farnham-town.png"
+      },
+      "home_ar": "مدينة فارنهام",
+      "away": {
+        "name": "Dagenham & Redbridge",
+        "name_ar": "داجنهام وريدبريدج",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/dagenham-amp-redbridge.png"
+      },
+      "away_ar": "داجنهام وريدبريدج",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 0,
+      "channels": []
+    },
     {
       "competition": "Turkey - Super Lig",
       "competition_ar": "تركيا - الدوري التركي",
       "kickoff_utc": "2026-12-19T10:30:00Z",
       "kickoff_local": "2026-12-19 12:30",
-      "status": "live",
-      "minute": "45'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Konyaspor",
         "name_ar": "كونياسبور",
@@ -36,8 +63,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T11:00:00Z",
       "kickoff_local": "2026-12-19 13:00",
-      "status": "live",
-      "minute": "12'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Blackburn Rovers U18",
         "name_ar": "بلاكبرن روفيرز, نادي كرة قدم انجليز;",
@@ -63,8 +90,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T11:00:00Z",
       "kickoff_local": "2026-12-19 13:00",
-      "status": "live",
-      "minute": "16'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Fulham U18",
         "name_ar": "فولهام تحت 18",
@@ -78,9 +105,9 @@
       },
       "away_ar": "أرسنال تحت 18 سنة",
       "score": {
-        "home": 0,
+        "home": 4,
         "away": 2,
-        "display": "0 - 2"
+        "display": "4 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -90,8 +117,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T11:00:00Z",
       "kickoff_local": "2026-12-19 13:00",
-      "status": "live",
-      "minute": "14'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Norwich City U18",
         "name_ar": "نورويتش سيتي تحت 18 سنة",
@@ -106,8 +133,8 @@
       "away_ar": "برمنغهام تحت 18",
       "score": {
         "home": 0,
-        "away": 1,
-        "display": "0 - 1"
+        "away": 3,
+        "display": "0 - 3"
       },
       "channels_count": 0,
       "channels": []
@@ -117,8 +144,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T11:00:00Z",
       "kickoff_local": "2026-12-19 13:00",
-      "status": "live",
-      "minute": "16'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Reading U18",
         "name_ar": "القراءة U18",
@@ -132,9 +159,9 @@
       },
       "away_ar": "بورنموث تحت 18 سنة",
       "score": {
-        "home": 0,
-        "away": 2,
-        "display": "0 - 2"
+        "home": 2,
+        "away": 3,
+        "display": "2 - 3"
       },
       "channels_count": 0,
       "channels": []
@@ -144,8 +171,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T11:00:00Z",
       "kickoff_local": "2026-12-19 13:00",
-      "status": "live",
-      "minute": "15'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Tottenham Hotspur U18",
         "name_ar": "توتنهام هوتسبير تحت 18 سنة",
@@ -159,9 +186,9 @@
       },
       "away_ar": "تشيلسي تحت 18 سنة",
       "score": {
-        "home": 0,
-        "away": 0,
-        "display": "0 - 0"
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 1,
       "channels": [
@@ -201,8 +228,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T11:00:00Z",
       "kickoff_local": "2026-12-19 13:00",
-      "status": "live",
-      "minute": "15'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "West Ham United U18",
         "name_ar": "وست هام يونايتد تحت 18 سنة",
@@ -216,9 +243,9 @@
       },
       "away_ar": "برايتون تحت 18",
       "score": {
-        "home": 0,
-        "away": 2,
-        "display": "0 - 2"
+        "home": 1,
+        "away": 6,
+        "display": "1 - 6"
       },
       "channels_count": 0,
       "channels": []
@@ -228,8 +255,8 @@
       "competition_ar": "ألمانيا - البوندسليغا للسيدات",
       "kickoff_utc": "2026-12-19T11:00:00Z",
       "kickoff_local": "2026-12-19 13:00",
-      "status": "live",
-      "minute": "15'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Köln",
         "name_ar": "كولن",
@@ -243,9 +270,9 @@
       },
       "away_ar": "شتوتغارت",
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0,
-        "display": "0 - 0"
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -255,8 +282,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T11:30:00Z",
       "kickoff_local": "2026-12-19 13:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Brentford U18",
         "name_ar": "برينتفورد تحت 18 سنة",
@@ -270,9 +297,9 @@
       },
       "away_ar": "كريستال بالاس تحت 18 سنة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 4,
+        "away": 1,
+        "display": "4 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -282,8 +309,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T12:00:00Z",
       "kickoff_local": "2026-12-19 14:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Manchester United U18",
         "name_ar": "مانشستر يونايتد تحت 18 سنة",
@@ -297,9 +324,9 @@
       },
       "away_ar": "ليستر سيتي تحت 18 سنة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -359,8 +386,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T12:00:00Z",
       "kickoff_local": "2026-12-19 14:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Southampton U18",
         "name_ar": "ساوثهامبتون تحت 18",
@@ -374,9 +401,9 @@
       },
       "away_ar": "أستون فيلا تحت 18 سنة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 8,
+        "display": "1 - 8"
       },
       "channels_count": 0,
       "channels": []
@@ -386,8 +413,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T12:00:00Z",
       "kickoff_local": "2026-12-19 14:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "West Bromwich Albion U18",
         "name_ar": "وست بروميتش ألبيون تحت 18 سنة",
@@ -401,9 +428,9 @@
       },
       "away_ar": "إبسويتش تحت 18",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -413,8 +440,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T12:00:00Z",
       "kickoff_local": "2026-12-19 14:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Wolves U18",
         "name_ar": "الذئاب U18",
@@ -428,9 +455,9 @@
       },
       "away_ar": "مانشستر سيتي تحت 18 سنة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 4,
+        "display": "2 - 4"
       },
       "channels_count": 0,
       "channels": []
@@ -440,8 +467,8 @@
       "competition_ar": "فرنسا - كأس فرنسا",
       "kickoff_utc": "2026-12-19T12:00:00Z",
       "kickoff_local": "2026-12-19 14:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Les Ulis",
         "name_ar": "ليه أوليس",
@@ -455,9 +482,9 @@
       },
       "away_ar": "سان أوين لاومون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 2,
       "channels": [
@@ -517,8 +544,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز",
       "kickoff_utc": "2026-12-19T12:30:00Z",
       "kickoff_local": "2026-12-19 14:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Brentford",
         "name_ar": "برنتفورد",
@@ -532,9 +559,9 @@
       },
       "away_ar": "نيوكاسل يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 4,
+        "display": "1 - 4"
       },
       "channels_count": 23,
       "channels": [
@@ -567,65 +594,6 @@
             }
           ],
           "original_name": "beIN Sports HD 1"
-        },
-        {
-          "name": "USA Network",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/usa-network.png",
-          "page": "https://www.livesoccertv.com/channels/usa-network/",
-          "has_frequency": true,
-          "tuning_line": "Echostar 14 (119.0°W) | 12384 L | SR 21500 ‖ Echostar 14 (119.0°W) | 12428 R | SR 21500 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3960 V | SR 30000 ‖ SES 11 (105.0°W) | 4080 V | SR 30000",
-          "tunings": [
-            {
-              "position": "119.0°W",
-              "satellite": "Echostar 14",
-              "frequency": "12384",
-              "polarization": "L",
-              "symbol_rate": "21500",
-              "system": "DVB-S, 8PSK, MPEG-2",
-              "encryption": "Nagravision",
-              "package": "Dish USA"
-            },
-            {
-              "position": "119.0°W",
-              "satellite": "Echostar 14",
-              "frequency": "12428",
-              "polarization": "R",
-              "symbol_rate": "21500",
-              "system": "DVB-S, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision",
-              "package": "Dish USA"
-            },
-            {
-              "position": "101.0°W",
-              "satellite": "SES 1",
-              "frequency": "3880",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "PowerVu",
-              "package": ""
-            },
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "3960",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-2",
-              "encryption": "Digicipher",
-              "package": "HITS Quantum"
-            },
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "4080",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-2, HD",
-              "encryption": "Digicipher",
-              "package": "HITS Quantum"
-            }
-          ]
         },
         {
           "name": "SuperSport 3 Digitalb",
@@ -1245,6 +1213,65 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "USA Network",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/usa-network.png",
+          "page": "https://www.livesoccertv.com/channels/usa-network/",
+          "has_frequency": true,
+          "tuning_line": "Echostar 14 (119.0°W) | 12384 L | SR 21500 ‖ Echostar 14 (119.0°W) | 12428 R | SR 21500 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3960 V | SR 30000 ‖ SES 11 (105.0°W) | 4080 V | SR 30000",
+          "tunings": [
+            {
+              "position": "119.0°W",
+              "satellite": "Echostar 14",
+              "frequency": "12384",
+              "polarization": "L",
+              "symbol_rate": "21500",
+              "system": "DVB-S, 8PSK, MPEG-2",
+              "encryption": "Nagravision",
+              "package": "Dish USA"
+            },
+            {
+              "position": "119.0°W",
+              "satellite": "Echostar 14",
+              "frequency": "12428",
+              "polarization": "R",
+              "symbol_rate": "21500",
+              "system": "DVB-S, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": "Dish USA"
+            },
+            {
+              "position": "101.0°W",
+              "satellite": "SES 1",
+              "frequency": "3880",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "PowerVu",
+              "package": ""
+            },
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "3960",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-2",
+              "encryption": "Digicipher",
+              "package": "HITS Quantum"
+            },
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "4080",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-2, HD",
+              "encryption": "Digicipher",
+              "package": "HITS Quantum"
+            }
+          ]
         }
       ]
     },
@@ -1253,8 +1280,8 @@
       "competition_ar": "إنجلترا - الدوري الأول",
       "kickoff_utc": "2026-12-19T12:30:00Z",
       "kickoff_local": "2026-12-19 14:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Barnsley",
         "name_ar": "بارنسلي",
@@ -1268,9 +1295,9 @@
       },
       "away_ar": "مدينة هيدرسفيلد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 4,
+        "display": "3 - 4"
       },
       "channels_count": 0,
       "channels": []
@@ -1280,8 +1307,8 @@
       "competition_ar": "إنجلترا - الدوري الأول",
       "kickoff_utc": "2026-12-19T12:30:00Z",
       "kickoff_local": "2026-12-19 14:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Sheffield Wednesday",
         "name_ar": "شيفيلد وينزداي",
@@ -1295,9 +1322,9 @@
       },
       "away_ar": "لوتون تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -1307,8 +1334,8 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2026-12-19T12:30:00Z",
       "kickoff_local": "2026-12-19 14:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Northampton Town",
         "name_ar": "نورثهامبتون تاون",
@@ -1322,9 +1349,9 @@
       },
       "away_ar": "اكستر سيتي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 2,
+        "display": "2 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -1334,8 +1361,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T12:30:00Z",
       "kickoff_local": "2026-12-19 14:30",
-      "status": "live",
-      "minute": "",
+      "status": "scheduled",
+      "minute": "FT",
       "home": {
         "name": "Middlesbrough U18",
         "name_ar": "ميدلسبره تحت 18",
@@ -1361,8 +1388,8 @@
       "competition_ar": "إسبانيا - الدوري الإسباني",
       "kickoff_utc": "2026-12-19T13:00:00Z",
       "kickoff_local": "2026-12-19 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Sevilla",
         "name_ar": "إشبيلية",
@@ -1376,9 +1403,9 @@
       },
       "away_ar": "راسينغ سانتاندير",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 4,
+        "away": 0,
+        "display": "4 - 0"
       },
       "channels_count": 21,
       "channels": [
@@ -1452,6 +1479,73 @@
           ]
         },
         {
+          "name": "SuperSport 2 Digitalb",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/supersport-2-digitalb.gif",
+          "page": "https://www.livesoccertv.com/channels/supersport-2-digitalb/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 16A (16.0°E) | 10845 H | SR 30000",
+          "tunings": [
+            {
+              "position": "16.0°E",
+              "satellite": "Eutelsat 16A",
+              "frequency": "10845",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "DIRECTV Sports Argentina",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/directv-argentina.png",
+          "page": "https://www.livesoccertv.com/channels/directv-argentina/",
+          "has_frequency": true,
+          "tuning_line": "SES 10 (67.0°W) | 11992 H | SR 4000",
+          "tunings": [
+            {
+              "position": "67.0°W",
+              "satellite": "SES 10",
+              "frequency": "11992",
+              "polarization": "H",
+              "symbol_rate": "4000",
+              "system": "DVB-S2, 8PSK, MPEG-2",
+              "encryption": "",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Startimes Sports Life",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-life.jpg",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-life/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ SES 5 (5.0°E) | 12073 H | SR 27500",
+          "tunings": [
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "12073",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4, HD",
+              "encryption": "Conax, Panaccess",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "ESPN Deportes USA",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-deportes.png",
           "page": "https://www.livesoccertv.com/channels/espn-deportes/",
@@ -1481,31 +1575,80 @@
           ]
         },
         {
-          "name": "ESPN+",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-plus.png",
-          "page": "https://www.livesoccertv.com/channels/espn-plus/",
+          "name": "Spíler2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/spiler2.png",
+          "page": "https://www.livesoccertv.com/channels/spiler2/",
           "has_frequency": true,
-          "tuning_line": "Star One C4 (70.0°W) | 11050 V | SR 27900 ‖ Telstar 12V (15.0°W) | 11919 H | SR 45000",
+          "tuning_line": "Amos 3 (4.0°W) | 10806 V | SR 30000 ‖ Amos 3 (4.0°W) | 11258 H | SR 30000 ‖ Thor 5 (0.8°W) | 11785 H | SR 28000 ‖ Thor 6 (0.8°W) | 11727 V | SR 28000",
           "tunings": [
             {
-              "position": "70.0°W",
-              "satellite": "Star One C4",
-              "frequency": "11050",
+              "position": "4.0°W",
+              "satellite": "Amos 3",
+              "frequency": "10806",
               "polarization": "V",
-              "symbol_rate": "27900",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision",
-              "package": "Claro Americas Norte"
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
             },
             {
-              "position": "15.0°W",
-              "satellite": "Telstar 12V",
-              "frequency": "11919",
+              "position": "4.0°W",
+              "satellite": "Amos 3",
+              "frequency": "11258",
               "polarization": "H",
-              "symbol_rate": "45000",
+              "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Verimatrix (B)",
-              "package": "Inter Satelital"
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "0.8°W",
+              "satellite": "Thor 5",
+              "frequency": "11785",
+              "polarization": "H",
+              "symbol_rate": "28000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Nagravision",
+              "package": ""
+            },
+            {
+              "position": "0.8°W",
+              "satellite": "Thor 6",
+              "frequency": "11727",
+              "polarization": "V",
+              "symbol_rate": "28000",
+              "system": "DVB-S, MPEG-2",
+              "encryption": "Conax, Cryptoworks, Irdeto, Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "One Sport",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/one-sport.png",
+          "page": "https://www.livesoccertv.com/channels/one-sport/",
+          "has_frequency": true,
+          "tuning_line": "Amos 3 (4.0°W) | 10972 V | SR 30000 ‖ Amos 7 (3.9°W) | 11103 V | SR 30000",
+          "tunings": [
+            {
+              "position": "4.0°W",
+              "satellite": "Amos 3",
+              "frequency": "10972",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            },
+            {
+              "position": "3.9°W",
+              "satellite": "Amos 7",
+              "frequency": "11103",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HEVC, UHD",
+              "encryption": "Videoguard",
+              "package": ""
             }
           ]
         },
@@ -1879,151 +2022,6 @@
           ]
         },
         {
-          "name": "SuperSport 2 Digitalb",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/supersport-2-digitalb.gif",
-          "page": "https://www.livesoccertv.com/channels/supersport-2-digitalb/",
-          "has_frequency": true,
-          "tuning_line": "Eutelsat 16A (16.0°E) | 10845 H | SR 30000",
-          "tunings": [
-            {
-              "position": "16.0°E",
-              "satellite": "Eutelsat 16A",
-              "frequency": "10845",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
-              "encryption": "Conax",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "DIRECTV Sports Argentina",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/directv-argentina.png",
-          "page": "https://www.livesoccertv.com/channels/directv-argentina/",
-          "has_frequency": true,
-          "tuning_line": "SES 10 (67.0°W) | 11992 H | SR 4000",
-          "tunings": [
-            {
-              "position": "67.0°W",
-              "satellite": "SES 10",
-              "frequency": "11992",
-              "polarization": "H",
-              "symbol_rate": "4000",
-              "system": "DVB-S2, 8PSK, MPEG-2",
-              "encryption": "",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "Startimes Sports Life",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-life.jpg",
-          "page": "https://www.livesoccertv.com/channels/startimes-sports-life/",
-          "has_frequency": true,
-          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ SES 5 (5.0°E) | 12073 H | SR 27500",
-          "tunings": [
-            {
-              "position": "3.1°E",
-              "satellite": "Eutelsat 3B",
-              "frequency": "4063",
-              "polarization": "L",
-              "symbol_rate": "33900",
-              "system": "DVB-S2, QPSK, HEVC",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "5.0°E",
-              "satellite": "SES 5",
-              "frequency": "12073",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, QPSK, MPEG-4, HD",
-              "encryption": "Conax, Panaccess",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "Spíler2",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/spiler2.png",
-          "page": "https://www.livesoccertv.com/channels/spiler2/",
-          "has_frequency": true,
-          "tuning_line": "Amos 3 (4.0°W) | 10806 V | SR 30000 ‖ Amos 3 (4.0°W) | 11258 H | SR 30000 ‖ Thor 5 (0.8°W) | 11785 H | SR 28000 ‖ Thor 6 (0.8°W) | 11727 V | SR 28000",
-          "tunings": [
-            {
-              "position": "4.0°W",
-              "satellite": "Amos 3",
-              "frequency": "10806",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "4.0°W",
-              "satellite": "Amos 3",
-              "frequency": "11258",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Conax",
-              "package": ""
-            },
-            {
-              "position": "0.8°W",
-              "satellite": "Thor 5",
-              "frequency": "11785",
-              "polarization": "H",
-              "symbol_rate": "28000",
-              "system": "DVB-S, MPEG-2",
-              "encryption": "Nagravision",
-              "package": ""
-            },
-            {
-              "position": "0.8°W",
-              "satellite": "Thor 6",
-              "frequency": "11727",
-              "polarization": "V",
-              "symbol_rate": "28000",
-              "system": "DVB-S, MPEG-2",
-              "encryption": "Conax, Cryptoworks, Irdeto, Nagravision",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "One Sport",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/one-sport.png",
-          "page": "https://www.livesoccertv.com/channels/one-sport/",
-          "has_frequency": true,
-          "tuning_line": "Amos 3 (4.0°W) | 10972 V | SR 30000 ‖ Amos 7 (3.9°W) | 11103 V | SR 30000",
-          "tunings": [
-            {
-              "position": "4.0°W",
-              "satellite": "Amos 3",
-              "frequency": "10972",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Videoguard",
-              "package": ""
-            },
-            {
-              "position": "3.9°W",
-              "satellite": "Amos 7",
-              "frequency": "11103",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, HEVC, UHD",
-              "encryption": "Videoguard",
-              "package": ""
-            }
-          ]
-        },
-        {
           "name": "Ziggo Sport 2",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ziggo-sport-voetbal.png",
           "page": "https://www.livesoccertv.com/channels/ziggo-sport-voetbal/",
@@ -2354,6 +2352,35 @@
           ]
         },
         {
+          "name": "ESPN+",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/espn-plus.png",
+          "page": "https://www.livesoccertv.com/channels/espn-plus/",
+          "has_frequency": true,
+          "tuning_line": "Star One C4 (70.0°W) | 11050 V | SR 27900 ‖ Telstar 12V (15.0°W) | 11919 H | SR 45000",
+          "tunings": [
+            {
+              "position": "70.0°W",
+              "satellite": "Star One C4",
+              "frequency": "11050",
+              "polarization": "V",
+              "symbol_rate": "27900",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": "Claro Americas Norte"
+            },
+            {
+              "position": "15.0°W",
+              "satellite": "Telstar 12V",
+              "frequency": "11919",
+              "polarization": "H",
+              "symbol_rate": "45000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Verimatrix (B)",
+              "package": "Inter Satelital"
+            }
+          ]
+        },
+        {
           "name": "ON Football",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bdtv-bongda-tv-vietnam.png",
           "page": "https://www.livesoccertv.com/channels/bdtv-bongda-tv-vietnam/",
@@ -2389,8 +2416,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T13:00:00Z",
       "kickoff_local": "2026-12-19 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Liverpool U18",
         "name_ar": "ليفربول تحت 18 سنة",
@@ -2404,9 +2431,9 @@
       },
       "away_ar": "نيوكاسل يونايتد تحت 18 سنة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 4,
+        "away": 0,
+        "display": "4 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -2416,8 +2443,8 @@
       "competition_ar": "ألمانيا - البوندسليغا للسيدات",
       "kickoff_utc": "2026-12-19T13:00:00Z",
       "kickoff_local": "2026-12-19 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Nürnberg",
         "name_ar": "نورنبرغ",
@@ -2431,9 +2458,9 @@
       },
       "away_ar": "فيردر بريمن",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -2443,8 +2470,8 @@
       "competition_ar": "أفريقيا - كأس الكونفدرالية الأفريقية",
       "kickoff_utc": "2026-12-19T13:00:00Z",
       "kickoff_local": "2026-12-19 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Red Arrows",
         "name_ar": "السهام الحمراء",
@@ -2458,9 +2485,9 @@
       },
       "away_ar": "سينجيدا بلاك ستارز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 2,
       "channels": [
@@ -2520,8 +2547,8 @@
       "competition_ar": "تركيا - الدوري التركي",
       "kickoff_utc": "2026-12-19T13:00:00Z",
       "kickoff_local": "2026-12-19 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "İstanbul Başakşehir",
         "name_ar": "اسطنبول باشاك شهير",
@@ -2535,9 +2562,9 @@
       },
       "away_ar": "بي بي أرضرومسبور",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -2547,8 +2574,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز تحت 18 سنة",
       "kickoff_utc": "2026-12-19T13:30:00Z",
       "kickoff_local": "2026-12-19 15:30",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Nottingham Forest U18",
         "name_ar": "نوتنغهام فورست تحت 18 سنة",
@@ -2562,9 +2589,9 @@
       },
       "away_ar": "ليدز يونايتد تحت 18 سنة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 1,
+        "display": "3 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -2574,8 +2601,8 @@
       "competition_ar": "إيطاليا - الدوري الإيطالي",
       "kickoff_utc": "2026-12-19T14:00:00Z",
       "kickoff_local": "2026-12-19 16:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Sassuolo",
         "name_ar": "ساسولو",
@@ -2589,9 +2616,9 @@
       },
       "away_ar": "بارما",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 4,
+        "away": 1,
+        "display": "4 - 1"
       },
       "channels_count": 19,
       "channels": [
@@ -3215,7 +3242,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "70'",
       "home": {
         "name": "Augsburg",
         "name_ar": "اوغسبورغ",
@@ -3229,9 +3256,9 @@
       },
       "away_ar": "بادربورن",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 3,
       "channels": [
@@ -3330,7 +3357,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "68'",
       "home": {
         "name": "Bayer Leverkusen",
         "name_ar": "باير ليفركوزن",
@@ -3344,9 +3371,9 @@
       },
       "away_ar": "اينتراخت فرانكفورت",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 16,
       "channels": [
@@ -3804,7 +3831,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "69'",
       "home": {
         "name": "Elversberg",
         "name_ar": "إلفرسبيرج",
@@ -3818,9 +3845,9 @@
       },
       "away_ar": "همبرغر إس في",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 4,
       "channels": [
@@ -3958,7 +3985,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "69'",
       "home": {
         "name": "Mainz 05",
         "name_ar": "ماينز 05",
@@ -3972,9 +3999,9 @@
       },
       "away_ar": "كولن",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 2,
+        "display": "2 - 2"
       },
       "channels_count": 5,
       "channels": [
@@ -4121,7 +4148,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "68'",
       "home": {
         "name": "Chambly",
         "name_ar": "شامبلي",
@@ -4135,9 +4162,9 @@
       },
       "away_ar": "إبينال",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 3,
+        "away": 0,
+        "display": "3 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -4169,7 +4196,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "71'",
       "home": {
         "name": "Limonest",
         "name_ar": "ليمونيست",
@@ -4183,9 +4210,9 @@
       },
       "away_ar": "آنسي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 1,
       "channels": [
@@ -4217,7 +4244,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "61'",
       "home": {
         "name": "St-Pryvé St-Hilaire",
         "name_ar": "سانت بريفي سانت هيلير",
@@ -4231,9 +4258,9 @@
       },
       "away_ar": "اورليانز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 1,
       "channels": [
@@ -4265,7 +4292,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "68'",
       "home": {
         "name": "Thaon",
         "name_ar": "ثون",
@@ -4279,9 +4306,9 @@
       },
       "away_ar": "كيفيلي روان",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 1,
       "channels": [
@@ -4313,7 +4340,7 @@
       "kickoff_utc": "2026-12-19T14:30:00Z",
       "kickoff_local": "2026-12-19 16:30",
       "status": "live",
-      "minute": "",
+      "minute": "66'",
       "home": {
         "name": "Montpellier",
         "name_ar": "مونبلييه",
@@ -4327,9 +4354,9 @@
       },
       "away_ar": "تامبونيز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 1,
       "channels": [
@@ -4361,7 +4388,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "AFC Bournemouth",
         "name_ar": "نادي بورنموث الآسيوي",
@@ -4375,9 +4402,9 @@
       },
       "away_ar": "مدينة كوفنتري",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 10,
       "channels": [
@@ -4671,7 +4698,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Leeds United",
         "name_ar": "ليدز يونايتد",
@@ -4685,9 +4712,9 @@
       },
       "away_ar": "فولهام",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 12,
       "channels": [
@@ -5058,7 +5085,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Manchester City",
         "name_ar": "مانشستر سيتي",
@@ -5072,9 +5099,9 @@
       },
       "away_ar": "هال سيتي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 33,
       "channels": [
@@ -6224,7 +6251,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "AFC Wimbledon",
         "name_ar": "الاتحاد الآسيوي ويمبلدون",
@@ -6238,9 +6265,9 @@
       },
       "away_ar": "أكسفورد يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6251,7 +6278,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Blackpool",
         "name_ar": "بلاكبول",
@@ -6265,9 +6292,9 @@
       },
       "away_ar": "بيرتون ألبيون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6278,7 +6305,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Bromley",
         "name_ar": "بروملي",
@@ -6292,9 +6319,9 @@
       },
       "away_ar": "برادفورد سيتي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6305,7 +6332,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Leyton Orient",
         "name_ar": "ليتون أورينت",
@@ -6319,9 +6346,9 @@
       },
       "away_ar": "نوتس كاونتي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6332,7 +6359,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Plymouth Argyle",
         "name_ar": "بليموث أرجايل",
@@ -6346,9 +6373,9 @@
       },
       "away_ar": "مانسفيلد تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -6359,23 +6386,23 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Reading",
         "name_ar": "قراءة",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/reading.png"
       },
       "home_ar": "قراءة",
       "away": {
         "name": "Leicester City",
         "name_ar": "ليستر سيتي",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/leicester-city.png"
       },
       "away_ar": "ليستر سيتي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6386,23 +6413,23 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Stockport County",
         "name_ar": "مقاطعة ستوكبورت",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/stockport-county.png"
       },
       "home_ar": "مقاطعة ستوكبورت",
       "away": {
         "name": "Milton Keynes Dons",
         "name_ar": "ميلتون كينز",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/milton-keynes-dons.png"
       },
       "away_ar": "ميلتون كينز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6413,23 +6440,23 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Wigan Athletic",
         "name_ar": "ويغان أثليتيك",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/wigan-athletic.png"
       },
       "home_ar": "ويغان أثليتيك",
       "away": {
         "name": "Peterborough United",
         "name_ar": "بيتربورو يونايتد",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/peterborough-united.png"
       },
       "away_ar": "بيتربورو يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6440,7 +6467,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Wycombe Wanderers",
         "name_ar": "وايكومب واندررز",
@@ -6454,9 +6481,9 @@
       },
       "away_ar": "دونكاستر روفرز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6467,7 +6494,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Accrington Stanley",
         "name_ar": "أكرينجتون ستانلي",
@@ -6481,9 +6508,9 @@
       },
       "away_ar": "تشيسترفيلد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6494,7 +6521,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Gillingham",
         "name_ar": "جيلينجهام",
@@ -6508,9 +6535,9 @@
       },
       "away_ar": "شلتنهام تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6521,7 +6548,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Grimsby Town",
         "name_ar": "غريمسبي تاون",
@@ -6535,9 +6562,9 @@
       },
       "away_ar": "بارنت",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6548,7 +6575,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Newport County",
         "name_ar": "مقاطعة نيوبورت",
@@ -6562,9 +6589,9 @@
       },
       "away_ar": "أولدهام أثليتيك",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6575,7 +6602,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Port Vale",
         "name_ar": "بورت فايل",
@@ -6589,9 +6616,9 @@
       },
       "away_ar": "روثرهام يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6602,7 +6629,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Rochdale",
         "name_ar": "روتشديل",
@@ -6616,9 +6643,9 @@
       },
       "away_ar": "بريستول روفرز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6629,7 +6656,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Swindon Town",
         "name_ar": "سويندون تاون",
@@ -6643,9 +6670,9 @@
       },
       "away_ar": "ترانمير روفرز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6656,7 +6683,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Walsall",
         "name_ar": "والسال",
@@ -6670,9 +6697,9 @@
       },
       "away_ar": "شروزبري تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6683,7 +6710,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "York City",
         "name_ar": "مدينة يورك",
@@ -6697,9 +6724,9 @@
       },
       "away_ar": "كراولي تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6710,7 +6737,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "AFC Telford United",
         "name_ar": "إيه إف سي تيلفورد يونايتد",
@@ -6724,9 +6751,9 @@
       },
       "away_ar": "مدينة وركسوب",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6737,7 +6764,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Buxton",
         "name_ar": "بوكستون",
@@ -6751,9 +6778,9 @@
       },
       "away_ar": "ساوثبورت",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6764,7 +6791,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Chorley",
         "name_ar": "كورلي",
@@ -6778,9 +6805,9 @@
       },
       "away_ar": "شيلدز الجنوبية",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -6791,7 +6818,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Darlington",
         "name_ar": "دارلينجتون",
@@ -6805,9 +6832,9 @@
       },
       "away_ar": "بيدفورد تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -6818,7 +6845,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Hebburn Town",
         "name_ar": "مدينة هيبورن",
@@ -6832,9 +6859,9 @@
       },
       "away_ar": "مدينة براكلي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6845,7 +6872,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "King's Lynn Town",
         "name_ar": "كينغز لين تاون",
@@ -6859,9 +6886,9 @@
       },
       "away_ar": "تشيستر",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6872,7 +6899,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Marine",
         "name_ar": "البحرية",
@@ -6886,9 +6913,9 @@
       },
       "away_ar": "هيريفورد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6899,7 +6926,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Merthyr Town",
         "name_ar": "ميرثير تاون",
@@ -6913,9 +6940,9 @@
       },
       "away_ar": "مدينة سبينيمور",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6926,7 +6953,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "27'",
       "home": {
         "name": "Morecambe",
         "name_ar": "موركامب",
@@ -6940,9 +6967,9 @@
       },
       "away_ar": "مدينة هاربورو",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -6953,7 +6980,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Oxford City",
         "name_ar": "مدينة أكسفورد",
@@ -6967,9 +6994,9 @@
       },
       "away_ar": "سبالدينج يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -6980,7 +7007,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Radcliffe Borough",
         "name_ar": "رادكليف بورو",
@@ -6994,9 +7021,9 @@
       },
       "away_ar": "ماكليسفيلد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7007,7 +7034,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Scarborough Athletic",
         "name_ar": "سكاربورو أتليتيك",
@@ -7021,9 +7048,9 @@
       },
       "away_ar": "مدينة هدنسفورد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -7034,7 +7061,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "38'",
       "home": {
         "name": "Billericay Town",
         "name_ar": "بيليريكاي تاون",
@@ -7048,9 +7075,9 @@
       },
       "away_ar": "الاتحاد الآسيوي توتون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -7061,7 +7088,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Chesham United",
         "name_ar": "تشيشام يونايتد",
@@ -7075,9 +7102,9 @@
       },
       "away_ar": "مدينة برينتري",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7088,7 +7115,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Dorking Wanderers",
         "name_ar": "دوركينغ واندررز",
@@ -7102,9 +7129,9 @@
       },
       "away_ar": "مايدينهيد يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -7115,34 +7142,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Farnham Town",
-        "name_ar": "مدينة فارنهام",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/farnham-town.png"
-      },
-      "home_ar": "مدينة فارنهام",
-      "away": {
-        "name": "Dagenham & Redbridge",
-        "name_ar": "داجنهام وريدبريدج",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/dagenham-amp-redbridge.png"
-      },
-      "away_ar": "داجنهام وريدبريدج",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - National League N / S",
-      "competition_ar": "إنجلترا - الدوري الوطني N/S",
-      "kickoff_utc": "2026-12-19T15:00:00Z",
-      "kickoff_local": "2026-12-19 17:00",
-      "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Folkestone Invicta",
         "name_ar": "فولكستون إنفيكتا",
@@ -7156,9 +7156,9 @@
       },
       "away_ar": "إبسفليت يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 3,
+        "display": "0 - 3"
       },
       "channels_count": 0,
       "channels": []
@@ -7169,7 +7169,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Hampton & Richmond",
         "name_ar": "هامبتون وريتشموند",
@@ -7183,9 +7183,9 @@
       },
       "away_ar": "ويستون-سوبر-مير",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7196,7 +7196,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Hemel Hempstead Town",
         "name_ar": "مدينة هيميل هيمبستيد",
@@ -7210,9 +7210,9 @@
       },
       "away_ar": "فارنبورو",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7223,7 +7223,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Maidstone United",
         "name_ar": "ميدستون يونايتد",
@@ -7237,9 +7237,9 @@
       },
       "away_ar": "والتون وهيرشام",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7250,7 +7250,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Salisbury City",
         "name_ar": "مدينة سالزبوري",
@@ -7264,9 +7264,9 @@
       },
       "away_ar": "هورشام",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -7277,7 +7277,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Slough Town",
         "name_ar": "سلاو تاون",
@@ -7291,9 +7291,9 @@
       },
       "away_ar": "دوفر أثليتيك",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7304,7 +7304,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Torquay United",
         "name_ar": "توركواي يونايتد",
@@ -7318,9 +7318,9 @@
       },
       "away_ar": "تونبريدج أنجلز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7331,7 +7331,7 @@
       "kickoff_utc": "2026-12-19T15:00:00Z",
       "kickoff_local": "2026-12-19 17:00",
       "status": "live",
-      "minute": "",
+      "minute": "HT",
       "home": {
         "name": "Truro City",
         "name_ar": "مدينة ترورو",
@@ -7345,9 +7345,9 @@
       },
       "away_ar": "مدينة تشيلمسفورد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -7358,7 +7358,7 @@
       "kickoff_utc": "2026-12-19T15:15:00Z",
       "kickoff_local": "2026-12-19 17:15",
       "status": "live",
-      "minute": "",
+      "minute": "39'",
       "home": {
         "name": "Valencia",
         "name_ar": "فالنسيا",
@@ -7372,9 +7372,9 @@
       },
       "away_ar": "اسبانيول",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 21,
       "channels": [
@@ -8335,7 +8335,7 @@
       "kickoff_utc": "2026-12-19T15:30:00Z",
       "kickoff_local": "2026-12-19 17:30",
       "status": "live",
-      "minute": "",
+      "minute": "27'",
       "home": {
         "name": "Excelsior",
         "name_ar": "نجارة",
@@ -8349,9 +8349,9 @@
       },
       "away_ar": "من الألف إلى الياء",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 5,
       "channels": [
