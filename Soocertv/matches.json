@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-20T01:36:36Z",
-  "generated_at_local": "2026-12-20 03:36",
+  "generated_at_utc": "2026-12-20T07:27:42Z",
+  "generated_at_local": "2026-12-20 09:27",
   "timezone": "Africa/Cairo",
   "date": "2026-12-20",
   "matches": [
@@ -7032,38 +7032,8 @@
         "away": null,
         "display": null
       },
-      "channels_count": 2,
+      "channels_count": 1,
       "channels": [
-        {
-          "name": "Gosat/Zoom IPAudio 2",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-2-hd.png",
-          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-2-hd/",
-          "has_frequency": true,
-          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500",
-          "tunings": [
-            {
-              "position": "25.5°E",
-              "satellite": "Es'hail 1",
-              "frequency": "11547",
-              "polarization": "V",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            },
-            {
-              "position": "8.0°W",
-              "satellite": "Eutelsat 8 West B",
-              "frequency": "11013",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            }
-          ],
-          "original_name": "beIN Sports HD 2"
-        },
         {
           "name": "Azam Sports HD",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/azam-sports-hd-tanzania.png",
@@ -8465,13 +8435,13 @@
       "home": {
         "name": "Saint-Omer",
         "name_ar": "سان عمر",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/saint-omer.png"
       },
       "home_ar": "سان عمر",
       "away": {
         "name": "Racing Besançon",
         "name_ar": "سباق بيزانسون",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/racing-besancon.jpg"
       },
       "away_ar": "سباق بيزانسون",
       "score": {
@@ -8513,13 +8483,13 @@
       "home": {
         "name": "Riviera",
         "name_ar": "ريفييرا",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/generic5.png"
       },
       "home_ar": "ريفييرا",
       "away": {
         "name": "Monaco",
         "name_ar": "موناكو",
-        "logo": null
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/france/logos/monaco.png"
       },
       "away_ar": "موناكو",
       "score": {
@@ -8527,8 +8497,97 @@
         "away": null,
         "display": null
       },
-      "channels_count": 1,
+      "channels_count": 4,
       "channels": [
+        {
+          "name": "Gosat/Zoom IPAudio 3",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-3-hd.png",
+          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-3-hd/",
+          "has_frequency": true,
+          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500",
+          "tunings": [
+            {
+              "position": "25.5°E",
+              "satellite": "Es'hail 1",
+              "frequency": "11547",
+              "polarization": "V",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto, Videoguard",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "11013",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Irdeto, Videoguard",
+              "package": ""
+            }
+          ],
+          "original_name": "beIN Sports HD 3"
+        },
+        {
+          "name": "Startimes Sports Focus",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/startimes-sports-focus.jpg",
+          "page": "https://www.livesoccertv.com/channels/startimes-sports-focus/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 3B (3.1°E) | 4063 L | SR 33900 ‖ Eutelsat 8 West B (8.0°W) | 3725 R | SR 30000 ‖ SES 5 (5.0°E) | 11996 H | SR 27500",
+          "tunings": [
+            {
+              "position": "3.1°E",
+              "satellite": "Eutelsat 3B",
+              "frequency": "4063",
+              "polarization": "L",
+              "symbol_rate": "33900",
+              "system": "DVB-S2, QPSK, HEVC",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "8.0°W",
+              "satellite": "Eutelsat 8 West B",
+              "frequency": "3725",
+              "polarization": "R",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            },
+            {
+              "position": "5.0°E",
+              "satellite": "SES 5",
+              "frequency": "11996",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, QPSK, MPEG-4",
+              "encryption": "Conax",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Gosat/Zoom IPAudio 5",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/be-in-sport-max-5.png",
+          "page": "https://www.livesoccertv.com/channels/be-in-sport-max-5/",
+          "has_frequency": true,
+          "tuning_line": "Astra 1M (19.2°E) | 11856 V | SR 29700",
+          "tunings": [
+            {
+              "position": "19.2°E",
+              "satellite": "Astra 1M",
+              "frequency": "11856",
+              "polarization": "V",
+              "symbol_rate": "29700",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision, Viaccess",
+              "package": ""
+            }
+          ],
+          "original_name": "beIN Sports MAX 5"
+        },
         {
           "name": "beIN SPORTS en Español",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sport-en-espanol.png",
@@ -12640,38 +12699,8 @@
         "away": null,
         "display": null
       },
-      "channels_count": 29,
+      "channels_count": 28,
       "channels": [
-        {
-          "name": "Gosat/Zoom IPAudio 1",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-arabia-1-hd.png",
-          "page": "https://www.livesoccertv.com/channels/bein-sports-arabia-1-hd/",
-          "has_frequency": true,
-          "tuning_line": "Es'hail 1 (25.5°E) | 11547 V | SR 27500 ‖ Eutelsat 8 West B (8.0°W) | 11013 H | SR 27500",
-          "tunings": [
-            {
-              "position": "25.5°E",
-              "satellite": "Es'hail 1",
-              "frequency": "11547",
-              "polarization": "V",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            },
-            {
-              "position": "8.0°W",
-              "satellite": "Eutelsat 8 West B",
-              "frequency": "11013",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Irdeto, Videoguard",
-              "package": ""
-            }
-          ],
-          "original_name": "beIN Sports HD 1"
-        },
         {
           "name": "Gosat/Zoom IPAudio 2",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/bein-sports-2-australia.png",
