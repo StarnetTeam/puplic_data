@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-22T11:54:29Z",
-  "generated_at_local": "2026-12-22 13:54",
+  "generated_at_utc": "2026-12-22T18:34:53Z",
+  "generated_at_local": "2026-12-22 20:34",
   "timezone": "Africa/Cairo",
   "date": "2026-12-22",
   "matches": [
@@ -9,8 +9,8 @@
       "competition_ar": "مصر - الدوري المصري الممتاز",
       "kickoff_utc": "2026-12-22T15:00:00Z",
       "kickoff_local": "2026-12-22 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Abu Qair Semad",
         "name_ar": "أبو قير السماد",
@@ -24,9 +24,9 @@
       },
       "away_ar": "وادي دجلة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -56,8 +56,8 @@
       "competition_ar": "مصر - الدوري المصري الممتاز",
       "kickoff_utc": "2026-12-22T15:00:00Z",
       "kickoff_local": "2026-12-22 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Asyut Petrol",
         "name_ar": "بنزين اسيوط",
@@ -71,9 +71,9 @@
       },
       "away_ar": "إنبي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
       },
       "channels_count": 1,
       "channels": [
@@ -93,7 +93,7 @@
       "kickoff_utc": "2026-12-22T18:00:00Z",
       "kickoff_local": "2026-12-22 20:00",
       "status": "live",
-      "minute": "",
+      "minute": "31'",
       "home": {
         "name": "Ghazl El Mehalla",
         "name_ar": "غزل المحلة",
@@ -107,9 +107,9 @@
       },
       "away_ar": "المقاولون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 0,
+        "display": "0 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -140,7 +140,7 @@
       "kickoff_utc": "2026-12-22T18:00:00Z",
       "kickoff_local": "2026-12-22 20:00",
       "status": "live",
-      "minute": "",
+      "minute": "34'",
       "home": {
         "name": "National Bank of Egypt",
         "name_ar": "البنك الاهلي المصري",
@@ -154,9 +154,9 @@
       },
       "away_ar": "القناة",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -339,7 +339,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 18,
+      "channels_count": 19,
       "channels": [
         {
           "name": "MBC 1",
@@ -416,6 +416,35 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4",
               "encryption": "Irdeto",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "IRIB Varzesh",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/irib-varzesh.png",
+          "page": "https://www.livesoccertv.com/channels/irib-varzesh/",
+          "has_frequency": true,
+          "tuning_line": "Badr 5 (26.0°E) | 11881 H | SR 27500 ‖ Intelsat 39 (62.0°E) | 11555 V | SR 30000",
+          "tunings": [
+            {
+              "position": "26.0°E",
+              "satellite": "Badr 5",
+              "frequency": "11881",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "",
+              "package": ""
+            },
+            {
+              "position": "62.0°E",
+              "satellite": "Intelsat 39",
+              "frequency": "11555",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4",
+              "encryption": "BISS",
               "package": ""
             }
           ]
