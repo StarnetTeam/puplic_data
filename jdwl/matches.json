@@ -1,126 +1,176 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2026-12-21T18:25:09.986642+00:00",
+  "generated_at_utc": "2026-12-22T01:06:35.097055+00:00",
   "matches": [
     {
-      "id": "239681",
-      "competition": "الدوري الإنجليزي",
-      "home_team": "تشيلسي",
-      "away_team": "أستون فيلا",
-      "home_logo": "https://jdwel.com/image/teams/6577.png",
-      "away_logo": "https://jdwel.com/image/teams/767.png",
-      "match_time": "21 ديسمبر 2026، 23:00",
+      "id": "264237",
+      "competition": "كأس السوبر الإيطالي",
+      "home_team": "إنتر ميلان",
+      "away_team": "لاتسيو",
+      "home_logo": "https://jdwel.com/image/teams/2034.png",
+      "away_logo": "https://jdwel.com/image/teams/ita_lazio.png",
+      "match_time": "22 ديسمبر 2026، 23:00",
       "audio_items": [
         {
-          "channel": "beIN SPORTS 1",
-          "commentator": "حفيظ دراجي"
-        }
-      ],
-      "audio": [
-        "الصوتية الأولى — Audio 1 (حفيظ دراجي)"
-      ],
-      "audio_text": "الصوتية الأولى — Audio 1 (حفيظ دراجي)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "241195",
-      "competition": "الدوري الإسباني",
-      "home_team": "أتلتيك بيلباو",
-      "away_team": "ريال بيتيس",
-      "home_logo": "https://jdwel.com/image/teams/2033.png",
-      "away_logo": "https://jdwel.com/image/teams/2776.png",
-      "match_time": "21 ديسمبر 2026، 23:00",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 2",
-          "commentator": "باسم الزير"
-        }
-      ],
-      "audio": [
-        "الصوتية الثانية — Audio 2 (باسم الزير)"
-      ],
-      "audio_text": "الصوتية الثانية — Audio 2 (باسم الزير)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "254989",
-      "competition": "دوري روشن السعودي",
-      "home_team": "الرياض",
-      "away_team": "الهلال",
-      "home_logo": "https://jdwel.com/image/teams/1810.png",
-      "away_logo": "https://jdwel.com/image/teams/2761.png",
-      "match_time": "21 ديسمبر 2026، 17:45",
-      "audio_items": [
-        {
-          "channel": "ثمانية 2",
-          "commentator": "خالد المديفر"
+          "channel": "MBC Action",
+          "commentator": "محمد حسين"
         },
         {
-          "channel": "ثمانية (اشتراك)",
-          "commentator": "جعفر الصليح"
+          "channel": "MBC 1",
+          "commentator": "أحمد النفيسة"
         }
       ],
       "audio": [
-        "Thamanya 2 — ثمانية 2 (خالد المديفر)",
-        "Thamanya — ثمانية (اشتراك) (جعفر الصليح)"
+        "MBC Action (محمد حسين)",
+        "MBC 1 (أحمد النفيسة)"
       ],
-      "audio_text": "Thamanya 2 — ثمانية 2 (خالد المديفر) | Thamanya — ثمانية (اشتراك) (جعفر الصليح)",
+      "audio_text": "MBC Action (محمد حسين) | MBC 1 (أحمد النفيسة)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "254985",
-      "competition": "دوري روشن السعودي",
-      "home_team": "الاتحاد",
-      "away_team": "الشباب",
-      "home_logo": "https://jdwel.com/image/teams/2839.png",
-      "away_logo": "https://jdwel.com/image/teams/2213.png",
-      "match_time": "21 ديسمبر 2026، 20:00",
+      "id": "256886",
+      "competition": "الدوري المصري",
+      "home_team": "بترول أسيوط",
+      "away_team": "الشرقية إنبي",
+      "home_logo": "https://jdwel.com/image/teams/312.png",
+      "away_logo": "https://jdwel.com/image/teams/7612.png",
+      "match_time": "22 ديسمبر 2026، 18:00",
       "audio_items": [
         {
-          "channel": "ثمانية 1",
-          "commentator": "سعد يحيى و محمد الزيدان"
-        },
-        {
-          "channel": "ثمانية (اشتراك)",
-          "commentator": "فارس عوض"
+          "channel": "أون سبورت بلس",
+          "commentator": "زياد الدكروري"
         }
       ],
       "audio": [
-        "Thamanya 1 — ثمانية 1 (سعد يحيى و محمد الزيدان)",
-        "Thamanya — ثمانية (اشتراك) (فارس عوض)"
+        "أون سبورت بلس (زياد الدكروري)"
       ],
-      "audio_text": "Thamanya 1 — ثمانية 1 (سعد يحيى و محمد الزيدان) | Thamanya — ثمانية (اشتراك) (فارس عوض)",
+      "audio_text": "أون سبورت بلس (زياد الدكروري)",
       "channel_names_mode": "custom",
       "details_status": "ok"
     },
     {
-      "id": "251586",
-      "competition": "الدوري التركي",
-      "home_team": "طرابزون سبور",
-      "away_team": "كوجالي سبور",
-      "home_logo": "https://jdwel.com/image/teams/4730.png",
-      "away_logo": "https://jdwel.com/image/teams/7537.png",
-      "match_time": "21 ديسمبر 2026، 20:00",
+      "id": "256887",
+      "competition": "الدوري المصري",
+      "home_team": "أبو قير للأسمدة",
+      "away_team": "وادي دجلة",
+      "home_logo": "https://jdwel.com/image/teams/2459.png",
+      "away_logo": "https://jdwel.com/image/teams/2741.png",
+      "match_time": "22 ديسمبر 2026، 18:00",
       "audio_items": [
         {
-          "channel": "beIN SPORTS 2",
-          "commentator": "عامر الخوذيري"
-        },
-        {
-          "channel": "beIN SPORTS 1 TR",
-          "commentator": "غير محدد"
+          "channel": "أون سبورت ماكس",
+          "commentator": "طارق حسن"
         }
       ],
       "audio": [
-        "الصوتية الثانية — Audio 2 (عامر الخوذيري)",
-        "الصوتية الأولى — Audio 1 (غير محدد)"
+        "أون سبورت ماكس (طارق حسن)"
       ],
-      "audio_text": "الصوتية الثانية — Audio 2 (عامر الخوذيري) | الصوتية الأولى — Audio 1 (غير محدد)",
+      "audio_text": "أون سبورت ماكس (طارق حسن)",
       "channel_names_mode": "custom",
       "details_status": "ok"
+    },
+    {
+      "id": "256888",
+      "competition": "الدوري المصري",
+      "home_team": "غزل المحلة",
+      "away_team": "المقاولون العرب",
+      "home_logo": "https://jdwel.com/image/teams/1284.png",
+      "away_logo": "https://jdwel.com/image/teams/2455.png",
+      "match_time": "22 ديسمبر 2026، 21:00",
+      "audio_items": [
+        {
+          "channel": "أون سبورت 1",
+          "commentator": "طارق الأدور"
+        }
+      ],
+      "audio": [
+        "أون سبورت 1 (طارق الأدور)"
+      ],
+      "audio_text": "أون سبورت 1 (طارق الأدور)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "256889",
+      "competition": "الدوري المصري",
+      "home_team": "البنك الأهلي",
+      "away_team": "القناة",
+      "home_logo": "https://jdwel.com/image/teams/2457.png",
+      "away_logo": "https://jdwel.com/image/teams/4706.png",
+      "match_time": "22 ديسمبر 2026، 21:00",
+      "audio_items": [
+        {
+          "channel": "أون سبورت ماكس",
+          "commentator": "محمد الكواليني"
+        }
+      ],
+      "audio": [
+        "أون سبورت ماكس (محمد الكواليني)"
+      ],
+      "audio_text": "أون سبورت ماكس (محمد الكواليني)",
+      "channel_names_mode": "custom",
+      "details_status": "ok"
+    },
+    {
+      "id": "267363",
+      "competition": "كأس رابطة الدوري الإنجليزي",
+      "home_team": "ويكمب وندررز",
+      "away_team": "آرسنال",
+      "home_logo": "https://jdwel.com/image/teams/5962.png",
+      "away_logo": "https://jdwel.com/image/teams/2999.png",
+      "match_time": "22 ديسمبر 2026، 22:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
+      "channel_names_mode": "custom",
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+    },
+    {
+      "id": "267364",
+      "competition": "كأس رابطة الدوري الإنجليزي",
+      "home_team": "لوتون تاون",
+      "away_team": "كريستال بالاس",
+      "home_logo": "https://jdwel.com/image/teams/1114.png",
+      "away_logo": "https://jdwel.com/image/teams/1279.png",
+      "match_time": "22 ديسمبر 2026، 22:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
+      "channel_names_mode": "custom",
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+    },
+    {
+      "id": "267367",
+      "competition": "كأس رابطة الدوري الإنجليزي",
+      "home_team": "نوتس كاونتي",
+      "away_team": "بلاكبول",
+      "home_logo": "https://jdwel.com/image/teams/4531.png",
+      "away_logo": "https://jdwel.com/image/teams/1677.png",
+      "match_time": "22 ديسمبر 2026، 22:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
+      "channel_names_mode": "custom",
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+    },
+    {
+      "id": "267377",
+      "competition": "كأس رابطة الدوري الإنجليزي",
+      "home_team": "بارنت",
+      "away_team": "ليستر سيتي",
+      "home_logo": "https://jdwel.com/image/teams/eng_barnet.png",
+      "away_logo": "https://jdwel.com/image/teams/1757.png",
+      "match_time": "22 ديسمبر 2026، 22:00",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
+      "channel_names_mode": "custom",
+      "details_status": "unavailable",
+      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
     }
   ]
 }
