@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-22T23:38:08Z",
-  "generated_at_local": "2026-12-23 01:38",
+  "generated_at_utc": "2026-12-23T04:14:49Z",
+  "generated_at_local": "2026-12-23 06:14",
   "timezone": "Africa/Cairo",
   "date": "2026-12-23",
   "matches": [
@@ -48,17 +48,17 @@
       "status": "live",
       "minute": "",
       "home": {
-        "name": "Al Nassr",
-        "name_ar": "النصر",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/saudi-arabia/logos/al-nasr.png"
-      },
-      "home_ar": "النصر",
-      "away": {
         "name": "Al-Ahli",
         "name_ar": "الاهلي",
         "logo": "https://cdn.livesoccertv.com/tt/images/teams/saudi-arabia/logos/al-ahli.png"
       },
-      "away_ar": "الاهلي",
+      "home_ar": "الاهلي",
+      "away": {
+        "name": "Al Nassr",
+        "name_ar": "النصر",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/saudi-arabia/logos/al-nasr.png"
+      },
+      "away_ar": "النصر",
       "score": {
         "home": null,
         "away": null,
