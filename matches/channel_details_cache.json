@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T12:30:27+00:00",
-  "channel_count": 415,
+  "last_updated": "2026-12-23T12:05:37+00:00",
+  "channel_count": 416,
   "channels": {
     "20mediaset hd": {
       "name": "20Mediaset HD",
@@ -20,6 +20,25 @@
         ]
       },
       "cached_at": "2026-11-13T12:56:59+00:00"
+    },
+    "a haber": {
+      "name": "A HABER",
+      "details": {
+        "transponders": [
+          {
+            "Name": "TURKSAT 2A, 3A",
+            "Position": "42.0E",
+            "Frequency": "11833.00",
+            "Polarisation": "V",
+            "SR": "7500",
+            "FEC": "2/3",
+            "System": "DVB-S2",
+            "Modulation": "8PSK",
+            "Crypt": "not available"
+          }
+        ]
+      },
+      "cached_at": "2026-12-23T12:05:36+00:00"
     },
     "a spor turkey": {
       "name": "A Spor Turkey",
