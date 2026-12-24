@@ -1,8 +1,26 @@
 {
-  "generated_at_utc": "2026-12-24T03:33:24Z",
-  "generated_at_local": "2026-12-24 05:33",
+  "generated_at_utc": "2026-12-24T11:06:23Z",
+  "generated_at_local": "2026-12-24 13:06",
   "timezone": "Africa/Cairo",
   "date": "2026-12-24",
-  "count": 0,
-  "feeds": []
+  "count": 1,
+  "feeds": [
+    {
+      "published_at_utc": "2026-12-24T10:31:23Z",
+      "published_at_local": "2026-12-24 12:31",
+      "category": "OTHER",
+      "competition": "26.0E",
+      "match": "SNG 07 - CHAIN A",
+      "satellite": "Badr 4/5/6/7 ( 26E )",
+      "position": "26.0°E",
+      "frequency": 11131,
+      "polarization": "V",
+      "symbol_rate": 8800,
+      "encryption": "BISS",
+      "key_cw": "95 67 1A 16 49 87 79 49",
+      "service_id": null,
+      "quality": null,
+      "tuning_line": "Badr 4/5/6/7 ( 26E ) | 11131 V | SR 8800"
+    }
+  ]
 }
