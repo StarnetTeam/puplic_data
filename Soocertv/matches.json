@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T11:06:13Z",
-  "generated_at_local": "2026-12-24 13:06",
+  "generated_at_utc": "2026-12-24T17:51:58Z",
+  "generated_at_local": "2026-12-24 19:51",
   "timezone": "Africa/Cairo",
   "date": "2026-12-24",
   "matches": [
@@ -9,8 +9,8 @@
       "competition_ar": "مصر - الدوري المصري الممتاز",
       "kickoff_utc": "2026-12-24T15:00:00Z",
       "kickoff_local": "2026-12-24 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Al Ittihad",
         "name_ar": "الاتحاد",
@@ -24,9 +24,9 @@
       },
       "away_ar": "زيد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 1,
       "channels": [
