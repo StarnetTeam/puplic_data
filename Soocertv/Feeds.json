@@ -1,8 +1,43 @@
 {
-  "generated_at_utc": "2026-12-27T02:42:19Z",
-  "generated_at_local": "2026-12-27 04:42",
+  "generated_at_utc": "2026-12-27T09:41:46Z",
+  "generated_at_local": "2026-12-27 11:41",
   "timezone": "Africa/Cairo",
   "date": "2026-12-27",
-  "count": 0,
-  "feeds": []
+  "count": 2,
+  "feeds": [
+    {
+      "published_at_utc": "2026-12-27T08:31:25Z",
+      "published_at_local": "2026-12-27 10:31",
+      "category": "OTHER",
+      "competition": "",
+      "match": "",
+      "satellite": "BulgariaSat 1 ( 1.9E )",
+      "position": "1.9°E",
+      "frequency": 11209,
+      "polarization": "H",
+      "symbol_rate": 9876,
+      "encryption": "BISS",
+      "key_cw": "26 BA 27 07 12 DE 20 10",
+      "service_id": "D415",
+      "quality": "4:2:0",
+      "tuning_line": "BulgariaSat 1 ( 1.9E ) | 11209 H | SR 9876"
+    },
+    {
+      "published_at_utc": "2026-12-27T08:31:22Z",
+      "published_at_local": "2026-12-27 10:31",
+      "category": "OTHER",
+      "competition": "7E",
+      "match": "SUNDAY MASS FROM ITALY",
+      "satellite": "Türksat 3A/4A/5B/6A ( 42E )",
+      "position": "42.0°E",
+      "frequency": 11120,
+      "polarization": "V",
+      "symbol_rate": 5001,
+      "encryption": "BISS",
+      "key_cw": "89 2B 89 3D 07 CD 51 25",
+      "service_id": "RAI OB41 ITA 888A | RAI Radio Televisione",
+      "quality": "HD",
+      "tuning_line": "Türksat 3A/4A/5B/6A ( 42E ) | 11120 V | SR 5001"
+    }
+  ]
 }
