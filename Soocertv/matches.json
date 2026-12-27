@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-27T16:45:06Z",
-  "generated_at_local": "2026-12-27 18:45",
+  "generated_at_utc": "2026-12-27T21:13:18Z",
+  "generated_at_local": "2026-12-27 23:13",
   "timezone": "Africa/Cairo",
   "date": "2026-12-27",
   "matches": [
@@ -873,8 +873,8 @@
       "competition_ar": "مصر - الدوري المصري الممتاز",
       "kickoff_utc": "2026-12-27T15:00:00Z",
       "kickoff_local": "2026-12-27 17:00",
-      "status": "live",
-      "minute": "77'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "ENPPI",
         "name_ar": "إنبي",
@@ -909,8 +909,8 @@
       "competition_ar": "البرتغال - الدوري البرتغالي",
       "kickoff_utc": "2026-12-27T15:30:00Z",
       "kickoff_local": "2026-12-27 17:30",
-      "status": "live",
-      "minute": "55'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Santa Clara",
         "name_ar": "سانتا كلارا",
@@ -924,9 +924,9 @@
       },
       "away_ar": "استريلا",
       "score": {
-        "home": 1,
+        "home": 4,
         "away": 0,
-        "display": "1 - 0"
+        "display": "4 - 0"
       },
       "channels_count": 4,
       "channels": [
@@ -1044,8 +1044,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز",
       "kickoff_utc": "2026-12-27T16:30:00Z",
       "kickoff_local": "2026-12-27 18:30",
-      "status": "live",
-      "minute": "15'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Manchester United",
         "name_ar": "مانشستر يونايتد",
@@ -1059,9 +1059,9 @@
       },
       "away_ar": "نوتنغهام فورست",
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0,
-        "display": "0 - 0"
+        "display": "2 - 0"
       },
       "channels_count": 24,
       "channels": [
@@ -1114,114 +1114,6 @@
             }
           ],
           "original_name": "beIN 4K Arabia"
-        },
-        {
-          "name": "USA Network",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/usa-network.png",
-          "page": "https://www.livesoccertv.com/channels/usa-network/",
-          "has_frequency": true,
-          "tuning_line": "Echostar 14 (119.0°W) | 12384 L | SR 21500 ‖ Echostar 14 (119.0°W) | 12428 R | SR 21500 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3960 V | SR 30000 ‖ SES 11 (105.0°W) | 4080 V | SR 30000",
-          "tunings": [
-            {
-              "position": "119.0°W",
-              "satellite": "Echostar 14",
-              "frequency": "12384",
-              "polarization": "L",
-              "symbol_rate": "21500",
-              "system": "DVB-S, 8PSK, MPEG-2",
-              "encryption": "Nagravision",
-              "package": "Dish USA"
-            },
-            {
-              "position": "119.0°W",
-              "satellite": "Echostar 14",
-              "frequency": "12428",
-              "polarization": "R",
-              "symbol_rate": "21500",
-              "system": "DVB-S, 8PSK, MPEG-4, HD",
-              "encryption": "Nagravision",
-              "package": "Dish USA"
-            },
-            {
-              "position": "101.0°W",
-              "satellite": "SES 1",
-              "frequency": "3880",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "PowerVu",
-              "package": ""
-            },
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "3960",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-2",
-              "encryption": "Digicipher",
-              "package": "HITS Quantum"
-            },
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "4080",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-2, HD",
-              "encryption": "Digicipher",
-              "package": "HITS Quantum"
-            }
-          ]
-        },
-        {
-          "name": "Telemundo",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/telemundo.png",
-          "page": "https://www.livesoccertv.com/channels/telemundo/",
-          "has_frequency": true,
-          "tuning_line": "Echostar 14 (119.0°W) | 12516 R | SR 21500 ‖ Intelsat 11 (43.1°W) | 4087 H | SR 22000 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3940 H | SR 30000",
-          "tunings": [
-            {
-              "position": "119.0°W",
-              "satellite": "Echostar 14",
-              "frequency": "12516",
-              "polarization": "R",
-              "symbol_rate": "21500",
-              "system": "DVB-S, 8PSK, MPEG-2",
-              "encryption": "Nagravision",
-              "package": "Dish USA"
-            },
-            {
-              "position": "43.1°W",
-              "satellite": "Intelsat 11",
-              "frequency": "4087",
-              "polarization": "H",
-              "symbol_rate": "22000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Digicipher",
-              "package": ""
-            },
-            {
-              "position": "101.0°W",
-              "satellite": "SES 1",
-              "frequency": "3880",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-2",
-              "encryption": "PowerVu",
-              "package": ""
-            },
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "3940",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Director",
-              "package": ""
-            }
-          ]
         },
         {
           "name": "SuperSport 2 Digitalb",
@@ -1736,6 +1628,55 @@
           ]
         },
         {
+          "name": "Telemundo",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/telemundo.png",
+          "page": "https://www.livesoccertv.com/channels/telemundo/",
+          "has_frequency": true,
+          "tuning_line": "Echostar 14 (119.0°W) | 12516 R | SR 21500 ‖ Intelsat 11 (43.1°W) | 4087 H | SR 22000 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3940 H | SR 30000",
+          "tunings": [
+            {
+              "position": "119.0°W",
+              "satellite": "Echostar 14",
+              "frequency": "12516",
+              "polarization": "R",
+              "symbol_rate": "21500",
+              "system": "DVB-S, 8PSK, MPEG-2",
+              "encryption": "Nagravision",
+              "package": "Dish USA"
+            },
+            {
+              "position": "43.1°W",
+              "satellite": "Intelsat 11",
+              "frequency": "4087",
+              "polarization": "H",
+              "symbol_rate": "22000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Digicipher",
+              "package": ""
+            },
+            {
+              "position": "101.0°W",
+              "satellite": "SES 1",
+              "frequency": "3880",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-2",
+              "encryption": "PowerVu",
+              "package": ""
+            },
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "3940",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Director",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "V Sport Premium",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/viasat-sport-premium-sweden.png",
           "page": "https://www.livesoccertv.com/channels/viasat-sport-premium-sweden/",
@@ -1802,6 +1743,65 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "USA Network",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/usa-network.png",
+          "page": "https://www.livesoccertv.com/channels/usa-network/",
+          "has_frequency": true,
+          "tuning_line": "Echostar 14 (119.0°W) | 12384 L | SR 21500 ‖ Echostar 14 (119.0°W) | 12428 R | SR 21500 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3960 V | SR 30000 ‖ SES 11 (105.0°W) | 4080 V | SR 30000",
+          "tunings": [
+            {
+              "position": "119.0°W",
+              "satellite": "Echostar 14",
+              "frequency": "12384",
+              "polarization": "L",
+              "symbol_rate": "21500",
+              "system": "DVB-S, 8PSK, MPEG-2",
+              "encryption": "Nagravision",
+              "package": "Dish USA"
+            },
+            {
+              "position": "119.0°W",
+              "satellite": "Echostar 14",
+              "frequency": "12428",
+              "polarization": "R",
+              "symbol_rate": "21500",
+              "system": "DVB-S, 8PSK, MPEG-4, HD",
+              "encryption": "Nagravision",
+              "package": "Dish USA"
+            },
+            {
+              "position": "101.0°W",
+              "satellite": "SES 1",
+              "frequency": "3880",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "PowerVu",
+              "package": ""
+            },
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "3960",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-2",
+              "encryption": "Digicipher",
+              "package": "HITS Quantum"
+            },
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "4080",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-2, HD",
+              "encryption": "Digicipher",
+              "package": "HITS Quantum"
+            }
+          ]
         }
       ]
     },
@@ -1810,8 +1810,8 @@
       "competition_ar": "مصر - الدوري المصري الممتاز",
       "kickoff_utc": "2026-12-27T18:00:00Z",
       "kickoff_local": "2026-12-27 20:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Pyramids FC",
         "name_ar": "نادي بيراميدز",
@@ -1825,9 +1825,9 @@
       },
       "away_ar": "الزمالك",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 3,
       "channels": [
@@ -1873,8 +1873,8 @@
       "competition_ar": "إنجلترا - الدوري الممتاز",
       "kickoff_utc": "2026-12-27T19:00:00Z",
       "kickoff_local": "2026-12-27 21:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Crystal Palace",
         "name_ar": "كريستال بالاس",
@@ -1888,9 +1888,9 @@
       },
       "away_ar": "ارسنال",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 28,
       "channels": [
@@ -1969,74 +1969,6 @@
               "symbol_rate": "30000",
               "system": "DVB-S2, 8PSK, MPEG-4",
               "encryption": "BISS",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "NBC",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/nbc.png",
-          "page": "https://www.livesoccertv.com/channels/nbc/",
-          "has_frequency": true,
-          "tuning_line": "SES 11 (105.0°W) | 3780 H | SR 30000",
-          "tunings": [
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "3780",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, HD",
-              "encryption": "",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "Telemundo",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/telemundo.png",
-          "page": "https://www.livesoccertv.com/channels/telemundo/",
-          "has_frequency": true,
-          "tuning_line": "Echostar 14 (119.0°W) | 12516 R | SR 21500 ‖ Intelsat 11 (43.1°W) | 4087 H | SR 22000 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3940 H | SR 30000",
-          "tunings": [
-            {
-              "position": "119.0°W",
-              "satellite": "Echostar 14",
-              "frequency": "12516",
-              "polarization": "R",
-              "symbol_rate": "21500",
-              "system": "DVB-S, 8PSK, MPEG-2",
-              "encryption": "Nagravision",
-              "package": "Dish USA"
-            },
-            {
-              "position": "43.1°W",
-              "satellite": "Intelsat 11",
-              "frequency": "4087",
-              "polarization": "H",
-              "symbol_rate": "22000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Digicipher",
-              "package": ""
-            },
-            {
-              "position": "101.0°W",
-              "satellite": "SES 1",
-              "frequency": "3880",
-              "polarization": "V",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-2",
-              "encryption": "PowerVu",
-              "package": ""
-            },
-            {
-              "position": "105.0°W",
-              "satellite": "SES 11",
-              "frequency": "3940",
-              "polarization": "H",
-              "symbol_rate": "30000",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Director",
               "package": ""
             }
           ]
@@ -2596,6 +2528,74 @@
               "symbol_rate": "27500",
               "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
               "encryption": "Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "NBC",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/nbc.png",
+          "page": "https://www.livesoccertv.com/channels/nbc/",
+          "has_frequency": true,
+          "tuning_line": "SES 11 (105.0°W) | 3780 H | SR 30000",
+          "tunings": [
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "3780",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, HD",
+              "encryption": "",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Telemundo",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/telemundo.png",
+          "page": "https://www.livesoccertv.com/channels/telemundo/",
+          "has_frequency": true,
+          "tuning_line": "Echostar 14 (119.0°W) | 12516 R | SR 21500 ‖ Intelsat 11 (43.1°W) | 4087 H | SR 22000 ‖ SES 1 (101.0°W) | 3880 V | SR 30000 ‖ SES 11 (105.0°W) | 3940 H | SR 30000",
+          "tunings": [
+            {
+              "position": "119.0°W",
+              "satellite": "Echostar 14",
+              "frequency": "12516",
+              "polarization": "R",
+              "symbol_rate": "21500",
+              "system": "DVB-S, 8PSK, MPEG-2",
+              "encryption": "Nagravision",
+              "package": "Dish USA"
+            },
+            {
+              "position": "43.1°W",
+              "satellite": "Intelsat 11",
+              "frequency": "4087",
+              "polarization": "H",
+              "symbol_rate": "22000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Digicipher",
+              "package": ""
+            },
+            {
+              "position": "101.0°W",
+              "satellite": "SES 1",
+              "frequency": "3880",
+              "polarization": "V",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-2",
+              "encryption": "PowerVu",
+              "package": ""
+            },
+            {
+              "position": "105.0°W",
+              "satellite": "SES 11",
+              "frequency": "3940",
+              "polarization": "H",
+              "symbol_rate": "30000",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Director",
               "package": ""
             }
           ]
