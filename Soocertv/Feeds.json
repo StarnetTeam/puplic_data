@@ -1,10 +1,27 @@
 {
-  "generated_at_utc": "2026-12-28T01:27:14Z",
-  "generated_at_local": "2026-12-28 03:27",
+  "generated_at_utc": "2026-12-28T08:34:11Z",
+  "generated_at_local": "2026-12-28 10:34",
   "timezone": "Africa/Cairo",
   "date": "2026-12-28",
-  "count": 3,
+  "count": 4,
   "feeds": [
+    {
+      "published_at_utc": "2026-12-28T04:30:55Z",
+      "published_at_local": "2026-12-28 06:30",
+      "category": "NFL",
+      "competition": "USA NFL, Week 16, Dallas Cowboys vs Jacksonville Jaguars",
+      "match": "Asiasat5 100.5E CBAND",
+      "satellite": "AsiaSat 5 ( 100.5E )",
+      "position": "100.5°E",
+      "frequency": 3974,
+      "polarization": "V",
+      "symbol_rate": 7500,
+      "encryption": "BISS",
+      "key_cw": "46 E5 80 AB 0E 73 A7 28",
+      "service_id": "Astra 1 Service 2",
+      "quality": "4:2:0",
+      "tuning_line": "AsiaSat 5 ( 100.5E ) | 3974 V | SR 7500"
+    },
     {
       "published_at_utc": "2026-12-28T00:31:02Z",
       "published_at_local": "2026-12-28 02:31",
