@@ -1,333 +1,111 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2026-12-29T19:25:33.069503+00:00",
+  "generated_at_utc": "2026-12-30T01:00:51.925071+00:00",
   "matches": [
     {
-      "id": "239656",
+      "id": "239657",
       "competition": "الدوري الإنجليزي",
-      "home_team": "توتنهام",
-      "away_team": "برايتون",
-      "home_logo": "https://jdwel.com/image/teams/1018.png",
-      "away_logo": "https://jdwel.com/image/teams/5088.png",
-      "match_time": "29 ديسمبر 2026، 22:30",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 2",
-          "commentator": "علي سعيد الكعبي"
-        }
-      ],
-      "audio": [
-        "الصوتية الثانية — Audio 2 (علي سعيد الكعبي)"
-      ],
-      "audio_text": "الصوتية الثانية — Audio 2 (علي سعيد الكعبي)",
+      "home_team": "نيوكاسل يونايتد",
+      "away_team": "نوتينغهام فورست",
+      "home_logo": "https://jdwel.com/image/teams/7269.png",
+      "away_logo": "https://jdwel.com/image/teams/2969.png",
+      "match_time": "30 ديسمبر 2026، 22:30",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://jdwel.com/match/239657"
     },
     {
-      "id": "239660",
+      "id": "239658",
       "competition": "الدوري الإنجليزي",
-      "home_team": "هال سيتي",
-      "away_team": "ليدز يونايتد",
-      "home_logo": "https://jdwel.com/image/teams/2626.png",
-      "away_logo": "https://jdwel.com/image/teams/1675.png",
-      "match_time": "29 ديسمبر 2026، 22:30",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 3",
-          "commentator": "نوفل باشي"
-        }
-      ],
-      "audio": [
-        "الصوتية الثالثة — Audio 3 (نوفل باشي)"
-      ],
-      "audio_text": "الصوتية الثالثة — Audio 3 (نوفل باشي)",
+      "home_team": "مانشستر يونايتد",
+      "away_team": "سندرلاند",
+      "home_logo": "https://jdwel.com/image/teams/3092.png",
+      "away_logo": "https://jdwel.com/image/teams/3206.png",
+      "match_time": "30 ديسمبر 2026، 22:30",
+      "audio_items": [],
+      "audio": [],
+      "audio_text": "",
       "channel_names_mode": "custom",
-      "details_status": "ok"
+      "details_status": "unavailable",
+      "details_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://jdwel.com/match/239658"
     },
     {
-      "id": "239662",
+      "id": "239661",
       "competition": "الدوري الإنجليزي",
-      "home_team": "إيفرتون",
-      "away_team": "مانشستر سيتي",
-      "home_logo": "https://jdwel.com/image/teams/1684.png",
-      "away_logo": "https://jdwel.com/image/teams/2185.png",
-      "match_time": "29 ديسمبر 2026، 23:15",
-      "audio_items": [
-        {
-          "channel": "beIN SPORTS 1",
-          "commentator": "أحمد البلوشي"
-        }
-      ],
-      "audio": [
-        "الصوتية الأولى — Audio 1 (أحمد البلوشي)"
-      ],
-      "audio_text": "الصوتية الأولى — Audio 1 (أحمد البلوشي)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "256902",
-      "competition": "الدوري المصري",
-      "home_team": "وادي دجلة",
-      "away_team": "بترول أسيوط",
-      "home_logo": "https://jdwel.com/image/teams/2741.png",
-      "away_logo": "https://jdwel.com/image/teams/312.png",
-      "match_time": "29 ديسمبر 2026، 18:00",
-      "audio_items": [
-        {
-          "channel": "أون سبورت 1",
-          "commentator": "محمد عفيفي"
-        }
-      ],
-      "audio": [
-        "أون سبورت 1 (محمد عفيفي)"
-      ],
-      "audio_text": "أون سبورت 1 (محمد عفيفي)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "256904",
-      "competition": "الدوري المصري",
-      "home_team": "طلائع الجيش",
-      "away_team": "سيراميكا كليوباترا",
-      "home_logo": "https://jdwel.com/image/teams/357.png",
-      "away_logo": "https://jdwel.com/image/teams/389.png",
-      "match_time": "29 ديسمبر 2026، 18:00",
-      "audio_items": [
-        {
-          "channel": "أون سبورت ماكس",
-          "commentator": "محمد الغياتي"
-        }
-      ],
-      "audio": [
-        "أون سبورت ماكس (محمد الغياتي)"
-      ],
-      "audio_text": "أون سبورت ماكس (محمد الغياتي)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "256898",
-      "competition": "الدوري المصري",
-      "home_team": "مودرن سبورت",
-      "away_team": "المصري",
-      "home_logo": "https://jdwel.com/image/teams/2456.png",
-      "away_logo": "https://jdwel.com/image/teams/301.png",
-      "match_time": "29 ديسمبر 2026، 21:00",
-      "audio_items": [
-        {
-          "channel": "أون سبورت 1",
-          "commentator": "محمد الشاذلي"
-        }
-      ],
-      "audio": [
-        "أون سبورت 1 (محمد الشاذلي)"
-      ],
-      "audio_text": "أون سبورت 1 (محمد الشاذلي)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "256900",
-      "competition": "الدوري المصري",
-      "home_team": "زد إف سي",
-      "away_team": "سموحة",
-      "home_logo": "https://jdwel.com/image/teams/egy_zed.png",
-      "away_logo": "https://jdwel.com/image/teams/2523.png",
-      "match_time": "29 ديسمبر 2026، 21:00",
-      "audio_items": [
-        {
-          "channel": "أون سبورت ماكس",
-          "commentator": "زياد الدكروري"
-        }
-      ],
-      "audio": [
-        "أون سبورت ماكس (زياد الدكروري)"
-      ],
-      "audio_text": "أون سبورت ماكس (زياد الدكروري)",
-      "channel_names_mode": "custom",
-      "details_status": "ok"
-    },
-    {
-      "id": "244905",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "يورك سيتي",
-      "away_team": "فليتوود تاون",
-      "home_logo": "https://jdwel.com/image/teams/eng_york_city.png",
-      "away_logo": "https://jdwel.com/image/teams/eng_fleetwood_town.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
+      "home_team": "فولهام",
+      "away_team": "آرسنال",
+      "home_logo": "https://jdwel.com/image/teams/280.png",
+      "away_logo": "https://jdwel.com/image/teams/2999.png",
+      "match_time": "30 ديسمبر 2026، 22:30",
       "audio_items": [],
       "audio": [],
       "audio_text": "",
       "channel_names_mode": "custom",
       "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+      "details_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://jdwel.com/match/239661"
     },
     {
-      "id": "244906",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "ولسول",
-      "away_team": "تشيسترفيلد",
-      "home_logo": "https://jdwel.com/image/teams/eng_walsall.png",
-      "away_logo": "https://jdwel.com/image/teams/eng_chesterfield.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
+      "id": "239663",
+      "competition": "الدوري الإنجليزي",
+      "home_team": "كريستال بالاس",
+      "away_team": "بورنموث",
+      "home_logo": "https://jdwel.com/image/teams/1279.png",
+      "away_logo": "https://jdwel.com/image/teams/7393.png",
+      "match_time": "30 ديسمبر 2026، 22:30",
       "audio_items": [],
       "audio": [],
       "audio_text": "",
       "channel_names_mode": "custom",
       "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+      "details_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://jdwel.com/match/239663"
     },
     {
-      "id": "244907",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "سويندون تاون",
-      "away_team": "إكستر سيتي",
-      "home_logo": "https://jdwel.com/image/teams/3280.png",
-      "away_logo": "https://jdwel.com/image/teams/3412.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
+      "id": "239664",
+      "competition": "الدوري الإنجليزي",
+      "home_team": "كوفنتري سيتي",
+      "away_team": "برينتفورد",
+      "home_logo": "https://jdwel.com/image/teams/3155.png",
+      "away_logo": "https://jdwel.com/image/teams/7197.png",
+      "match_time": "30 ديسمبر 2026، 22:30",
       "audio_items": [],
       "audio": [],
       "audio_text": "",
       "channel_names_mode": "custom",
       "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+      "details_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://jdwel.com/match/239664"
     },
     {
-      "id": "244908",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "روشديل",
-      "away_team": "سالفورد سيتي",
-      "home_logo": "https://jdwel.com/image/teams/eng_rochdale.png",
-      "away_logo": "https://jdwel.com/image/teams/7012.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
+      "id": "239659",
+      "competition": "الدوري الإنجليزي",
+      "home_team": "إيبسويتش تاون",
+      "away_team": "تشيلسي",
+      "home_logo": "https://jdwel.com/image/teams/1756.png",
+      "away_logo": "https://jdwel.com/image/teams/6577.png",
+      "match_time": "30 ديسمبر 2026، 23:15",
       "audio_items": [],
       "audio": [],
       "audio_text": "",
       "channel_names_mode": "custom",
       "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+      "details_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://jdwel.com/match/239659"
     },
     {
-      "id": "244909",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "بورت فايل",
-      "away_team": "بريستول روفرز",
-      "home_logo": "https://jdwel.com/image/teams/1108.png",
-      "away_logo": "https://jdwel.com/image/teams/eng_bristol_rovers.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
+      "id": "239665",
+      "competition": "الدوري الإنجليزي",
+      "home_team": "أستون فيلا",
+      "away_team": "ليفربول",
+      "home_logo": "https://jdwel.com/image/teams/767.png",
+      "away_logo": "https://jdwel.com/image/teams/1512.png",
+      "match_time": "30 ديسمبر 2026، 23:15",
       "audio_items": [],
       "audio": [],
       "audio_text": "",
       "channel_names_mode": "custom",
       "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
-    },
-    {
-      "id": "244910",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "نورثامبتون تاون",
-      "away_team": "تشيلتنهام تاون",
-      "home_logo": "https://jdwel.com/image/teams/1088.png",
-      "away_logo": "https://jdwel.com/image/teams/eng_cheltenham_town.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
-    },
-    {
-      "id": "244911",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "نيوبورت كاونتي",
-      "away_team": "شروزبري تاون",
-      "home_logo": "https://jdwel.com/image/teams/eng_newport_county.png",
-      "away_logo": "https://jdwel.com/image/teams/1029.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
-    },
-    {
-      "id": "244912",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "غريمسبي تاون",
-      "away_team": "أولدهام أثليتيك",
-      "home_logo": "https://jdwel.com/image/teams/1759.png",
-      "away_logo": "https://jdwel.com/image/teams/3411.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
-    },
-    {
-      "id": "244913",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "غيلينغهام",
-      "away_team": "بارنت",
-      "home_logo": "https://jdwel.com/image/teams/eng_gillingham.png",
-      "away_logo": "https://jdwel.com/image/teams/eng_barnet.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
-    },
-    {
-      "id": "244914",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "كرو ألكساندرا",
-      "away_team": "ترانمير روفرز",
-      "home_logo": "https://jdwel.com/image/teams/7577.png",
-      "away_logo": "https://jdwel.com/image/teams/1099.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
-    },
-    {
-      "id": "244915",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "كولتشستر يونايتد",
-      "away_team": "كراولي تاون",
-      "home_logo": "https://jdwel.com/image/teams/1090.png",
-      "away_logo": "https://jdwel.com/image/teams/eng_crawley_town.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
-    },
-    {
-      "id": "244916",
-      "competition": "الدوري الإنجليزي الدرجة الثالثة",
-      "home_team": "أكرينغتون ستانلي",
-      "away_team": "روثيرهام يونايتد",
-      "home_logo": "https://jdwel.com/image/teams/6379.png",
-      "away_logo": "https://jdwel.com/image/teams/eng_rotherham_united.png",
-      "match_time": "29 ديسمبر 2026، 22:45",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
-      "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+      "details_error": "401 Client Error: Unauthorized for url: https://r.jina.ai/https://jdwel.com/match/239665"
     }
   ]
 }
