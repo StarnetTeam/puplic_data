@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T15:54:14Z",
-  "generated_at_local": "2026-12-31 17:54",
+  "generated_at_utc": "2026-12-31T21:39:44Z",
+  "generated_at_local": "2026-12-31 23:39",
   "timezone": "Africa/Cairo",
   "date": "2026-12-31",
   "matches": [
@@ -176,8 +176,8 @@
       "competition_ar": "السعودية - دوري المحترفين",
       "kickoff_utc": "2026-12-31T15:10:00Z",
       "kickoff_local": "2026-12-31 17:10",
-      "status": "live",
-      "minute": "42'",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Al Kholood",
         "name_ar": "الخلود",
@@ -191,9 +191,9 @@
       },
       "away_ar": "الحزم",
       "score": {
-        "home": 0,
-        "away": 1,
-        "display": "0 - 1"
+        "home": 1,
+        "away": 3,
+        "display": "1 - 3"
       },
       "channels_count": 0,
       "channels": []
@@ -203,8 +203,8 @@
       "competition_ar": "السعودية - دوري المحترفين",
       "kickoff_utc": "2026-12-31T17:00:00Z",
       "kickoff_local": "2026-12-31 19:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Al Ittihad",
         "name_ar": "الاتحاد",
@@ -218,50 +218,12 @@
       },
       "away_ar": "التعاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 2,
+        "display": "2 - 2"
       },
       "channels_count": 11,
       "channels": [
-        {
-          "name": "Fox Soccer Plus",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fox-soccer-plus.png",
-          "page": "https://www.livesoccertv.com/channels/fox-soccer-plus/",
-          "has_frequency": true,
-          "tuning_line": "Galaxy 17 (91.0°W) | 4020 V | SR 31250",
-          "tunings": [
-            {
-              "position": "91.0°W",
-              "satellite": "Galaxy 17",
-              "frequency": "4020",
-              "polarization": "V",
-              "symbol_rate": "31250",
-              "system": "DVB-S2, 8PSK, MPEG-2, HD",
-              "encryption": "Digicipher",
-              "package": ""
-            }
-          ]
-        },
-        {
-          "name": "FOX Deportes",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fox-deportes.png",
-          "page": "https://www.livesoccertv.com/channels/fox-deportes/",
-          "has_frequency": true,
-          "tuning_line": "Galaxy 15 (133.0°W) | 3740 V | SR 31250",
-          "tunings": [
-            {
-              "position": "133.0°W",
-              "satellite": "Galaxy 15",
-              "frequency": "3740",
-              "polarization": "V",
-              "symbol_rate": "31250",
-              "system": "DVB-S2, 8PSK, MPEG-2, HD 1080",
-              "encryption": "Digicipher",
-              "package": ""
-            }
-          ]
-        },
         {
           "name": "SporTV",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/sportv-brasil.gif",
@@ -458,6 +420,25 @@
           ]
         },
         {
+          "name": "FOX Deportes",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fox-deportes.png",
+          "page": "https://www.livesoccertv.com/channels/fox-deportes/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 15 (133.0°W) | 3740 V | SR 31250",
+          "tunings": [
+            {
+              "position": "133.0°W",
+              "satellite": "Galaxy 15",
+              "frequency": "3740",
+              "polarization": "V",
+              "symbol_rate": "31250",
+              "system": "DVB-S2, 8PSK, MPEG-2, HD 1080",
+              "encryption": "Digicipher",
+              "package": ""
+            }
+          ]
+        },
+        {
           "name": "Prima Sport 1",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/look-plus-romania.png",
           "page": "https://www.livesoccertv.com/channels/look-plus-romania/",
@@ -579,6 +560,25 @@
               "symbol_rate": "22000",
               "system": "DVB-S, MPEG-2",
               "encryption": "Mediaguard, Nagravision",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Fox Soccer Plus",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/fox-soccer-plus.png",
+          "page": "https://www.livesoccertv.com/channels/fox-soccer-plus/",
+          "has_frequency": true,
+          "tuning_line": "Galaxy 17 (91.0°W) | 4020 V | SR 31250",
+          "tunings": [
+            {
+              "position": "91.0°W",
+              "satellite": "Galaxy 17",
+              "frequency": "4020",
+              "polarization": "V",
+              "symbol_rate": "31250",
+              "system": "DVB-S2, 8PSK, MPEG-2, HD",
+              "encryption": "Digicipher",
               "package": ""
             }
           ]
