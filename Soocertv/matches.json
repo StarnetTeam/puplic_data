@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T07:35:49Z",
-  "generated_at_local": "2026-12-31 09:35",
+  "generated_at_utc": "2026-12-31T15:54:14Z",
+  "generated_at_local": "2026-12-31 17:54",
   "timezone": "Africa/Cairo",
   "date": "2026-12-31",
   "matches": [
@@ -9,8 +9,8 @@
       "competition_ar": "البرتغال - تاسا دي البرتغال",
       "kickoff_utc": "2026-12-31T11:00:00Z",
       "kickoff_local": "2026-12-31 13:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Felgueiras 1932",
         "name_ar": "فيلغويراس 1932",
@@ -24,9 +24,9 @@
       },
       "away_ar": "استريلا",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -66,8 +66,8 @@
       "competition_ar": "مصر - كأس مصر",
       "kickoff_utc": "2026-12-31T13:00:00Z",
       "kickoff_local": "2026-12-31 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "AET",
       "home": {
         "name": "Pyramids FC",
         "name_ar": "نادي بيراميدز",
@@ -81,9 +81,9 @@
       },
       "away_ar": "البنك الاهلي المصري",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -102,8 +102,8 @@
       "competition_ar": "مصر - كأس مصر",
       "kickoff_utc": "2026-12-31T13:00:00Z",
       "kickoff_local": "2026-12-31 15:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Zamalek",
         "name_ar": "الزمالك",
@@ -117,9 +117,9 @@
       },
       "away_ar": "إنبي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 1,
       "channels": [
@@ -149,8 +149,8 @@
       "competition_ar": "السعودية - دوري المحترفين",
       "kickoff_utc": "2026-12-31T13:10:00Z",
       "kickoff_local": "2026-12-31 15:10",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Al Ittifaq",
         "name_ar": "الاتفاق",
@@ -164,9 +164,9 @@
       },
       "away_ar": "الفيحاء",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 1,
+        "display": "2 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -177,7 +177,7 @@
       "kickoff_utc": "2026-12-31T15:10:00Z",
       "kickoff_local": "2026-12-31 17:10",
       "status": "live",
-      "minute": "",
+      "minute": "42'",
       "home": {
         "name": "Al Kholood",
         "name_ar": "الخلود",
@@ -191,9 +191,9 @@
       },
       "away_ar": "الحزم",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
       "channels_count": 0,
       "channels": []
