@@ -1,6 +1,6 @@
 {
   "source": "https://jdwel.com/today/",
-  "generated_at_utc": "2027-01-01T01:01:46.445890+00:00",
+  "generated_at_utc": "2027-01-01T09:01:52.784631+00:00",
   "matches": [
     {
       "id": "239650",
@@ -10,12 +10,18 @@
       "home_logo": "https://jdwel.com/image/teams/1675.png",
       "away_logo": "https://jdwel.com/image/teams/1684.png",
       "match_time": "1 يناير 2027، 23:00",
-      "audio_items": [],
-      "audio": [],
-      "audio_text": "",
+      "audio_items": [
+        {
+          "channel": "beIN SPORTS 1",
+          "commentator": "علي محمد علي"
+        }
+      ],
+      "audio": [
+        "الصوتية الأولى — Audio 1 (علي محمد علي)"
+      ],
+      "audio_text": "الصوتية الأولى — Audio 1 (علي محمد علي)",
       "channel_names_mode": "custom",
-      "details_status": "unavailable",
-      "details_error": "صفحة المباراة لا تحتوي على عناصر قنوات ضمن قسم البث"
+      "details_status": "ok"
     },
     {
       "id": "255055",
