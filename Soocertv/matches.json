@@ -1,16 +1,70 @@
 {
-  "generated_at_utc": "2027-01-01T09:58:50Z",
-  "generated_at_local": "2027-01-01 11:58",
+  "generated_at_utc": "2027-01-01T17:58:23Z",
+  "generated_at_local": "2027-01-01 19:58",
   "timezone": "Africa/Cairo",
   "date": "2027-01-01",
   "matches": [
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T08:00:00Z",
+      "kickoff_local": "2027-01-01 10:00",
+      "status": "live",
+      "minute": "",
+      "home": {
+        "name": "Colchester United",
+        "name_ar": "كولشيستر يونايتد",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/colchester-united.png"
+      },
+      "home_ar": "كولشيستر يونايتد",
+      "away": {
+        "name": "Rotherham United",
+        "name_ar": "روثرهام يونايتد",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/rotherham-united.png"
+      },
+      "away_ar": "روثرهام يونايتد",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T08:00:00Z",
+      "kickoff_local": "2027-01-01 10:00",
+      "status": "live",
+      "minute": "",
+      "home": {
+        "name": "Swindon Town",
+        "name_ar": "سويندون تاون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/swindon-town.png"
+      },
+      "home_ar": "سويندون تاون",
+      "away": {
+        "name": "Crawley Town",
+        "name_ar": "كراولي تاون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/crawley-town.png"
+      },
+      "away_ar": "كراولي تاون",
+      "score": {
+        "home": null,
+        "away": null,
+        "display": null
+      },
+      "channels_count": 0,
+      "channels": []
+    },
     {
       "competition": "Saudi Arabia - Pro League",
       "competition_ar": "السعودية - دوري المحترفين",
       "kickoff_utc": "2027-01-01T12:50:00Z",
       "kickoff_local": "2027-01-01 14:50",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Abha",
         "name_ar": "أبها",
@@ -24,9 +78,9 @@
       },
       "away_ar": "الفاتح",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -36,8 +90,8 @@
       "competition_ar": "السعودية - دوري المحترفين",
       "kickoff_utc": "2027-01-01T14:00:00Z",
       "kickoff_local": "2027-01-01 16:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "NEOM",
         "name_ar": "نيوم",
@@ -51,9 +105,9 @@
       },
       "away_ar": "الاهلي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 2,
+        "display": "2 - 2"
       },
       "channels_count": 6,
       "channels": [
@@ -258,116 +312,8 @@
       "competition_ar": "إنجلترا - الدوري الأول",
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "AFC Wimbledon",
-        "name_ar": "الاتحاد الآسيوي ويمبلدون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/afc-wimbledon.png"
-      },
-      "home_ar": "الاتحاد الآسيوي ويمبلدون",
-      "away": {
-        "name": "Peterborough United",
-        "name_ar": "بيتربورو يونايتد",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/peterborough-united.png"
-      },
-      "away_ar": "بيتربورو يونايتد",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League One",
-      "competition_ar": "إنجلترا - الدوري الأول",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Wycombe Wanderers",
-        "name_ar": "وايكومب واندررز",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/wycombe-wanderers.png"
-      },
-      "home_ar": "وايكومب واندررز",
-      "away": {
-        "name": "Leicester City",
-        "name_ar": "ليستر سيتي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/leicester-city.png"
-      },
-      "away_ar": "ليستر سيتي",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League One",
-      "competition_ar": "إنجلترا - الدوري الأول",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Wigan Athletic",
-        "name_ar": "ويغان أثليتيك",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/wigan-athletic.png"
-      },
-      "home_ar": "ويغان أثليتيك",
-      "away": {
-        "name": "Bradford City",
-        "name_ar": "برادفورد سيتي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/bradford-city.png"
-      },
-      "away_ar": "برادفورد سيتي",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League One",
-      "competition_ar": "إنجلترا - الدوري الأول",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Sheffield Wednesday",
-        "name_ar": "شيفيلد وينزداي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/sheffield-wednesday.png"
-      },
-      "home_ar": "شيفيلد وينزداي",
-      "away": {
-        "name": "Huddersfield Town",
-        "name_ar": "مدينة هيدرسفيلد",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/huddersfield-town.png"
-      },
-      "away_ar": "مدينة هيدرسفيلد",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League One",
-      "competition_ar": "إنجلترا - الدوري الأول",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Leyton Orient",
         "name_ar": "ليتون أورينت",
@@ -381,9 +327,9 @@
       },
       "away_ar": "أكسفورد يونايتد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 0,
       "channels": []
@@ -393,24 +339,24 @@
       "competition_ar": "إنجلترا - الدوري الأول",
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
-        "name": "Barnsley",
-        "name_ar": "بارنسلي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/barnsley.png"
+        "name": "Wycombe Wanderers",
+        "name_ar": "وايكومب واندررز",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/wycombe-wanderers.png"
       },
-      "home_ar": "بارنسلي",
+      "home_ar": "وايكومب واندررز",
       "away": {
-        "name": "Notts County",
-        "name_ar": "نوتس كاونتي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/notts-county.png"
+        "name": "Leicester City",
+        "name_ar": "ليستر سيتي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/leicester-city.png"
       },
-      "away_ar": "نوتس كاونتي",
+      "away_ar": "ليستر سيتي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
       },
       "channels_count": 0,
       "channels": []
@@ -420,24 +366,24 @@
       "competition_ar": "إنجلترا - الدوري الأول",
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
-        "name": "Blackpool",
-        "name_ar": "بلاكبول",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/blackpool.png"
+        "name": "Wigan Athletic",
+        "name_ar": "ويغان أثليتيك",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/wigan-athletic.png"
       },
-      "home_ar": "بلاكبول",
+      "home_ar": "ويغان أثليتيك",
       "away": {
-        "name": "Doncaster Rovers",
-        "name_ar": "دونكاستر روفرز",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/doncaster-rovers.png"
+        "name": "Bradford City",
+        "name_ar": "برادفورد سيتي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/bradford-city.png"
       },
-      "away_ar": "دونكاستر روفرز",
+      "away_ar": "برادفورد سيتي",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -447,24 +393,24 @@
       "competition_ar": "إنجلترا - الدوري الأول",
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
-        "name": "Bromley",
-        "name_ar": "بروملي",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/bromley.png"
+        "name": "Sheffield Wednesday",
+        "name_ar": "شيفيلد وينزداي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/sheffield-wednesday.png"
       },
-      "home_ar": "بروملي",
+      "home_ar": "شيفيلد وينزداي",
       "away": {
-        "name": "Stevenage",
-        "name_ar": "ستيفنيج",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/stevenage-borough.png"
+        "name": "Huddersfield Town",
+        "name_ar": "مدينة هيدرسفيلد",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/huddersfield-town.png"
       },
-      "away_ar": "ستيفنيج",
+      "away_ar": "مدينة هيدرسفيلد",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 1,
+        "display": "1 - 1"
       },
       "channels_count": 0,
       "channels": []
@@ -474,8 +420,8 @@
       "competition_ar": "إنجلترا - الدوري الأول",
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Reading",
         "name_ar": "قراءة",
@@ -489,9 +435,117 @@
       },
       "away_ar": "ميلتون كينز",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League One",
+      "competition_ar": "إنجلترا - الدوري الأول",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Bromley",
+        "name_ar": "بروملي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/bromley.png"
+      },
+      "home_ar": "بروملي",
+      "away": {
+        "name": "Stevenage",
+        "name_ar": "ستيفنيج",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/stevenage-borough.png"
+      },
+      "away_ar": "ستيفنيج",
+      "score": {
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League One",
+      "competition_ar": "إنجلترا - الدوري الأول",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Blackpool",
+        "name_ar": "بلاكبول",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/blackpool.png"
+      },
+      "home_ar": "بلاكبول",
+      "away": {
+        "name": "Doncaster Rovers",
+        "name_ar": "دونكاستر روفرز",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/doncaster-rovers.png"
+      },
+      "away_ar": "دونكاستر روفرز",
+      "score": {
+        "home": 2,
+        "away": 2,
+        "display": "2 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League One",
+      "competition_ar": "إنجلترا - الدوري الأول",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Barnsley",
+        "name_ar": "بارنسلي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/barnsley.png"
+      },
+      "home_ar": "بارنسلي",
+      "away": {
+        "name": "Notts County",
+        "name_ar": "نوتس كاونتي",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/notts-county.png"
+      },
+      "away_ar": "نوتس كاونتي",
+      "score": {
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League One",
+      "competition_ar": "إنجلترا - الدوري الأول",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "AFC Wimbledon",
+        "name_ar": "الاتحاد الآسيوي ويمبلدون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/afc-wimbledon.png"
+      },
+      "home_ar": "الاتحاد الآسيوي ويمبلدون",
+      "away": {
+        "name": "Peterborough United",
+        "name_ar": "بيتربورو يونايتد",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/peterborough-united.png"
+      },
+      "away_ar": "بيتربورو يونايتد",
+      "score": {
+        "home": 0,
+        "away": 3,
+        "display": "0 - 3"
       },
       "channels_count": 0,
       "channels": []
@@ -501,8 +555,197 @@
       "competition_ar": "إنجلترا - الدوري الثاني",
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "York City",
+        "name_ar": "مدينة يورك",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/york-city.png"
+      },
+      "home_ar": "مدينة يورك",
+      "away": {
+        "name": "Salford City",
+        "name_ar": "مدينة سالفورد",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/salford-city.jpg"
+      },
+      "away_ar": "مدينة سالفورد",
+      "score": {
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Walsall",
+        "name_ar": "والسال",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/walsall.png"
+      },
+      "home_ar": "والسال",
+      "away": {
+        "name": "Cheltenham Town",
+        "name_ar": "شلتنهام تاون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/cheltenham-town.png"
+      },
+      "away_ar": "شلتنهام تاون",
+      "score": {
+        "home": 3,
+        "away": 2,
+        "display": "3 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Rochdale",
+        "name_ar": "روتشديل",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/rochdale.png"
+      },
+      "home_ar": "روتشديل",
+      "away": {
+        "name": "Chesterfield",
+        "name_ar": "تشيسترفيلد",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/chesterfield.png"
+      },
+      "away_ar": "تشيسترفيلد",
+      "score": {
+        "home": 0,
+        "away": 2,
+        "display": "0 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Port Vale",
+        "name_ar": "بورت فايل",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/port-vale.png"
+      },
+      "home_ar": "بورت فايل",
+      "away": {
+        "name": "Fleetwood Town",
+        "name_ar": "فليتوود تاون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/fleetwood-town.png"
+      },
+      "away_ar": "فليتوود تاون",
+      "score": {
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Newport County",
+        "name_ar": "مقاطعة نيوبورت",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/newport-county.png"
+      },
+      "home_ar": "مقاطعة نيوبورت",
+      "away": {
+        "name": "Barnet",
+        "name_ar": "بارنت",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/barnet.png"
+      },
+      "away_ar": "بارنت",
+      "score": {
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Grimsby Town",
+        "name_ar": "غريمسبي تاون",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/grimsby-town.png"
+      },
+      "home_ar": "غريمسبي تاون",
+      "away": {
+        "name": "Tranmere Rovers",
+        "name_ar": "ترانمير روفرز",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/tranmere-rovers.png"
+      },
+      "away_ar": "ترانمير روفرز",
+      "score": {
+        "home": 3,
+        "away": 2,
+        "display": "3 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
+      "home": {
+        "name": "Crewe Alexandra",
+        "name_ar": "كرو الكسندرا",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/crewe-alexandra.png"
+      },
+      "home_ar": "كرو الكسندرا",
+      "away": {
+        "name": "Oldham Athletic",
+        "name_ar": "أولدهام أثليتيك",
+        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/oldham-athletic.png"
+      },
+      "away_ar": "أولدهام أثليتيك",
+      "score": {
+        "home": 1,
+        "away": 2,
+        "display": "1 - 2"
+      },
+      "channels_count": 0,
+      "channels": []
+    },
+    {
+      "competition": "England - League Two",
+      "competition_ar": "إنجلترا - الدوري الثاني",
+      "kickoff_utc": "2027-01-01T15:00:00Z",
+      "kickoff_local": "2027-01-01 17:00",
+      "status": "finished",
+      "minute": "FT",
       "home": {
         "name": "Accrington Stanley",
         "name_ar": "أكرينجتون ستانلي",
@@ -516,9 +759,9 @@
       },
       "away_ar": "شروزبري تاون",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 1,
+        "away": 0,
+        "display": "1 - 0"
       },
       "channels_count": 3,
       "channels": [
@@ -574,25 +817,6 @@
           "merged_from": 2
         },
         {
-          "name": "MagentaSport 2",
-          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ote-sport-2.png",
-          "page": "https://www.livesoccertv.com/channels/ote-sport-2/",
-          "has_frequency": true,
-          "tuning_line": "Eutelsat 9B (9.0°E) | 12399 H | SR 27500",
-          "tunings": [
-            {
-              "position": "9.0°E",
-              "satellite": "Eutelsat 9B",
-              "frequency": "12399",
-              "polarization": "H",
-              "symbol_rate": "27500",
-              "system": "DVB-S2, 8PSK, MPEG-4, HD",
-              "encryption": "Videoguard",
-              "package": ""
-            }
-          ]
-        },
-        {
           "name": "Arena Sport 2 Croatia",
           "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/arena-sport-2-croatia.gif",
           "page": "https://www.livesoccertv.com/channels/arena-sport-2-croatia/",
@@ -610,259 +834,35 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "MagentaSport 2",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/ote-sport-2.png",
+          "page": "https://www.livesoccertv.com/channels/ote-sport-2/",
+          "has_frequency": true,
+          "tuning_line": "Eutelsat 9B (9.0°E) | 12399 H | SR 27500",
+          "tunings": [
+            {
+              "position": "9.0°E",
+              "satellite": "Eutelsat 9B",
+              "frequency": "12399",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "Videoguard",
+              "package": ""
+            }
+          ]
         }
       ]
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Colchester United",
-        "name_ar": "كولشيستر يونايتد",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/colchester-united.png"
-      },
-      "home_ar": "كولشيستر يونايتد",
-      "away": {
-        "name": "Rotherham United",
-        "name_ar": "روثرهام يونايتد",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/rotherham-united.png"
-      },
-      "away_ar": "روثرهام يونايتد",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Crewe Alexandra",
-        "name_ar": "كرو الكسندرا",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/crewe-alexandra.png"
-      },
-      "home_ar": "كرو الكسندرا",
-      "away": {
-        "name": "Oldham Athletic",
-        "name_ar": "أولدهام أثليتيك",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/oldham-athletic.png"
-      },
-      "away_ar": "أولدهام أثليتيك",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Grimsby Town",
-        "name_ar": "غريمسبي تاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/grimsby-town.png"
-      },
-      "home_ar": "غريمسبي تاون",
-      "away": {
-        "name": "Tranmere Rovers",
-        "name_ar": "ترانمير روفرز",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/tranmere-rovers.png"
-      },
-      "away_ar": "ترانمير روفرز",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Newport County",
-        "name_ar": "مقاطعة نيوبورت",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/newport-county.png"
-      },
-      "home_ar": "مقاطعة نيوبورت",
-      "away": {
-        "name": "Barnet",
-        "name_ar": "بارنت",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/barnet.png"
-      },
-      "away_ar": "بارنت",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Port Vale",
-        "name_ar": "بورت فايل",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/port-vale.png"
-      },
-      "home_ar": "بورت فايل",
-      "away": {
-        "name": "Fleetwood Town",
-        "name_ar": "فليتوود تاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/fleetwood-town.png"
-      },
-      "away_ar": "فليتوود تاون",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Rochdale",
-        "name_ar": "روتشديل",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/rochdale.png"
-      },
-      "home_ar": "روتشديل",
-      "away": {
-        "name": "Chesterfield",
-        "name_ar": "تشيسترفيلد",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/chesterfield.png"
-      },
-      "away_ar": "تشيسترفيلد",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Swindon Town",
-        "name_ar": "سويندون تاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/swindon-town.png"
-      },
-      "home_ar": "سويندون تاون",
-      "away": {
-        "name": "Crawley Town",
-        "name_ar": "كراولي تاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/crawley-town.png"
-      },
-      "away_ar": "كراولي تاون",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "Walsall",
-        "name_ar": "والسال",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/walsall.png"
-      },
-      "home_ar": "والسال",
-      "away": {
-        "name": "Cheltenham Town",
-        "name_ar": "شلتنهام تاون",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/cheltenham-town.png"
-      },
-      "away_ar": "شلتنهام تاون",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
-    },
-    {
-      "competition": "England - League Two",
-      "competition_ar": "إنجلترا - الدوري الثاني",
-      "kickoff_utc": "2027-01-01T15:00:00Z",
-      "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
-      "home": {
-        "name": "York City",
-        "name_ar": "مدينة يورك",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/york-city.png"
-      },
-      "home_ar": "مدينة يورك",
-      "away": {
-        "name": "Salford City",
-        "name_ar": "مدينة سالفورد",
-        "logo": "https://cdn.livesoccertv.com/tt/images/teams/england/logos/salford-city.jpg"
-      },
-      "away_ar": "مدينة سالفورد",
-      "score": {
-        "home": null,
-        "away": null,
-        "display": null
-      },
-      "channels_count": 0,
-      "channels": []
     },
     {
       "competition": "Egypt - Egypt Cup",
       "competition_ar": "مصر - كأس مصر",
       "kickoff_utc": "2027-01-01T15:00:00Z",
       "kickoff_local": "2027-01-01 17:00",
-      "status": "live",
-      "minute": "",
+      "status": "finished",
+      "minute": "AET",
       "home": {
         "name": "Al Ahly",
         "name_ar": "الاهلي",
@@ -876,9 +876,9 @@
       },
       "away_ar": "بتروجت",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 2,
+        "away": 0,
+        "display": "2 - 0"
       },
       "channels_count": 1,
       "channels": [
@@ -909,7 +909,7 @@
       "kickoff_utc": "2027-01-01T16:30:00Z",
       "kickoff_local": "2027-01-01 18:30",
       "status": "live",
-      "minute": "",
+      "minute": "68'",
       "home": {
         "name": "Al Nassr",
         "name_ar": "النصر",
@@ -923,11 +923,11 @@
       },
       "away_ar": "الهلال",
       "score": {
-        "home": null,
-        "away": null,
-        "display": null
+        "home": 0,
+        "away": 1,
+        "display": "0 - 1"
       },
-      "channels_count": 18,
+      "channels_count": 19,
       "channels": [
         {
           "name": "Fox Sports 2 USA",
@@ -1480,6 +1480,35 @@
               "package": ""
             }
           ]
+        },
+        {
+          "name": "Varzish Sport",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/varzish-sport-tj.png",
+          "page": "https://www.livesoccertv.com/channels/varzish-sport-tj/",
+          "has_frequency": true,
+          "tuning_line": "Al Yah 1 (52.5°E) | 11785 H | SR 27500 ‖ NSS 12 (57.0°E) | 11566 H | SR 10750",
+          "tunings": [
+            {
+              "position": "52.5°E",
+              "satellite": "Al Yah 1",
+              "frequency": "11785",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+              "encryption": "BISS",
+              "package": ""
+            },
+            {
+              "position": "57.0°E",
+              "satellite": "NSS 12",
+              "frequency": "11566",
+              "polarization": "H",
+              "symbol_rate": "10750",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "BISS",
+              "package": ""
+            }
+          ]
         }
       ]
     },
@@ -1507,7 +1536,7 @@
         "away": null,
         "display": null
       },
-      "channels_count": 23,
+      "channels_count": 24,
       "channels": [
         {
           "name": "Gosat/Zoom IPAudio 1",
@@ -2193,6 +2222,35 @@
               "symbol_rate": "25000",
               "system": "DVB-S2, 8PSK, MPEG-4, HD",
               "encryption": "Conax, Videoguard",
+              "package": ""
+            }
+          ]
+        },
+        {
+          "name": "Varzish Sport",
+          "logo": "https://cdn.livesoccertv.com/images/channels/thumbnails/varzish-sport-tj.png",
+          "page": "https://www.livesoccertv.com/channels/varzish-sport-tj/",
+          "has_frequency": true,
+          "tuning_line": "Al Yah 1 (52.5°E) | 11785 H | SR 27500 ‖ NSS 12 (57.0°E) | 11566 H | SR 10750",
+          "tunings": [
+            {
+              "position": "52.5°E",
+              "satellite": "Al Yah 1",
+              "frequency": "11785",
+              "polarization": "H",
+              "symbol_rate": "27500",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD 1080",
+              "encryption": "BISS",
+              "package": ""
+            },
+            {
+              "position": "57.0°E",
+              "satellite": "NSS 12",
+              "frequency": "11566",
+              "polarization": "H",
+              "symbol_rate": "10750",
+              "system": "DVB-S2, 8PSK, MPEG-4, HD",
+              "encryption": "BISS",
               "package": ""
             }
           ]
